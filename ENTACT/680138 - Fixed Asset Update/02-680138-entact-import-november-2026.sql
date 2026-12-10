@@ -260,20 +260,6 @@ INSERT #T680138Equipment EXEC sys.sp_executesql N'
     LEFT JOIN dbo.bEMEM AS e ON e.EMCo = @EMCo AND LTRIM(RTRIM(e.Equipment)) = s.Equipment
     GROUP BY s.Equipment;', N'@EMCo tinyint', @EMCo;
 
--- Share verified equipment aliases between phases so disposal protects the same
--- incoming asset keys used by import. Try an alias only when the exact key is missing.
-EXEC sys.sp_executesql N'
-    UPDATE m SET VistaEquipment = a.VistaEquipment, MatchCount = a.MatchCount
-    FROM #T680138Equipment AS m
-    JOIN (VALUES (N''BR-GPS-030'', N''BRGPS-030''), (N''BR-GPS-031'', N''BRGPS-031''))
-        AS f (WorkbookEquipment, FormattedEquipment) ON f.WorkbookEquipment = m.SourceEquipment
-    CROSS APPLY (
-        SELECT MIN(e.Equipment) AS VistaEquipment, COUNT(*) AS MatchCount
-        FROM dbo.bEMEM AS e
-        WHERE e.EMCo = @EMCo AND LTRIM(RTRIM(e.Equipment)) = f.FormattedEquipment
-    ) AS a
-    WHERE m.MatchCount = 0;', N'@EMCo tinyint', @EMCo;
-
 SELECT s.WorkbookRow, s.Equipment AS WorkbookEquipment, s.Asset, e.MatchCount
 FROM #T680138Source AS s
 JOIN #T680138Equipment AS e ON e.SourceEquipment = s.Equipment

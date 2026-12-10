@@ -1,17 +1,18 @@
 # ENTACT fixed asset update · Ticket #680138
 
-The cutover applies to Vista **EM company 1**. Dispose of the existing assets in October 2026, get Kim’s approval, then import the assets from the revised workbook with a November 2026 depreciation start. Bart coordinates the after-hours window.
+The cutover applies to Vista **EM company 1**. Dispose of the existing assets in October 2026, get Kim’s approval, then import the assets from the revised workbook with a November 2026 depreciation start. Amy, Jake, and Kim will coordinate the after-hours window.
+
+Both phases use the approved rows already staged in `dbo.BIG_EM_Assets_Import`.
 
 | Order | SQL file | Purpose |
 | --- | --- | --- |
-| 0 | [Workbook staging](00-680138-entact-load-workbook.sql) | Loads the approved workbook rows into `dbo.BIG_EM_Assets_Import` in the target database. |
 | 1 | [October disposal](01-680138-entact-dispose-october-2026.sql) | Sets blank disposal months to `10/26` on eligible existing assets and recalculates their schedules. |
 | 2 | [November import](02-680138-entact-import-november-2026.sql) | Inserts the revised workbook assets and calculates their schedules. |
 | If needed | [Table recovery](03-680138-entact-recover-asset-tables.sql) | Reverses one committed phase using its saved `BackupRunId`. |
 
 ## Run settings
 
-1. Open each script in a fresh SSMS query window so it has its own temporary tables. Select the ENTACT **test** database before testing. Run the query below by itself on the same connection to confirm the server and database. Check both values again before the production run.
+1. Open each script in a fresh SSMS query window so it has its own temporary tables. Run the query below by itself on the same connection to confirm the server and database. Check both values again before the production run.
 
    ```sql
    SELECT @@SERVERNAME AS ServerName, DB_NAME() AS DatabaseName;
@@ -27,12 +28,6 @@ The cutover applies to Vista **EM company 1**. Dispose of the existing assets in
    | `COMMIT` | Applies the phase and saves the table backups and recovery metadata in the same transaction. Copy the final `BackupRunId`, `BackupSchema`, and `BackupTablePrefix` into the cutover record. |
 
 4. Wait for the final `Result` row. Earlier result grids can appear before later checks complete. If the batch errors, save the SQL error and any `LastEquipment` and `LastAsset` values. Resolve the issue and take a fresh preview before retrying.
-
-## 0. Load the workbook staging table
-
-1. Run the [workbook loader](00-680138-entact-load-workbook.sql) in `PREVIEW` on the intended target database. It contains the 2,169 reviewed workbook rows, including the approved equipment and description corrections.
-2. Set `@ExpectedServer` and `@ExpectedDatabase` from that preview, set `@Action = 'LOAD'`, and run the batch. Confirm `Result = LOADED` or `ALREADY_LOADED` and `AssetRows = 2169`. If a populated table differs from the workbook, the loader stops and preserves its contents.
-3. Use the same `dbo.BIG_EM_Assets_Import` table for both phases. It retains the 177 blank price and life pairs from the workbook. November applies the approved $0.00 and one-month values in its plan.
 
 ## 1. October disposal
 
