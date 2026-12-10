@@ -1,0 +1,12 @@
+Company,Month,Actual Date,Journal,GL Reference,Description,GL Account,Amount
+1,6,6/10/2026,PR,WeeklyPR,ADP Taxes Paid,1015-  -  -         ,"($43,575.42)"
+1,6,6/10/2026,PR,WeeklyPR,Direct Deposit/Net Pay,1022-  -  -         ,"($119,555.47)"
+1,6,6/10/2026,PR,WeeklyPR,ADP Garnishments Paid,1015-  -  -         ,($429.19)
+1,6,6/10/2026,PR,WeeklyPR,Union Dues,2460-  -  -         ,($299.08)
+1,6,6/10/2026,PR,WeeklyPR,ER Medicare Tax Expense,2554-  -  -         ,"$2,123.73 "
+1,6,6/10/2026,PR,WeeklyPR,ER Soc Security Tax Expense,2554-  -  -         ,"$9,080.76 "
+1,6,6/10/2026,PR,WeeklyPR,ER FUTA Tax Expense,2554-  -  -         ,$867.52 
+1,6,6/10/2026,PR,WeeklyPR,ER SUI Tax Expense,2554-  -  -         ,"$5,103.83 "
+1,6,6/10/2026,PR,WeeklyPR,Per Diem,2551-  -  -         ,"$17,066.37 "
+1,6,6/10/2026,PR,WeeklyPR,Overtime,2551-  -  -         ,"$14,068.36 "
+1,6,6/10/2026,PR,WeeklyPR,Regular Time,2551-  -  -         ,"$115,548.59 "

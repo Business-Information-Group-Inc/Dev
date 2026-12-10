@@ -1,0 +1,320 @@
+-- ADP Companies
+	DECLARE	@ADPCo	TABLE
+		( PRCo		INT
+		, ADPCo		VARCHAR(10))
+
+	INSERT INTO @ADPCo
+		(PRCo, ADPCo)
+
+	SELECT	  PRCo	= BidtekValue
+			, ADPCo	= ImportValue
+	FROM IMXD
+	WHERE	ImportTemplate	= 'ADPEmpl'
+		AND XRefName		= 'PRCo'
+
+-- ADP Unions
+	DECLARE @ADPUnions TABLE
+		( UnionCode	VARCHAR(100)
+		, UnionDesc	VARCHAR(100))
+
+
+	INSERT INTO @ADPUnions
+		(UnionCode, UnionDesc)
+
+	VALUES	  ('AKCAR', 'ALASKA CARPENTERS')
+			, ('C4A', 'Superintendent')
+			, ('CAR', 'CARPENTERS WESTERN WA')
+			, ('CEM', 'CEMENT MASONS/WESTERN WA')
+			, ('CRP', 'CRP')
+			, ('CWACAR', 'CARPENTERS CENTRAL WA')
+			, ('CWALAB', 'LABORERS/CENTRAL WA')
+			, ('DIVER', 'DIVER')
+			, ('ELEC191', 'IBEW L.U. 191')
+			, ('ELEC46', 'IBEW L.U. 46')
+			, ('ELEC76', 'IBEW L.U. 76')
+			, ('EWACAR', 'E. WA & N. IDAHO CARPENTERS')
+			, ('EWALAB', 'E. WASH & N. IDAHO LABORERS')
+			, ('HICAR', 'HAWAII CARPENTERS')
+			, ('IRON', 'IRON')
+			, ('LAB', 'LABORERS/WESTERN WASH')
+			, ('LINE77', 'L.U. 77 NW LINE CONSTRUCTORS')
+			, ('NUCAR', 'NON UNION CARPENTERS')
+			, ('NULAB', 'NON-UNION LABORER')
+			, ('OP', 'OPERATING ENG/WESTERN WA')
+			, ('ORCAR', 'CARPENTERS OREGON')
+			, ('RESLAB', 'RESLAB')
+			, ('RSLAB', 'RSLAB')
+			, ('TECH46', 'TECH46')
+
+-- ADP Classes
+	DECLARE @ADPClasses TABLE
+		( Class		VARCHAR(100)
+		, ClassDesc	VARCHAR(100))
+
+	INSERT INTO @ADPClasses
+		(Class, ClassDesc)
+
+	VALUES	  ('1A','TOWER CRANE MLAWW')
+			, ('1AAA','CRANE - FRICTION MLAWW')
+			, ('65','65% GROUP III MLA AGC - DNU')
+			, ('65MLAWW','65% GROUP III MLAWW')
+			, ('70MLAWW','70% GROUP 3 MLAWW')
+			, ('75','75% GROUP III APPRENTICE')
+			, ('80','80% GROUP II AGC APPRENTICE')
+			, ('AP1','1ST PERIOD APPRENTICE - 50%')
+			, ('AP2','2ND PERIOD APPRENTICE - 58%')
+			, ('AP3','3RD PERIOD APPRENTICE -  64%')
+			, ('AP4','4TH PERIOD APPRENTICE - 70%')
+			, ('AP5','5TH PERIOD APPRENTICE - 76%')
+			, ('AP6','6TH PERIOD APPRENTICE - 82%')
+			, ('AP7','7TH PERIOD APPRENTICE - 88%')
+			, ('ASSOC','ASSOCIATE MEMBER')
+			, ('ASSTSUPT','ASSISTANT SUPERINTENDENT')
+			, ('ASSTSUPTPD','ASST SUPERINTENDENT W/PER DIEM')
+			, ('C40','40% 1ST PERIOD APPRENTICE')
+			, ('C45','45% 2ND PERIOD APPRENTICE')
+			, ('C50','50% 3RD PERIOD APPRENTICE')
+			, ('C60','60% 1ST PERIOD APPRENTICE')
+			, ('C60SR','60% 1ST PERIOD - SPECIAL RATE')
+			, ('C60ZONE','60% 1ST PERIOD ZONE PAY')
+			, ('C65','65% 2ND PERIOD APPRENTICE')
+			, ('C65PW','65% 2ND PERIOD PW')
+			, ('C65ZONE','65% 2ND PERIOD ZONE PAY')
+			, ('C70','70% 3RD PERIOD APPRENTICE')
+			, ('C70PW','70% 3RD PERIOD PW')
+			, ('C70ZONE','70% 3RD ZONE PAY')
+			, ('C70ZP','70% 3RD PERIOD W/ ZONE PAY')
+			, ('C75','75% 4TH PERIOD APPRENTICE')
+			, ('C75MATCH','75% 4TH PERIOD 401K MATCH')
+			, ('C75PD','75% 4TH PERIOD PER DIEM')
+			, ('C75SRPD','75% 4TH PERIOD SR & PER DIEM')
+			, ('C75ZONE','75% 4TH ZONE PAY')
+			, ('C80','80% 5TH PERIOD APPRENTICE')
+			, ('C80ZONE','80% 5TH ZONE PAY')
+			, ('C85','85% 6TH PERIOD APPRENTICE')
+			, ('C85A','85% AT 90% RATE')
+			, ('C85PW','85% 6TH PERIOD PW RATE')
+			, ('C90','90% 7TH PERIOD APPRENTICE')
+			, ('C90MATCH','90% 7TH PERIOD 401K MATCH')
+			, ('C90ZP','90% 7TH PERIOD WITH ZONE PAY')
+			, ('C95','95% 8TH PERIOD APPRENTICE')
+			, ('C95ZP','95% 8TH PERIOD ZONE PAY')
+			, ('CARLI','L & I  RETRAIN-DO NOT USE')
+			, ('CF','CARPENTER FOREMAN')
+			, ('CFJOB630','CARPENTER FOREMAN')
+			, ('CFJOB646','CARPENTER FOREMAN PW JOB 646')
+			, ('CFSR','CARPENTER FOREMAN SPECIAL RATE')
+			, ('CFZONE','FOREMAN')
+			, ('CFZP','FOREMAN WITH ZONE PAY')
+			, ('CG','CEMENT MASON GROUP 2')
+			, ('CL','CREW LEAD')
+			, ('CM','CEMENT MASON')
+			, ('CM50','50% CM APPRENTICE DNU')
+			, ('CM60','60% CM APPRENTICE')
+			, ('CM65','65% CM APPRENTICE')
+			, ('CM70','70% CM APPRENTICE')
+			, ('CM80','80% CM APPRENTICE')
+			, ('CM90','90% CM APPRENTICE')
+			, ('CM95','95% CM APPRENTICE')
+			, ('CMF','CEMENT MASON FOREMAN GROUP 2')
+			, ('CMGF3','CEMENT MASON GENERAL FOREMAN+3')
+			, ('DB','SECTION 3 WORKER')
+			, ('DIVER','DIVER')
+			, ('DVRSB','STAND-BY DIVER')
+			, ('DVRTENDER','DIVE TENDER')
+			, ('E40','E40 1ST PERIOD 0-1000 HRS')
+			, ('E40SR','DO NOT USE')
+			, ('E42','E42 1ST PERIOD 0 - 1000 HOURS')
+			, ('E42SR','E42 1ST PERIOD SR 0-1000 HR')
+			, ('E45SR','E45 2ND PERIOD SR 1001-2000 HR')
+			, ('E47','E47 2ND PERIOD 1001 - 2000 HRS')
+			, ('E47SR','DO NOT USE')
+			, ('E52','E52 3RD PERIOD 2001 - 3000 HRS')
+			, ('E65','E65 4TH PERIOD 3001 - 4000 HRS')
+			, ('E75','E75 6TH PERIOD 5001-6000 HOURS')
+			, ('E75SR','E75 6TH PERIOD SR 5001-6000 HR')
+			, ('E85','E85 6TH PERIOD 6501 - 8000 HRS')
+			, ('E854','E85 6TH PERIOD 6501-8000 $4')
+			, ('E85SR','E85 8TH PERIOD SR 7001-8000 HR')
+			, ('E90SR','DO NOT USE')
+			, ('FM','FOREMAN')
+			, ('FM10','FOREMAN WIREMAN $10 401K')
+			, ('FM2','FOREMAN WIREMAN $2 401K')
+			, ('FM3','FOREMAN WIREMAN $3 401K')
+			, ('FM4','FOREMAN WIREMAN $4 401K')
+			, ('FM8','FOREMAN WIREMAN $8 401K')
+			, ('FMP2','FOREMAN RATE + $2')
+			, ('FMP3','FOREMAN RATE + $3')
+			, ('FMPW','FOREMAN - JOB 586')
+			, ('FMSR','FOREMAN SPECIAL RATE')
+			, ('GF','GENERAL FOREMAN INSIDE WIREMAN')
+			, ('GF8','GENERAL FOREMAN WIRE $8 401K')
+			, ('GFSR','GENERAL FOREMAN SPECIAL RATE')
+			, ('GFSRN','GF WIREMAN SR NO 401K DED')
+			, ('GROUP1','GROUP 1 CARPENTER')
+			, ('HELPER','CARPENTER HELPER')
+			, ('III','DO NOT USE')
+			, ('IIIDOZER','GROUP III DOZER')
+			, ('IIIMLA','DO NOT USE')
+			, ('IIIMLAWW','GROUP III MLAWW')
+			, ('IV','GROUP IV OPERATING MLAWW')
+			, ('J','JOURNEYMAN RATE')
+			, ('JM','JOURNEYMAN')
+			, ('JMJOB630','JOURNEYMAN')
+			, ('JMJOB646','JOURNEYMAN CARPENTER PW JOB646')
+			, ('JMMATCH','JOURNEYMAN 401K MATCH')
+			, ('JMNP','JOURNEYMAN NON-PARTICIPANT')
+			, ('JMP2','JOURNEYMAN + $2')
+			, ('JMP25','JOURNEYMAN + $2.50')
+			, ('JMP2ZP','JOURNEYMAN + $2 ZONE PAY')
+			, ('JMP320','JOURNEYMAN + $3.20')
+			, ('JMP4','JOURNEYMAN + $4')
+			, ('JMPW','JOURNEYMAN - JOB 586 PW RATE')
+			, ('JMWW','JOURNEYMAN WW RATE')
+			, ('JMWWPD','JOURNEYMAN WW RATE PER DIEM')
+			, ('JMZONE','JOURNEYMAN W/ ZONE PAY')
+			, ('JMZP','JOURNEYMAN W/ ZONE PAY')
+			, ('JPW','JOURNEYMAN -  PW RATE')
+			, ('JW','JOURNEYMAN WIREMAN')
+			, ('JW3','JOURNEYMAN WIREMAN $3 401K')
+			, ('JW8','JOURNEYMAN WIREMAN $8 401K')
+			, ('JWSR','JOURNEYMAN WIREMAN SEATLE RATE')
+			, ('L1','GROUP 1 LABORER')
+			, ('L2','GROUP 2 LABORER')
+			, ('L2A2FM','LABORER FOREMEN L2-A2')
+			, ('L2SR','GROUP 2 LABORER A-2')
+			, ('L2ZONE','GROUP 2 LABORER ZONE PAY')
+			, ('L3','GROUP 3 LABORER')
+			, ('L3P','GROUP 3 @ GROUP IV RATE')
+			, ('L3P2','GROUP 3 LABORER + $2')
+			, ('L3P3','GROUP 3 LABORER + $3')
+			, ('L3ZP','GROUP 3 WITH ZONE PAY')
+			, ('L4','GROUP 4 LABORER')
+			, ('L4P1','GROUP 4 LABORER + $1')
+			, ('L5','GROUP 5 LABORER')
+			, ('L5A','GROUP 5A LABORER')
+			, ('L5P4','GROUP 5 RATE + 4/HR')
+			, ('L5ZP','GROUP 5A LABORER ZONE PAY')
+			, ('L60','60% RES LAB APPRENTICE')
+			, ('L70','70% RES LAB APPENTICE')
+			, ('L80','80% RES LAB APPRENTICE')
+			, ('L90','90% RES LAB APPRENTICE')
+			, ('LA60','60% LABORER APPRENTICE')
+			, ('LA60ZP','60% LABORER APPRENTICE ZONEPAY')
+			, ('LA70','70% LABORER APPRENTICE')
+			, ('LA80','80% LABORER APPRENTICE')
+			, ('LA85','85% LABORER APPRENTICE')
+			, ('LA85ZP','85% LABORER APPRENTICE ZONEPAY')
+			, ('LA90','90% LABORER APPRENTICE')
+			, ('LA90ZONE','90% LABORER APPRENTICE ZONE PA')
+			, ('LA95','95% LABORER APPRENTICE')
+			, ('LA95GV','95% GROUP V LABORER APPRENTIC')
+			, ('LEAD','JOURNEYMAN LEAD')
+			, ('LEADP1','LEADMAN RATE + $1')
+			, ('LEADP15','LEADMAN RATE + $1.50')
+			, ('LEADP2','LEADMAN + $2')
+			, ('LEADP2ZP','LEAD + $2 WITH ZONE PAY')
+			, ('LEADWW','LEADMAN WW RATE')
+			, ('PD65','PILEDRIVER 65% APPRENTICE')
+			, ('PD70','PILEDRIVER 70% APPRENTICE')
+			, ('PD75','PILEDRIVER 75% APPRENTICE')
+			, ('PJM','PILEDRIVER JOURNEYMAN')
+			, ('RS1','RES 1ST PERIOD APPRENTICE')
+			, ('RS2','RES 2ND PERIOD APPRENTICE')
+			, ('RS3','RES 3RD PERIOD APPRENTICE')
+			, ('RS4','RES 4TH PERIOD APPRENTICE')
+			, ('SHOP','RENTAL/SHOP PROGRAM MANAGER')
+			, ('SUPT','SUPERINTENDENT')
+			, ('UO','URD OPERATOR')
+			, ('WFM','WORKING FOREMAN')
+			, ('WFM2','FOREMAN + 2 (WW RATE)')
+			, ('WFM4','FOREMAN+4 (WW RATE)')
+			, ('WJM','JM (West Wa Rate)')
+			, ('WJMP2','JM  (West WA JM +2 Rate)')
+			, ('WLEAD','LEAD (WW RATE)')
+			, ('WW70PD','70% 3RD WW Rate W/PER DIEM')
+			, ('WWFM','FOREMAN - WW RATE')
+			, ('WWJMPD','JM - WW RATE W/ PER DIEM')
+
+-- Vista CraftClasses
+	DECLARE @VistaCraftClasses TABLE
+		( PRCo		INT
+		, Craft		VARCHAR(100)
+		, CraftDesc	VARCHAR(100)
+		, Class		VARCHAR(100)
+		, ClassDesc	VARCHAR(100))
+
+	INSERT INTO @VistaCraftClasses
+		(PRCo, Craft, CraftDesc, Class, ClassDesc)
+
+	SELECT DISTINCT 
+		  PRCo		= PRCC.PRCo
+		, Craft		= PRCC.Craft
+		, CraftDesc	= PRCM.Description
+		, Class		= PRCC.Class
+		, ClassDesc	= PRCC.Description
+	FROM bPRCC PRCC
+		JOIN bPRCM PRCM
+			ON	PRCC.PRCo	= PRCM.PRCo
+			AND PRCC.Craft	= PRCM.Craft
+		JOIN @ADPCo ADP
+			ON	PRCC.PRCo	= ADP.PRCo
+
+-- ADPEmpl XRef - Craft
+	; WITH IMXD_CRAFT_CTE AS(
+		SELECT DISTINCT 
+			  ImportTemplate	= 'ADPEmpl'
+			, XRefName			= 'Craft'
+			, ImportValue		= ADPU.UnionCode
+			, BidtekGroup		= NULL
+			, BidtekValue		= A.Craft
+			, RecordType		= 'PREH'
+		FROM @ADPUnions ADPU
+			LEFT OUTER JOIN @VistaCraftClasses A
+				ON	A.Craft		= ADPU.UnionCode)
+	
+	INSERT INTO bIMXD
+		(ImportTemplate, XRefName, ImportValue, BidtekGroup, BidtekValue, RecordType)
+
+	SELECT	  ImportTemplate
+			, XRefName
+			, ImportValue
+			, BidtekGroup
+			, BidtekValue
+			, RecordType
+	FROM IMXD_CRAFT_CTE A
+	WHERE NOT EXISTS(SELECT 1 FROM bIMXD B WHERE A.ImportTemplate = B.ImportTemplate AND A.XRefName = B.XRefName AND A.ImportValue = B.ImportValue)
+	
+-- ADPEmpl XRef - Class
+	; WITH IMXD_CLASS_CTE AS(
+		SELECT DISTINCT
+			  ImportTemplate	= 'ADPEmpl'
+			, XRefName			= 'Class'
+			, ImportValue		= A.Class
+			, BidtekGroup		= NULL
+			, BidtekValue		= M.Class
+			, RecordType		= 'PREH'
+		FROM @ADPClasses A
+			OUTER APPLY(	SELECT TOP 1  V.Class
+										, MatchType	= CASE	WHEN A.Class = V.Class THEN 1
+															WHEN A.Class = dbo.cfnBIG_RemoveSpecialCharacters(V.Class) THEN 2
+															WHEN UPPER(LTRIM(RTRIM(A.ClassDesc))) = UPPER(LTRIM(RTRIM(V.ClassDesc))) THEN 3 END
+							FROM @VistaCraftClasses V
+							WHERE	A.Class = V.Class
+								OR	A.Class	= dbo.cfnBIG_RemoveSpecialCharacters(V.Class)
+								OR	UPPER(LTRIM(RTRIM(A.ClassDesc))) = UPPER(LTRIM(RTRIM(V.ClassDesc)))
+							ORDER BY CASE	WHEN A.Class = V.Class THEN 1
+															WHEN A.Class = dbo.cfnBIG_RemoveSpecialCharacters(V.Class) THEN 2
+															WHEN UPPER(LTRIM(RTRIM(A.ClassDesc))) = UPPER(LTRIM(RTRIM(V.ClassDesc))) THEN 3 END , V.Class) M)
+
+	INSERT INTO bIMXD
+		(ImportTemplate, XRefName, ImportValue, BidtekGroup, BidtekValue, RecordType)
+
+	SELECT	  ImportTemplate
+			, XRefName
+			, ImportValue
+			, BidtekGroup
+			, BidtekValue
+			, RecordType
+	FROM IMXD_CLASS_CTE A
+	WHERE NOT EXISTS(SELECT 1 FROM bIMXD B WHERE A.ImportTemplate = B.ImportTemplate AND A.XRefName = B.XRefName AND A.ImportValue = B.ImportValue)

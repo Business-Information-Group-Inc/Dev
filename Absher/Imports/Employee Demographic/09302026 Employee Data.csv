@@ -1,0 +1,503 @@
+PR Company,Employee Number,Last Name,First Name,Address,City,State,Zip Code,Address line 2,Email Address,Work Contact: Work Email,Phone Number,Social Security Number,Race,Sex,Birth Date,Hire Date,Termination Date,PR Group,PR Department Code,Craft,Class ,Insurance Code,Unemployment State,Insurance State,Earnings Code,Hourly Rate,Active?
+1,030010,Absher,Daniel,3816 East Mercer Way,Mercer Island,WA,98040,,,dan.absher@absherco.com,+1 (253) 606-6798,535-52-1980,1,M,04/30/1958,06/01/1985,,1,006971, ,,AB7101,WA,WA,1,57.69230,Y
+1,030305,Absher,Kyle,4414 North 10Th Street,Tacoma,WA,98406,,,kyle.absher@absherco.com,+1 (253) 365-0310,534-11-1748,1,M,02/13/1981,05/29/2001,,1,006411, ,,AB4900,WA,WA,1,86.50000,Y
+1,030954,Ackerman,Jeremy,22 Lavon Lane,Malaga,WA,98828,,,Jeremy.Ackerman@absherco.com,+1 (253) 307-9784,531-19-6984,9,M,01/10/1990,12/04/2017,,1,006401, ,,AB4911,WA,WA,1,72.15000,Y
+1,031102,Adams,Randy,15314 9Th Ave E,Tacoma,WA,98445,,rjadamsak12@gmail.com,randy.adams@absherco.com,+1 (907) 244-6116,574-98-4009,1,M,04/06/1989,07/05/2022,,1,005030, ,,AB4900,WA,WA,1,81.92310,Y
+1,031253,Adams,Brent,22612 4th Avenue Southeast,Bothell,WA,98021,,adamsjbrent@gmail.com,brent.adams@absherco.com,+1 (425) 325-8601,247-61-9647,1,M,12/09/1969,02/23/2026,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,69.71150,Y
+1,012665,Allen,Elijah,70 Hoh Pl,La Conner,WA,98257,,ELIJAH.ALLEN@test.com,,+1 (360) 270-8884,432-61-9927, ,M,12/03/1986,07/01/2024,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031089,Allen,Matthew,28028 Maple Ridge Way Se,Maple Valley,WA,98038,,matthewryanallen@outlook.com,matt.allen@absherco.com,+1 (360) 713-1703,534-88-2115,1,M,04/05/1981,03/21/2022,,1,005030, ,,AB4900,WA,WA,1,71.93510,Y
+1,304,Allgier,Glen,18750 A Blueberry Ln,Monroe,WA,98272,,bkquarterback16@gmail.com,glen.allgier@nuuco.com,+1 (425) 426-6292,520-96-4374,1,M,11/28/1976,07/31/2024,,1,005035,ELEC46,EFM2,NU0601,WA,WA,1,0.00000,Y
+1,625,Altizer,Carl,14710 148th St. East,Orting,WA,98360,,carlbaltizer@gmail.com,carl.altizer@totalrentals.com,+1 (253) 282-1811,537-39-7487, ,M,03/04/1998,01/26/2026,,1,006252, ,,TR1106,WA,WA,1,27.00000,Y
+1,012792,Amaya,Jose,1105 Methow Street,Wenatchee,WA,98801,,jaxxon1717@gmail.com,,+1 (509) 470-9720,538-92-3385, ,M,08/17/1983,03/16/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,031201,Anderson,Ryan,31407 27Th Ave Sw,Federal Way,WA,98023,,ryan.d.anderson9689@gmail.com,ryan.anderson@absherco.com,+1 (206) 850-2721,538-41-7585,1,M,02/11/1999,03/10/2025,,1,006416, ,,AB4900,WA,WA,1,38.70190,Y
+1,1083,Anderson,Colton,451 Dunnagan Avenue,Cle Elum,WA,98922,,,Colton.Anderson@Absherco.com,+1 (509) 304-4192,534-21-0271,5,M,10/19/1990,06/10/2013,,1,005030, ,,AB4900,WA,WA,1,68.33650,Y
+1,012780,Aragon,Aaron,14612 Dodson Road Northwest,Ephrata,WA,98823,,nogaranoraa@gmail.com,aaron.aragon@absherco.com,+1 (509) 289-9763,519-13-2899,1,M,07/25/1978,02/23/2026,,1,005035,EWACAR,CFZP,AB0518,WA,WA,1,0.00000,Y
+1,012670,Austin,David,15509 Carbonado S Prairie Rd,Buckley,WA,98321,,davidaustin278@gmail.com,,+1 (253) 455-4446,538-92-8624,1,M,09/12/1969,07/22/2024,,1,005035,LAB,L5A,0518,WA,WA,1,0.00000,Y
+1,326,Badger,Daniel,512 Mountain View Ave,Buckley,WA,98321,,akamitts@gmail.com,daniel.badger@nuuco.com,,538-98-1433, ,M,01/22/1986,11/24/2025,,1,005035,ELEC46,JW,NU0601,WA,WA,1,0.00000,Y
+1,2003,Balanzar,Juan,915 Thurston Ave Ne,Olympia,WA,98506,,casalaguna10@gmail.com,,,537-31-0119, ,M,07/21/1971,05/21/2025,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031069,Baltazar Beller,Amy,2008 E. 60Th St,Tacoma,WA,98404,,amybeller@outlook.com,Amy.Beller@Absherco.com,+1 (208) 404-3207,534-29-3843,1,F,09/28/1993,10/11/2021,,1,005030, ,,AB4900,WA,WA,1,47.50000,Y
+1,1072,Barker,Pete,3111 Country Club Loop NW,Olympia,WA,98502,,barkerpk@hotmail.com,peter.barker@absherco.com,+1 (360) 402-9721,539-02-1833,1,M,02/26/1973,02/15/2013,,1,005034,C4A,ASSTSUPT,AB0518,HI,HI,1,75.92690,Y
+1,1072,Barker,Pete,3111 Country Club Loop NW,Olympia,WA,98502,,barkerpk@hotmail.com,peter.barker@absherco.com,+1 (360) 402-9721,539-02-1833,1,M,02/26/1973,02/15/2013,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,75.92690,Y
+1,031302,Barlow,Tanner,1514 Westwood Avenue,Wenatchee,WA,98801,Unit 6,tanneribe@gmail.com,Tanner.Barlow@Absherco.com,+1 (541) 740-7353,542-61-3175,1,M,11/10/2001,07/29/2026,,1,006401, ,,AB4911,WA,WA,1,39.66350,Y
+1,343,Barnett,Minda,3221 95th Drive Southeast,Lake Stevens,WA,98258,,mmbarnett2003@gmail.com,mmbarnett2003@gmail.com,+1 (425) 205-5575,247-55-5134,1,F,04/21/1983,09/08/2026,,1,005035,ELEC191,JW,NU0601,WA,WA,1,0.00000,Y
+1,031225,Barrow,Jesse,9214C 20Th Ave Sw,Seattle,WA,98106,,Jesse368@pacbell.net,jesse.barrow@absherco.com,+1 (415) 335-1089,606-54-2123, ,M,12/26/1990,06/09/2025,,1,005030, ,,AB4900,WA,WA,1,50.00000,Y
+1,1641,Barry,Corey,1208 31St Street Nw,Puyallup,WA,98371,,coreybarry84@gmail.com,Corey.Barry@absherco.com,+1 (253) 797-2721,533-96-8792,1,M,03/30/1984,10/23/2017,,1,005034,C4A,SUPT,AB4900,WA,WA,1,84.72780,Y
+1,031244,Bateman,Barron,2272 S Nevada CT B206,East Wenatchee,WA,98802,,barroniiv@gmail.com,,,230-67-1292,1,N,06/08/1993,12/03/2025,,1,005035,CWACAR,JM,0518,WA,WA,1,32.64000,Y
+1,012842,Bell,Kaleb,820 Hill Road,Aberdeen,WA,98520,,kalebrbell@icloud.com,,+1 (360) 589-2393,533-37-2125,1,M,11/28/1996,07/29/2026,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,606,Bell,James,15619 38Th Ave Ct E,Tacoma,WA,98446,,jamesandjen95@yahoo.com,james.bell@totalrentals.com,+1 (253) 307-0466,530-98-8342,1,M,01/08/1975,01/01/2025,,1,006151, ,,TR1106,WA,WA,1,57.69230,Y
+1,612,Bell,Daniel,10616 135Th Ave Nw,Gig Harbor,WA,98329,,danielbell.khss@gmail.com,daniel.bell@totalrentals.com,+1 (253) 203-5796,530-98-8402,1,M,10/22/1981,01/20/2025,,1,006152, ,,TR1106,WA,WA,1,41.00000,Y
+1,2090,Beller,Brian,12015 - 106Th St. Kpn,Gig Harbor,WA,98329,,,Brian.Beller@Absherco.com,+1 (253) 514-9679,538-82-6637,1,M,01/16/1963,12/02/1998,,1,005034,C4A,SUPT,AB4900,WA,WA,1,77.92500,Y
+1,031271,Bentley,Krista,9606 101st Avenue Northeast,Arlington,WA,98223,,krista_bentley@yahoo.com,krista.bentley@absherco.com,+1 (425) 754-8836,545-73-0031,1,F,08/05/1982,04/27/2026,,1,005030, ,,AB4900,WA,WA,1,52.88460,Y
+1,323,Beritich,Anthony,1315 So. Tyler St.,Tacoma,WA,98405,,adberitich@yahoo.com,,+1 (253) 267-2946,539-88-8200, ,N,10/09/1966,10/13/2025,,1,005035,LAB,L5A,NU0219,WA,WA,1,0.00000,Y
+1,012717,Bethel,Mark,10170 Mckinley Ave E,Tacoma,WA,98445,,mark.bethel@gmail.com,,+1 (253) 244-1762,539-98-5130,1,M,02/21/1970,04/15/2025,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012827,Bindara,Travis,1723 Lake Samish Road,Bellingham,WA,98229,,Bindara.works@gmail.com,,+1 (360) 230-9675,536-17-3129,1,M,05/24/1987,06/22/2026,09/25/2026,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,N
+1,030175,Binger,Aaron,2900 Nw Cascade,East Wenatchee,WA,98802,,bingeraj@gmail.com,aaron.binger@absherco.com,+1 (253) 468-2852,532-19-7090,1,M,08/21/1981,01/09/2006,,1,006101, ,,AB4900,WA,WA,1,101.25000,Y
+1,031170,Black,Brian,12831 175Th Ave Se,Snohomish,WA,98290,,brian.black@eagles.usm.edu,brian.black@absherco.com,+1 (425) 308-0556,518-17-7141,1,M,07/18/1986,10/07/2024,,1,005030, ,,AB4900,WA,WA,1,72.00000,Y
+1,030828,Blakeman,Jared,2315 Whiteman Rd Sw,Lakebay,WA,98349,,jaredblakeman@gmail.com,Jared.Blakeman@Absherco.com,+1 (509) 312-9413,625-54-5692,1,M,07/24/1991,05/27/2014,,1,005030, ,,AB4900,WA,WA,1,70.25000,Y
+1,012863,Blancas,Alberto,1214 South Division Street,Moses Lake,WA,98837,,9.blancas@mc.com,,+1 (253) 332-9783,605-66-1030, ,M,06/02/1971,09/24/2026,,1,005035,EWALAB,L2,AB0518,WA,WA,1,0.00000,Y
+1,030848,Blanco,Francisco,10713 10th Street Court East,Edgewood,WA,98372,,fjblanco2092@gmail.com,Francisco.Blanco@Absherco.com,+1 (253) 414-8201,109-80-9584, ,M,09/16/1992,06/29/2015,,1,005030, ,,AB4900,WA,WA,1,70.25000,Y
+1,031276,Blokker,Ryan,3422 12th Avenue West,Seattle,WA,98119,,ryan.blokker21@gmail.com,Ryan.blokker@absherco.com,+1 (206) 794-5117,537-51-4621,1,M,09/28/2002,06/08/2026,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,030922,Bockman-Pedersen,Erik,P.O. Box 1094,Orting,WA,98360,,,erik.bockmanpedersen@absherco.com,+1 (727) 735-7020,064-80-6809, ,M,12/04/1991,12/31/2016,,1,006411, ,,AB4900,WA,WA,1,55.28800,Y
+1,031198,Boggs,Shawna,2607 182nd Street Southeast,Bothell,WA,98012,,Shawnaboggs2010@yahoo.com,shawna.boggs@absherco.com,+1 (512) 484-1643,585-51-1969,1,F,05/29/1970,02/03/2025,,1,005030, ,,AB4900,WA,WA,1,63.75000,Y
+1,030969,Bond,Justin,283 Gatliff Dr,Tieton,WA,98947,,,Justin.Bond@absherco.com,+1 (509) 949-1534,538-06-0641,1,M,12/13/1980,06/18/2018,,1,005030, ,,AB4900,WA,WA,1,77.42550,Y
+1,031140,Bond,Richard,1329 118Th Pl Sw,Everett,WA,98204,,arichardbond@gmail.com,rick.bond@absherco.com,+1 (360) 720-3471,622-48-3732,4,M,01/22/1991,10/02/2023,,1,005030, ,,AH4904,WA,WA,1,33.49840,Y
+1,333,Bond,Christopher,26306 173rd Street,Buckley,WA,98321,,cbond70@msn.com,,+1 (206) 730-0217,538-96-3257,1,M,01/05/1970,06/12/2026,,1,005035,ELEC46,EFM,NU0601,WA,WA,1,0.00000,Y
+1,012849,Bosteder,Thomas,5202 South 12th Street #2e,Tacoma,WA,98465,,tbosteder2012@gmail.com,tbosteder2012@gmail.com,+1 (253) 861-2206,538-29-5823,1,M,03/01/1994,08/03/2026,,1, ,CAR,AP3,AB0518,WA,WA,1,0.00000,Y
+1,031177,Bourbonnie,Austin,P.O. Box 66,Elbe,WA,98338,,Bourbonnieaj@gmail.com,austin.bourbonnie@absherco.com,+1 (253) 397-6808,535-25-8064,1,M,05/08/1991,11/11/2024,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,67.93460,Y
+1,012845,Bouwens,Scott,558 Klamath Drive,La Conner,WA,98257,,scottbowens@gmail.com,,+1 (360) 466-8269,538-72-5430,1,M,06/01/1969,07/30/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,026684,Bowens,Ana,6118 120th Street Southwest,Lakewood,WA,98499,,ana.bell.0805@gmail.com,ana.bowens@absherco.com,+1 (206) 403-7376,532-41-8603, ,F,08/05/1998,04/13/2026,,1,006912, ,,AH4904,WA,WA,1,36.50000,Y
+1,031059,Bower,Carson,23484 Guinness Pl Nw,Poulsbo,WA,98370,,carsonbower@icloud.com,carson.bower@absherco.com,+1 (360) 509-0326,534-43-6866,1,M,08/18/1999,06/14/2021,,1,005030, ,,AB4900,WA,WA,1,52.20000,Y
+1,031116,Bowman,Phil,15233 Chumstick Hwy,Leavenworth,WA,98826,,bowmanp19@gmail.com,phil.bowman@absherco.com,+1 (509) 899-7328,530-11-9920,1,M,07/19/1985,11/28/2022,,1,005030, ,,AB4900,WA,WA,1,69.32690,Y
+1,012797,Boyd,Payton,1132 Road C Northeast,Moses Lake,WA,98837,,paytonfran@gmail.com,,,534-51-9226,5,M,12/26/2002,03/23/2026,,1,005035,EWACAR,C80ZP,AB0518,WA,WA,1,0.00000,Y
+1,030821,Boyd,Gregory,8801 27Th St W. Unit 16B,University Place,WA,98466,,,greg.boyd@absherco.com,+1 (253) 278-1715,517-60-9038,1,M,06/28/1952,02/06/2014,,1,006302, ,,AB4900,WA,WA,1,70.00000,Y
+1,031058,Boyd,Joshua,206 Brandywine Ave,Dupont,WA,98327,,joshua.boyd@cwu.edu,joshua.boyd@absherco.com,+1 (253) 405-4743,516-04-6508, ,M,11/09/1973,06/14/2021,,1,006301, ,,AB4900,WA,WA,1,75.75000,Y
+1,031301,Bradley,Jake,181 Berggren Rd,Eatonville,WA,98328,,gsxrjakeb@gmail.com,Jake.Bradley@absherco.com,+1 (360) 580-4879,537-15-9585,1,M,06/03/1989,08/10/2026,,1, , ,,AB4900,WA,WA,1,81.73000,Y
+1,030971,Braithwaite,Jeremy,11901 241St Ct E,Graham,WA,98338,,jbraithwaite33@gmail.com,Jeremy.Braithwaite@absherco.com,+1 (253) 377-8955,531-02-2580,1,M,01/09/1979,06/25/2018,,1,005030, ,,AB4900,WA,WA,1,66.34610,Y
+1,026688,Brandon,Kenani,3520 South Tyler Street,Tacoma,WA,98409,,kenanib@gmail.com,kenani.brandon@absherco.com,+1 (253) 332-0770,576-82-5593,1,F,07/12/1978,08/24/2026,,1,006510, ,,AB4904,WA,WA,1,65.50000,Y
+1,031082,Brandt,Wyatt,726 Sw Mccrohan St,Oak Harbor,WA,98277,,brandtsconstruction@gmail.com,wyatt.brandt@absherco.com,+1 (907) 315-1397,543-29-5627,1,M,08/27/1987,02/14/2022,,1,005030, ,,AB4900,WA,WA,1,82.42070,Y
+1,031119,Brantley,Chloe,645 W Nickerson St Apt 202,Seattle,WA,98119,,chloe.ae.brantley@gmail.com,chloe.brantley@absherco.com,+1 (206) 992-0151,260-91-1989,2,F,02/13/1995,01/09/2023,,1,005030, ,,AB4900,WA,WA,1,46.80000,Y
+1,012850,Brekke,Joshua,3211 South Tyler Street,Tacoma,WA,98409,,BrekkeJ5@yahoo.com,,+1 (253) 732-9212,257-91-0281,1,M,11/30/1994,08/03/2026,,1,005035,CAR,AP8,AB0518,WA,WA,1,0.00000,Y
+1,321,Brinson,William,8759 Kendall Rd,Maple Falls,WA,98266,,brinsowj@gmail.com,william.brinson@nuuco.com,+1 (360) 483-7663,538-23-8174, ,M,10/08/1988,09/30/2025,,1,005035,LINE77,UO,NU0219,WA,WA,1,0.00000,Y
+1,031293,Briola,Lee,11421 Clear Creek Rd NW D109,Silverdale,WA,98383,,lee_briola@yahoo.com,lee.briola@absherco.com,+1 (716) 419-2419,586-60-8957,1,M,09/09/1965,06/08/2026,,1,006301, ,,AB4900,WA,WA,1,64.90380,Y
+1,325,Brodie,Schaun,19309 SE 344th St.,Auburn,WA,98092,,schaunjamesbrodie@gmail.com,schaun.brodie@nuuco.com,+1 (206) 841-4409,536-08-0084, ,M,06/24/1976,11/07/2025,,1,005035,ELEC46,EGF,NU0601,WA,WA,1,0.00000,Y
+1,1868,Brooks,Jennifer,29601 40Th Pl South,Auburn,WA,98001,,Jennifer.Brooks@test.com,,,538-88-3910,1,F,02/01/1979,01/08/2020,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,1749,Brown,Lewis,4227 S Meridian Ste D331,Puyallup,WA,98373,,lewbrown1127@gmail.com,,+1 (206) 396-6001,491-78-1767,2,M,10/24/1975,03/19/2018,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,2011,Brumbaugh,Gary,1605 Puget St,Shelton,WA,98584,,g.brumbaugh1692@gmail.com,gary.brumbaugh@absherco.com,+1 (360) 349-1692,549-51-5154,1,M,05/09/1969,01/15/2018,,1,005030, ,,AB4900,WA,WA,1,52.35580,Y
+1,031012,Brunner,Crystel,11811 211Th Ave East,Bonneylake,WA,98391,,crystel31088@icloud.com,crystel.brunner@absherco.com,+1 (253) 670-1736,531-17-3736,1,F,03/10/1988,06/18/2019,,1,006912, ,,AH4904,WA,WA,1,36.36500,Y
+1,1617,Brust,Christopher,9965 Jimi Pl Sw,Port Orchard,WA,98367,,Christopher.Brust@test.com,,,535-94-6283,1,M,05/12/1970,09/05/2017,,1,005035,LAB,L3G4,AB0518,WA,WA,1,0.00000,Y
+1,030808,Buckley,Adam,6401 N 42Nd St,Tacoma,WA,98407,,adam.c.buckley@gmail.com,Adam.Buckley@Absherco.com,+1 (703) 795-0538,226-35-4743,1,M,02/13/1985,06/03/2013,,1,006101, ,,AB4900,WA,WA,1,103.48560,Y
+1,012644,Bui,Hung,20490 137Th Ave Se,Kent,WA,98042,,buihung0930@gmail.com,,+1 (425) 777-6335,538-51-0319,4,M,09/30/1990,02/05/2024,,1,005035,CAR,C95,AB0518,WA,WA,1,0.00000,Y
+1,031131,Burkhardt,Leah,3220 California Ave SW,Seattle,WA,98116,Apt. 218,lburkhardt516@gmail.com,leah.burkhardt@absherco.com,+1 (443) 699-6378,215-59-5599,1,F,10/30/2000,06/26/2023,,1,005030, ,,AB4900,WA,WA,1,45.90000,Y
+1,031258,Cain,Michael,6904 W Yellowstone Ave,Kennewick,WA,99336,,caincoconst@gmail.com,Michael.Cain@absherco.com,+1 (509) 579-9395,541-88-4819,1,M,05/02/1970,03/09/2026,,1,005030, ,,AH4904,WA,WA,1,38.00000,Y
+1,3215,Callahan,Joshua,5127 Siskiyou Loop Se,Olympia,WA,98501,,,joshua.callahan@absherco.com,+1 (360) 790-5096,025-68-1057,1,M,05/05/1979,04/15/2015,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,012654,Campos,Phillip,1678 S Geiger St,Tacoma,WA,98465,,mr.phillip.campos@gmail.com,,+1 (253) 579-3579,546-67-0141, ,M,12/13/1979,03/13/2024,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,3030,Cannon,Maxwell,313 Farallone Ave,Fircrest,WA,98466,,mccannon7@gmail.com,Max.Cannon@absherco.com,+1 (253) 279-9282,532-11-0709,1,M,08/01/1980,05/21/2018,,1,005034,C4A,SUPT,AB4900,WA,WA,1,78.42450,Y
+1,031043,Carpenter,Jeffrey,5297 Chris Street,West Richland,WA,98353,,carpenterjeffrey103@gmail.com,jeffrey.carpenter@absherco.com,+1 (801) 209-2699,565-99-2354,1,M,05/27/1985,08/10/2020,,1,005030, ,,AB4900,WA,WA,1,60.37500,Y
+1,031197,Carter,Mason,1730 22Nd Ave Apt W225,Seattle,WA,98122,,masoncarter438@gmail.com,mason.carter@absherco.com,+1 (540) 333-6712,229-83-6499,1,M,03/14/1999,02/10/2025,,1,005030, ,,AB4900,WA,WA,1,72.43030,Y
+1,1360,Carter,Jason,15109 Se 4Th St,Vancouver,WA,98684,,Carterjm72@gmail.com,jason.carter@absherco.com,+1 (360) 991-7425,538-04-1176,1,M,07/18/1972,02/10/2025,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,64.93750,Y
+1,3280,Carter,Jeffrey,4442 - 52Nd Pl. S.W.,Seattle,WA,98116,,,jeff.carter@absherco.com,+1 (206) 919-8417,536-76-2588,1,M,07/13/1961,12/30/2002,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,73.42930,Y
+1,012460,Castro,Luis,706 Index Street,Omak,WA,98841,,luiscastro98841@gmail.com,,+1 (509) 322-4595,610-86-3372, ,N,05/03/1991,10/13/2025,,1,005035,NULAB,JM,AB0518,WA,WA,1,0.00000,Y
+1,012799,Cattell,Matthew,7726 203rd Avenue Southeast,Snohomish,WA,98290,,matthewdcattell@gmail.com,,,471-21-1257,1,M,07/03/1988,03/23/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031115,Cedarland,Joel,6608 101St St Nw,Gig Harbor,WA,98332,,joelcedarland@gmail.com,joel.cedarland@absherco.com,+1 (253) 514-3276,534-17-6277,1,M,03/26/1985,10/24/2022,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,74.42840,Y
+1,623,Ceja Blanco,Juan Carlos,5114 122nd Street SE,Everett,WA,98208,,abbeyswork@hotmail.com,juan.ceja-blanco@totalrentals.com,+1 (425) 314-0419,425-31-4041, ,M,07/15/1976,01/05/2026,,1,006152, ,,TR1106,WA,WA,1,35.00000,Y
+1,131,Chafen,Marcus,11845 44th Avenue South,Tukwila,WA,98178,,marcuschafen1@gmail.com,marcus.chafen@nuuco.com,+1 (706) 589-8403,671-01-6577,2,M,02/25/1998,06/01/2026,,1,005030, ,,NU4900,WA,WA,1,47.11540,Y
+1,031153,Chambers,Adam,412 Sumner Ave,Sumner,WA,98390,,adamrchambers@gmail.com,adam.chambers@absherco.com,+1 (253) 359-1503,532-84-0123,1,M,12/15/1978,04/29/2024,,1,005030, ,,AB4900,WA,WA,1,90.50000,Y
+1,1474,Chandler,Evan,10111 438Th St Ct E,Eatonville,WA,98328,,Evan.Chandler@test.com,,,537-27-6113,1,M,04/05/1993,08/13/2018,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012824,Chavez,Joel,6139 South Thompson Avenue,Tacoma,WA,98408,,ChavesHernandezJoel@gmail.com,,+1 (206) 778-0573,622-82-4512, ,M,06/26/1995,06/22/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031212,Chavez,Mary,11809 130Th Ave Ct E,Puyallup,WA,98374,,maryrose.chavez@gmail.com,mary.chavez@absherco.com,+1 (323) 356-3071,618-22-7099,1,F,09/09/1987,04/07/2025,,1,005030, ,,AB4900,WA,WA,1,60.12620,Y
+1,031194,Cheney,James,8212 162Nd St Ne,Arlington,WA,98223,,Christian.cheney@hotmail.com,james.cheney@absherco.com,+1 (425) 229-8610,647-24-5966,1,M,01/25/1995,01/13/2025,,1,005030, ,,AB0518,WA,WA,1,67.93460,Y
+1,012286,Cheth,Seven,9300 S 203Rd Pl,Kent,WA,98031,,,seven.cheth@absherco.com,+1 (253) 226-5423,537-96-7088, ,M,03/23/1980,09/03/2019,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012718,Cheung,Enoch,1625 Walnut St,Everett,WA,98201,,enochch2003@yahoo.com,,+1 (206) 582-9070,139-92-2301,4,M,01/11/1974,04/15/2025,,1,005035,LAB,L5,AB0518,WA,WA,1,0.00000,Y
+1,030420,Christianson,James,1812 - 226Th Pl Ne,Sammamish,WA,98074,,,james.christianson@absherco.com,+1 (206) 409-7691,537-08-8821,1,M,03/04/1980,06/26/2002,,1,006971, ,,AB7101,WA,WA,1,180.28850,Y
+1,030195,Chu,Jae,2609 22Nd Ave Ct Nw,Gig Harbor,WA,98335,,,jae.chu@absherco.com,+1 (808) 388-5371,535-80-2590,4,M,03/05/1969,06/07/1990,,1,006101, ,,AB7101,WA,WA,1,121.00000,Y
+1,031127,Chu,Terra,2609 22Nd Ave Ct Nw,Gig Harbor,WA,98335,,,Terra.Chu@absherco.com,+1 (253) 576-1264,538-51-2899,4,F,04/29/2003,05/15/2023,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,031144,Clark,Thomas,P.O. Box 2826,Oak Harbor,WA,98277,,tomclark86@mail.com,tom.clark@absherco.com,+1 (360) 720-8829,534-02-8291,1,M,06/14/1986,10/23/2023,,1,005030, ,,AB4900,WA,WA,1,72.92980,Y
+1,012813,Coduti,Caleb,12205 West Baseline Road,Quincy,WA,98848,,calebcoduti23@yahoo.com,,+1 (509) 797-1610,544-71-5533,1,M,10/13/2006,05/04/2026,,1,005035,CWACAR,C85,AB0518,WA,WA,1,0.00000,Y
+1,031252,Coduti,Josh,9967 HIGHWAY 28 W,Quincy,WA,98848,,CODUTIROCKS@YAHOO.COM,josh.coduti@absherco.com,+1 (509) 794-8685,541-25-6832, ,M,03/02/1980,02/09/2026,09/28/2026,1,005030, ,,AB4900,WA,WA,1,72.11540,N
+1,622,Colling,Philip,6516 21st Dr. NE,Tulalip,WA,98271,,phydid@gmail.com,phil.colling@totalrentals.com,+1 (206) 432-0688,536-88-4118, ,M,07/11/1981,10/27/2025,,1,006152, ,,TR1106,WA,WA,1,29.25000,Y
+1,012465,Collins,Joe,20830 25Th Ave S,Seatac,WA,98198,,jcollins98106@gmail.com,,+1 (206) 251-5960,535-98-4992,6,M,10/25/1985,03/07/2022,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031146,Conde,Edgar,7625 216Th St E,Graham,WA,98338,,econde1007@outlook.com,edgar.conde@absherco.com,+1 (253) 592-3064,532-43-9653, ,M,06/14/1999,12/04/2023,,1,006401, ,,AB4911,WA,WA,1,43.45000,Y
+1,129,Cooper,Keely,4975 120th Avenue Southeast,Bellevue,WA,98006,,keely.a.cooper@gmail.com,keely.cooper@nuuco.com,+1 (206) 794-7227,536-25-9613,1,F,01/05/1992,03/30/2026,,1,005030, ,,NU4900,WA,WA,1,36.05760,Y
+1,1370,Cordes,Braden,36616 2nd Avenue South,Roy,WA,98580,,,braden.cordes@absherco.com,+1 (253) 359-5348,539-23-2957,1,M,10/07/1991,02/25/2015,,1,005035,CAR,ASSTSUPT,AB0518,WA,WA,1,73.07700,Y
+1,031175,Covey,Nehemiah,19441 Highline Rd N,Odessa,WA,99159,,Bluehandguitars@gmail.com,nick.covey@absherco.com,+1 (509) 499-5976,595-14-9575,1,M,09/02/1971,10/21/2024,,1,005030, ,,AB4900,WA,WA,1,77.42550,Y
+1,012642,Crase,Wally,1831 Delano Rd,Centralia,WA,98531,,dub_c3@hotmail.com,,,537-92-7541,1,M,07/29/1983,01/02/2024,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,1797,Creamer,John,5706 West Lincoln Ave,Yakima,WA,98908,,,,,568-95-2390,1,M,12/25/1972,06/25/2018,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012800,Crosbie,Ali,1111 South Highland Ave #207,Tacoma,WA,98465,,Cheeeali75@gmail.com,,,536-11-2667, ,M,07/09/1975,11/03/2025,,1, ,LAB,LA70,AB0518,WA,WA,1,0.00000,Y
+1,012740,Cuevas Suarez,Antonio,375 Parkway Ave,Wenatchee,WA,98801,,antonio.cuevassuarez@test.com,,+1 (509) 393-6768,537-82-7255, ,M,06/01/1976,06/16/2025,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012712,Cuevas-Hernandez,Edgar,13110 Se 278Th Pl,Kent,WA,98030,,cuevasedgar66@gmail.com,,+1 (206) 765-8248,704-99-1461, ,M,05/21/1994,03/31/2025,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031126,Curran,Liam,3911 Bayview Ln,Gig Harbor,WA,98332,,liamrcurran03@gmail.com,Liam.Curran@absherco.com,+1 (253) 509-4581,536-51-4814,1,M,02/12/2003,05/15/2023,,1,005030, ,,AB4900,WA,WA,1,42.80770,Y
+1,031053,Custer,Kevin,20110 20Th Ave E,Spanaway,WA,98387,,kg.custer@gmail.com,kevin.custer@absherco.com,+1 (210) 422-5956,466-33-9015,1,M,03/10/1971,05/20/2021,,1,005030, ,,AB4900,WA,WA,1,69.00000,Y
+1,026686,Dalgardno,Anna,8811 125th Street Court East,Puyallup,WA,98373,,anna.dalgardno@gmail.com,anna.dalgardno@absherco.com,+1 (206) 661-7658,535-25-7682,1,F,11/02/1991,07/13/2026,,1,006912, ,,AH4904,WA,WA,1,33.65000,Y
+1,031304,Daniel,Nathan,1605 SW 351 St,Federal Way,WA,98023,,nathandaniel1974@gmail.com,Nathan.Daniel@absherco.com,+1 (206) 617-2600,535-82-0202,1,M,11/01/1974,08/24/2026,,1, , ,,AB4900,WA,WA,1,65.50960,Y
+1,026671,Davis,Lindy,9219 232Nd St E,Graham,WA,98338,,Lindyd98@gmail.com,lindy.davis@absherco.com,+1 (253) 307-0917,531-86-1237,1,F,06/26/1969,03/25/2024,,1,006911, ,,AB4904,WA,WA,1,50.48080,Y
+1,031111,Davis,Keith,951 Nw Snow Creek Way,Bremerton,WA,98311,,daviskei0216@gmail.com,keith.davis@absherco.com,+1 (360) 990-5404,539-25-5946,9,M,02/04/1992,10/17/2022,,1,005030, ,,AB4900,WA,WA,1,72.11540,Y
+1,310,Davis,Mitchell,6890 Se Mile Hill Dr,Port Orchard,WA,98366,,mitchdavis5@yahoo.com,mitchell.davis@nuuco.com,+1 (970) 903-0076,574-86-7826,1,M,07/14/1986,03/21/2025,,1,005035,ELEC46,EGF,NU0601,WA,WA,1,0.00000,Y
+1,031013,De Leon,Luis,307 South Park Dr,Wapato,WA,98951,,,Luis.DeLeon@absherco.com,+1 (509) 584-8142,532-37-6222, ,M,11/11/1996,06/24/2019,,1,006401, ,,AB4900,WA,WA,1,46.28000,Y
+1,012434,DeChenne,Logan,P.O. Box 466,soap lake,WA,98851,,Livefreeloganelena1995@gmail.com,logan.dechenne@absherco.com,+1 (509) 770-4134,537-33-8404,1,M,08/17/1995,07/06/2021,,1,005035,EWACAR,JMP2ZP,AB0518,WA,WA,1,0.00000,Y
+1,012814,DeLaRosa,Benjamin,9196 R. H NW,Ephrata,WA,98823,,delarbenji89@icloud.com,,+1 (509) 398-7490,532-17-0586, ,M,07/22/1989,05/11/2026,,1,005035,EWALAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031008,DeWulf,John,402 E 1St Ave,Odessa,WA,99159,,jtdewulf@gmail.com,John.Dewulf@absherco.com,+1 (509) 988-0784,534-43-1021,1,M,06/23/1999,06/10/2019,,1,005030, ,,AB4900,WA,WA,1,52.50000,Y
+1,031117,Deach,Carlton,19509 82Nd St Ct E,Bonney Lake,WA,98391,,carldeach73@gmail.com,carl.deach@absherco.com,+1 (253) 259-7043,537-94-7442,1,M,10/02/1973,01/09/2023,,1,005034,C4A,SUPT,AB4900,WA,WA,1,77.87260,Y
+1,031192,Deal,Tyler,2619 Cliffside Lane Northwest,Gig Harbor,WA,98335,Apt j102,tylerdeal70@gmail.com,tyler.deal@absherco.com,+1 (213) 663-2849,618-24-9579,1,M,08/04/1988,02/03/2025,,1,005030, ,,AB0518,WA,WA,1,70.13250,Y
+1,4275,Delatorre,Emmanuel,14918 105th Street Court NW,Gig Harbor,WA,98329,,emandelatorre@gmail.com,Emmanuel.Delatorre@Absherco.com,+1 (253) 820-1668,603-22-7525, ,M,06/24/1983,10/14/2002,,1,005034,C4A,SUPT,AB4900,WA,WA,1,82.42060,Y
+1,026662,Delgado,Elisa,1114 Poplar Ave,Wenatchee,WA,98801,,vasquezelisa24@yahoo.com,elisa.delgado@absherco.com,+1 (509) 470-0319,538-35-5685, ,F,07/27/1996,05/31/2023,,1,006812, ,,AH4904,WA,WA,1,31.50000,Y
+1,026661,Devine,Cindy,11115 Se 183Rd,Renton,WA,98055,,devine.cynthias@gmail.com,Cindy.Devine@absherco.com,+1 (281) 782-9545,632-50-2607, ,F,10/26/1995,05/15/2023,,1,006501, ,,AB4904,WA,WA,1,45.05000,Y
+1,030945,Devries,Logan,3608 25Th St Se,Puyallup,WA,98374,,logan.devries70@gmail.com,Logan.DeVries@absherco.com,+1 (253) 205-9634,538-37-0915,1,M,05/19/1997,01/06/2020,,1,005030, ,,AB4900,WA,WA,1,63.70190,Y
+1,1852,Diaz,Juan,15901 81St Ave E Unit 83,Puyallup,WA,98375,,juandiaz19903@gmail.com,,,618-44-4766, ,M,12/03/1990,10/29/2018,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031297,Dickerson,Chadwick,23011 140TH AVE E,Graham,WA,98338,,chadwickdickerson@gmail.com,Chad.Dickerson@absherco.com,+1 (253) 363-7803,427-51-7091,1,M,02/05/1973,07/06/2026,,1,005030, ,,AH4904,WA,WA,1,32.00000,Y
+1,012832,Diego,Mario,8304 South J Street,Tacoma,WA,98408,,mayitodiego@yahoo.com,,+1 (253) 431-5132,032-71-3634, ,M,01/03/1982,07/06/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,026667,Dobson,Madelyne,1206 358Th St E,Roy,WA,98580,,maddyemoo@hotmail.com,maddye.dobson@absherco.com,+1 (253) 878-8082,535-37-1187,1,F,02/08/1997,10/06/2023,,1,006912, ,,AB4904,WA,WA,1,31.17000,Y
+1,030683,Dobson,Michelle,509 - 4Th Ave S.W.,Puyallup,WA,98371,,,michelle.dobson@absherco.com,+1 (253) 405-0116,531-88-7789,1,F,12/19/1968,09/27/2004,,1,006911, ,,AB4904,WA,WA,1,51.95000,Y
+1,012783,Dominguez,Alfredo,2205 Butterfield Road,Yakima,WA,98901,unit 223,,,+1 (509) 949-6182,564-03-6542, ,M,06/06/1978,03/02/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012810,Dukes,Clay,1626 Filmore Drive,Moses Lake,WA,98837,,clayvdukes@gmail.com,,+1 (615) 574-5397,256-81-0758,1,M,09/20/1991,04/27/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,4348,Dunton,Brett,10550 Lake City Way Apt 203,Seattle,WA,98125,,brett.dunton@absherco.com,Brett.Dunton@Absherco.com,+1 (253) 335-7765,609-88-8550,1,M,06/14/1987,04/30/2008,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,72.21050,Y
+1,4038,Duong,Hai,5226 19Th Ave Sw,Seattle,WA,98106,,Duongmhai110@gmail.com,,,534-29-6040,4,M,01/10/1979,10/19/1998,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031215,Eby,Allison,1324 5Th Ave Se,Olympia,WA,98501,,allisoneby@gmail.com,allison.eby@absherco.com,+1 (360) 464-5903,533-08-3597, ,F,02/25/1978,05/12/2025,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,026681,Eche,Ciera,5307 72Nd St E,Tacoma,WA,98443,,cieraeche@yahoo.com,ciera.eche@absherco.com,+1 (253) 722-7401,534-23-6325, ,F,07/15/1991,06/09/2025,,1,006912, ,,AH4904,WA,WA,1,35.90000,Y
+1,012793,Elenes,Alberto,404 Marilyn Avenue,Wenatchee,WA,98801,,alberto.elenes@gmail.com,,+1 (509) 423-0825,602-24-5920, ,M,08/10/1988,03/16/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,031151,Elzie-Mathison,Carsandra,19416 90Th Ave E,Graham,WA,98338,,carsandrae@gmail.com,carsandra.elzie-mathison@absherco.com,+1 (253) 921-7976,555-47-1952,2,F,01/14/1962,03/04/2024,,1,005030, ,,AB4900,WA,WA,1,59.03850,Y
+1,031101,Ennis,Gregory,1524 Southeast 4th Avenue,Oak Harbor,WA,98277,,Ennisg661@gmail.com,gregory.ennis@absherco.com,+1 (360) 499-5122,610-86-0045,1,M,01/29/1993,06/20/2022,,1,005030, ,,AB0518,WA,WA,1,69.95290,Y
+1,031245,Erickson,Mark,8423 97th Street Southwest,Lakewood,WA,98498,,markcsp23782@gmail.com,mark.erickson@absherco.com,+1 (206) 330-3410,558-11-8047, ,M,09/14/1960,12/08/2025,,1,005030, ,,AB4900,WA,WA,1,64.90380,Y
+1,1333,Estrada,Raul,3214 156Th St E,Tacoma,WA,98446,,,raul.estrada@absherco.com,,535-19-4454, ,M,05/20/1990,08/11/2014,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,012769,Fashaw,Duane,6522 127Th St Ct East,Puyallup,WA,98373,,fashaw27@yahoo.com,,+1 (206) 280-1873,538-74-3564,2,M,05/05/1975,09/15/2025,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031234,Ferguson,Ashley,27262 Church Creek Loop,Stanwood,WA,98292,,ashleyhferguson@gmail.com,ashley.ferguson@absherco.com,+1 (360) 529-6338,646-10-6113,1,F,01/31/1992,08/11/2025,,1,005030, ,,AB4900,WA,WA,1,59.00000,Y
+1,031090,Ferrier-Hansen,Joshua,11213 208Th Ave Ct E,Sumner,WA,98391,,joshhansen360@gmail.com,joshua.ferrier-hansen@absherco.com,+1 (253) 279-8496,532-02-0740,1,M,08/19/1985,04/11/2022,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,67.93460,Y
+1,012484,Filkins,Joseph,922 S Pine St,Tacoma,WA,98405,,josephfilkins@gmail.com,,+1 (253) 886-0227,537-13-9399,1,M,09/07/1983,04/26/2022,09/04/2026,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,N
+1,030960,Finnigan,Riley,1109 113Th Street S.,Tacoma,WA,98444,,,Riley.Finnigan@absherco.com,+1 (360) 608-6614,539-25-2241,1,M,06/26/1992,02/26/2018,,1,006401, ,,AB4911,WA,WA,1,57.69230,Y
+1,117,Floyd,Amber,1215N 107 St Apt B,Seattle,WA,98133,,amber.n.floyd@icloud.com,amber.floyd@nuuco.com,+1 (206) 458-1413,253-77-3260,1,F,08/16/1990,07/07/2025,,1,006812, ,,NH4904,WA,WA,1,35.00000,Y
+1,030787,Flynn,Keara,22120 Southeast 251st Court,Maple Valley,WA,98038,,flynnkeara@gmail.com,Keara.Flynn@Absherco.com,+1 (206) 200-5294,537-17-3477,1,F,08/25/1989,05/29/2012,,1,006101, ,,AB4900,WA,WA,1,97.50000,Y
+1,123,Foster,Wesley,5330 115th Place Southeast,Everett,WA,98208,,wesfst@outlook.com,wes.foster@nuuco.com,+1 (360) 722-0550,534-84-8884, ,M,05/20/1973,11/24/2025,,1,005030, ,,NU4900,WA,WA,1,69.71150,Y
+1,012716,Fowler,Zachary,28312 68Th Ave E,Graham,WA,98338,,zachfowler@gmail.com,,+1 (253) 691-5697,537-29-3934,1,M,05/25/1993,04/14/2025,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031235,Franks,Colton,284 Road 18.8 Northeast,Soap Lake,WA,98851,,franks.colton@yahoo.com,colton.franks@absherco.com,+1 (509) 793-6533,536-27-6138,1,M,02/07/1993,08/18/2025,,1,005030, ,,AB4900,WA,WA,1,46.81490,Y
+1,031137,Freeze,William,308 Moxee Ave,Naches,WA,98937,,freezej.wf@gmail.com,jay.freeze@absherco.com,+1 (509) 949-1696,538-04-4937,1,M,10/31/1980,06/19/2023,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,67.93460,Y
+1,012805,Fuentes,Mario,1117 S. 6th Ave,Yakima,WA,98902,,mariofuentes30@icloud.com,,+1 (509) 985-4241,534-13-6983, ,M,03/30/1969,04/06/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,031006,Fueston,Wyatt,11702 98th Avenue Northeast,Kirkland,WA,98034,apt 201,wyatt.fueston@wsu.edu,Wyatt.Fueston@absherco.com,+1 (253) 306-3735,533-39-1866,1,M,10/04/1997,06/01/2021,,1,005030, ,,AB4900,WA,WA,1,55.28840,Y
+1,031219,Funston,Thomas,345 N Worthen St #306,Wenatchee,WA,98801,,thomasfunston03@gmail.com,thomas.funston@absherco.com,+1 (425) 903-0072,531-49-8083,1,M,10/29/2001,06/09/2025,,1,005030, ,,AB4900,WA,WA,1,44.01920,Y
+1,030785,Furste,Wesley,11803 14th Avenue South,Seattle,WA,98168,,furstew@gmail.com,Wes.Furste@Absherco.com,+1 (614) 537-8315,287-90-5573,1,M,09/18/1986,05/07/2012,,1,005030, ,,AB4900,WA,WA,1,92.50000,Y
+1,611,Gabrick,Charles,3911 Wetmore Ave B-1,Everett,WA,98201,,charles.gabrick@yahoo.com,charles.gabrick@totalrentals.com,+1 (425) 508-3281,625-20-7131,1,M,04/24/1980,01/09/2025,,1,006151, ,,TR1106,WA,WA,1,36.00000,Y
+1,030817,Gao,Xiang,16125 Juan-Woodinville Way NE,Bothell,WA,98011,Unit 801,qiezicaomei@live.cn,Jason.Gao@Absherco.com,+1 (425) 623-0163,537-63-7354,4,M,01/24/1990,10/22/2013,,1,005030, ,,AB4900,WA,WA,1,68.00000,Y
+1,012786,Garcia,Leonardo,PO BOX 431,Brewster,WA,98812,,ThaBlueGamerTag@gmail.com,,+1 (509) 322-4055,539-43-1259, ,M,12/19/1999,03/09/2026,,1,005035,EWACAR,C75ZP,AB0518,WA,WA,1,0.00000,Y
+1,012789,Garcia,Federico,PO Box 672,Brewster,WA,98812,,Kengarcia40@gmail.com,federico.garcia@absherco.com,+1 (509) 733-0910,537-11-3890, ,M,01/07/1972,03/09/2026,,1,005035,EWACAR,CFZP,AB0518,WA,WA,1,0.00000,Y
+1,031233,Garcia,Carissa,8201 8Th Ave South,Seattle,WA,98108,,carissan83@gmail.com,carissa.garcia@absherco.com,+1 (206) 850-8232,537-08-1456, ,F,02/13/1983,07/21/2025,,1,005034,LAB,ASSOC,AB0518,WA,WA,1,66.18630,Y
+1,600,Garcia,Jose,1130 113Th St Sw,Everett,WA,98204,,josegarciad2024@gmail.com,jose.garcia@totalrentals.com,+1 (425) 399-6862,539-04-3197, ,M,12/22/1967,11/18/2024,,1,006151, ,,TR1106,WA,WA,1,32.00000,Y
+1,031217,Garcia-Cuamea,Itzeli,24015 Van Ry Blvd. E-406,Mountlake Terrace,WA,98043,,garciacuameaitzeli@gmail.com,Itzeli.Garciacuamea@absherco.com,+1 (661) 468-6189,603-13-6145, ,F,03/05/1999,06/30/2025,,1,005030, ,,AB4900,WA,WA,1,47.50000,Y
+1,012441,Garcia-Perez,Nicolas,1129 N Devon Ave,East Wenatchee,WA,98802,,garcianick993@gmail.com,,+1 (509) 423-4136,542-41-8441, ,M,04/19/1993,07/26/2021,,1,005035,EWACAR,JMZP,0518,WA,WA,1,0.00000,Y
+1,626,Garrett,Adam,1708 98th Avenue Southeast,Lake Stevens,WA,98258,,walkeradamgarrett@gmail.com,Adam.Garrett@totalrentals.com,+1 (425) 530-7682,539-06-4549,1,M,10/03/1978,03/09/2026,,1,006152, ,,TR1106,WA,WA,1,34.00000,Y
+1,031122,Gebru,Even,11725 15th Avenue Northeast,Seattle,WA,98125,107,evengebru2000@gmail.com,even.gebru@absherco.com,+1 (206) 383-7979,538-71-8618,2,M,01/07/2000,03/06/2023,,1,005030, ,,AB4900,WA,WA,1,45.75000,Y
+1,7033,Gepner,Kelly,Po Box 844,Granite Falls,WA,98252,,kgepner@gmail.com,,+1 (425) 350-3218,515-76-1368,1,M,12/31/1967,09/21/2004,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031214,Giaquinta,Angus,4422 54Th Ave Sw,Seattle,WA,98116,,,angus.giaquinta@absherco.com,+1 (206) 472-0445,532-53-6547, ,M,07/13/2003,05/12/2025,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,627,Gilbertson,Michiel,4872 Johnson Street Northwest,Bremerton,WA,98311,,michielgilbertson@gmail.com,Mike.Gilbertson@totalrentals.com,+1 (808) 392-8765,502-98-5787,1,M,04/26/1978,04/27/2026,,1,006352, ,,TR1106,WA,WA,1,30.00000,Y
+1,012479,Glispy,Synthia,1737 Nw 56Th St. Apt 505,Seattle,WA,98107,,synthiaglispy7@gmail.com,,+1 (206) 890-3910,531-35-8796,2,F,11/17/1995,04/19/2022,,1,005035,CAR,C95,AB0518,WA,WA,1,0.00000,Y
+1,012672,Glissmeyer,Wyatt,22713 86Th Ave E,Graham,WA,98338,,wyattwglissmeyer@gmail.com,,+1 (253) 262-7819,532-51-9827,1,M,10/16/2002,08/22/2024,,1,005035,CAR,C80,AB0518,WA,WA,1,0.00000,Y
+1,012778,Glover,Flynn,1010 West Charlotte Street,Moses Lake,WA,98837,,flynn88glover@gmail.com,,+1 (509) 361-7803,533-25-3830,1,M,12/29/1988,02/23/2026,,1,005035,EWALAB,L2A2FM,AB0518,WA,WA,1,0.00000,Y
+1,012843,Gonzalez,Daniel,51 Queets Street,Steilacoom,WA,98388,,dgonz74@gmail.com,,+1 (253) 232-0340,459-35-0955, ,M,07/04/1974,07/29/2026,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,012834,Gordillo - Balderrama,Luis,6102 Lake Grove Street Southwe,Tacoma,WA,98499,,tarkygordillo@gmail.com,,+1 (253) 228-2016,446-57-0303, ,M,01/31/1981,07/13/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012576,Gorospe,Jordan-Thomas,145 S 358Th St,Federal Way,WA,98003,,jordanthomasgorospe@yahoo.com,,+1 (253) 495-2228,532-29-1678,9,M,06/22/1993,04/03/2023,,1,005035,CAR,C90,AB0518,WA,WA,1,0.00000,Y
+1,1365,Gott,Brian,130 Terrace Park Dr,Yakima,WA,98901,,gqott33@hotmail.com,,+1 (509) 307-0213,532-82-2384,1,M,06/02/1968,06/19/2018,,1,005035, ,,0518,WA,WA,1,0.00000,Y
+1,026652,Gowing,Stephanie,4118 N Stevens St,Tacoma,WA,98407,,stephgowing@gmail.com,stephanie.gowing@absherco.com,+1 (253) 691-9666,539-13-5010,1,F,08/30/1982,01/03/2022,,1,006117, ,,AB4904,WA,WA,1,68.40140,Y
+1,012854,Grant,Derek,5019 9th Avenue Northeast,Seattle,WA,98105,,dbgrant_90@hotmail.com,,+1 (503) 268-9714,533-21-6734,1,M,12/12/1990,08/06/2026,,1,005035,CAR,C85,AB0518,WA,WA,1,0.00000,Y
+1,7009,Gray,Harold,1508 S Durango St,Tacoma,WA,98405,,,HAROLD.GRAY@ABSHERCO.COM,+1 (253) 381-1821,536-96-6641,2,M,01/13/1968,08/10/2007,,1,005035,LAB,FM,AB0518,WA,WA,1,0.00000,Y
+1,031178,Grewal,Ricky,436 Broadway,Tacoma,WA,98402,,rickygrewal26@gmail.com,ricky.grewal@absherco.com,+1 (360) 728-7272,662-47-5643, ,M,11/03/1997,11/18/2024,,1,005030, ,,AB4900,WA,WA,1,46.44230,Y
+1,341,Grohs,Brian,2612 South 375th Place,Federal Way,WA,98003,,therelay@comcast.net,,+1 (253) 347-0217,534-66-4147,1,M,09/24/1963,08/25/2026,,1,005035,LAB,L3,0219,WA,WA,1,0.00000,Y
+1,329,Gruber,Samuel,204 S. Bogart Ave,Granite Falls,WA,98252,,samgruber090@gmail.com,Sam.gruber@nuuco.com,,531-17-2353,1,M,09/30/1988,03/03/2026,,1,005035,ELEC46,EFM2,NU0601,WA,WA,1,0.00000,Y
+1,012709,Guadarrama-Santoyo,Victor,12625 Northeast 189th Street,Bothell,WA,98011,,vicdanny9943@gmail.com,,+1 (206) 948-1212,538-45-2352, ,M,10/19/2000,03/25/2025,,1,005035,CAR,JMP2,AB0518,WA,WA,1,0.00000,Y
+1,030775,Guptar,Ashok,159 Sw 358Th Street,Federal Way,WA,98023,,,ashok.guptar@absherco.com,,539-21-9345,6,M,07/10/1972,11/21/2011,,1,006821, ,,AB4904,WA,WA,1,72.21050,Y
+1,012530,Guzman,Jose,4933 30th Street Northeast,Tacoma,WA,98422,,jrguzman1023@gmail.com,,+1 (253) 433-2995,398-55-4279, ,M,01/23/1992,10/26/2022,,1,005035,CAR,JMP320,AB0518,WA,WA,1,0.00000,Y
+1,012790,Guzman,Antonio,760 Moody Road,Moxee,WA,98936,,,,+1 (509) 480-6355,353-67-5206, ,M,06/19/1973,03/16/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,012815,Haas,Adam,1220 Doolittle Drive,Moses Lake,WA,98837,,haasadam47@gmail.com,,+1 (509) 770-4763,602-82-3573,1,M,04/08/1995,05/18/2026,,1,005035,EWALAB,L2SR,AB0518,WA,WA,1,0.00000,Y
+1,031275,Hanly,Blain,144 Starr Road,Pateros,WA,98846,,blainbrian1@msn.com,blain.hanly@absherco.com,+1 (253) 307-3342,532-53-2587,1,M,08/07/2003,06/22/2026,,1,006102, ,,AB4900,WA,WA,1,41.34610,Y
+1,012685,Hanson,Evan,34702 68Th Ave S,Roy,WA,98589,,evanjacobhanson@gmail.com,,+1 (253) 576-2139,532-25-7501,1,M,07/24/1991,10/14/2024,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031134,Harnish,Abigail,4008 N 13Th Street,Tacoma,WA,98406,,abbyharnish00@gmail.com,abby.harnish@absherco.com,+1 (925) 337-1413,626-25-5760,1,F,05/09/2001,08/07/2023,,1,006401, ,,AB4911,WA,WA,1,50.63220,Y
+1,026674,Harrington,Alissa,803 62Nd St Se,Auburn,WA,98092,,83alissamarie@gmail.com,alissa.harrington@absherco.com,+1 (253) 335-9349,532-98-8499,1,F,10/28/1983,10/07/2024,,1,006831, ,,AB4904,WA,WA,1,86.91640,Y
+1,031294,Harrington,Sam,12704 Tanager Drive Northwest,Gig Harbor,WA,98332,,sam_b_harrington@hotmail.com,sam.harrington@absherco.com,+1 (425) 533-5521,519-53-5358,1,M,03/09/1998,07/13/2026,,1,005030, ,,AB4911,WA,WA,1,60.09610,Y
+1,031226,Harrison,Jon,25404 150Th Pl Se,Covington,WA,98042,,jmarc.harrison@gmail.com,jon.harrison@absherco.com,+1 (208) 313-6737,622-32-2294,1,M,06/02/1986,06/16/2025,,1,006401, ,,AB4911,WA,WA,1,50.48080,Y
+1,012517,Harum,Michael,22519 133Rd Ave Ct E,Graham,WA,98338,,mharum64@gmail.com,,+1 (253) 888-5955,536-45-4504,1,M,07/25/2000,08/30/2022,,1,005035,CAR,J,AB0518,WA,WA,1,0.00000,Y
+1,008029,Heidal,Jason,2611 N. Union Ave.,Tacoma,WA,98407,,,jason.heidal@absherco.com,+1 (253) 341-7377,536-92-3087,1,M,03/10/1971,10/24/1990,,1,005034,C4A,SUPT,AB4900,WA,WA,1,102.40140,Y
+1,012545,Heinze,Samuel,3210 N 20Th St,Tacoma,WA,98406,,samuel_heinze@comcast.net,,+1 (253) 651-1609,532-53-5011,1,M,08/11/2003,11/28/2022,,1,005035,CAR,C80,AB0518,WA,WA,1,0.00000,Y
+1,012818,Hendrickson,Chris,14117 16th Avenue Northwest,Marysville,WA,98271,,chrishendrickson32@gmail.com,,+1 (425) 879-4729,537-78-2198,1,M,02/18/1977,05/27/2026,09/25/2026,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,N
+1,012563,Heredia,Daniel,125 Crawford Ave,Wenatchee,WA,98801,,evikpilon425@gmail.com,,+1 (509) 387-2862,616-10-7792, ,M,10/19/1987,07/08/2024,,1,005035,EWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012762,Hernandez,Ricky,3004 17Th St,Everett,WA,98201,,rickhernandez63@gmail.com,,+1 (425) 772-5951,531-64-7140, ,M,05/31/1963,07/21/2025,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,030877,Hernandez,Juan,610 S 6Th St,Yakima,WA,98901,,Juan19923135@gmail.com,Juan.Hernandez@Absherco.com,+1 (509) 225-0828,718-75-5457, ,M,05/16/1992,07/06/2015,,1,005030, ,,AB4900,WA,WA,1,66.25000,Y
+1,620,Hernandez,Malik,3902 154th St. East,Tacoma,WA,98446,,leekmeekk@gmail.com,Malik.Hernandez@TotalRentals.com,+1 (253) 306-0472,533-43-2540, ,M,06/21/1999,10/13/2025,,1,006252, ,,TR1106,WA,WA,1,30.00000,Y
+1,031223,Herringshaw,Stewart,14940 91St Ave Se,Yelm,WA,98597,,stewartherringshaw77@gmail.com,stewart.herringshaw@absherco.com,+1 (850) 899-7675,542-11-4623, ,M,12/02/1977,05/27/2025,,1,005030, ,,AB4900,WA,WA,1,73.89420,Y
+1,031169,Hill,Hanna,3806 35Th Ave W,Seattle,WA,98199-1632,,hillhelizabeth@gmail.com,hanna.hill@absherco.com,+1 (503) 548-3598,540-37-9330,1,F,04/03/1991,10/07/2024,,1,005030, ,,AB4900,WA,WA,1,66.50000,Y
+1,012782,Hinojosa Silva,Jose,66 F St. NE,Ephrata,WA,98823,,,,+1 (509) 763-6274,206-02-4243, ,N,03/11/1993,03/02/2026,,1,005035,EWACAR,C75ZP,AB0518,WA,WA,1,0.00000,Y
+1,012292,Hodges,Trevor,9218 193Rd St East,Graham,WA,98338,,hodgestrevor95@gmail.com,,,539-33-8542,1,M,10/19/1995,09/16/2019,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,008035,Hoge,Joseph,24810 35Th Ave E,Spanaway,WA,98387,,,joe.hoge@absherco.com,+1 (253) 241-4114,531-86-7615,1,M,07/20/1979,06/25/2007,,1,005034,C4A,SUPT,AB4900,WA,WA,1,94.90870,Y
+1,031228,Hogle,Reid,10714 Birch Dr Nw,Tulalip,WA,98271,,rmhogle@msn.com,reid.hogle@absherco.com,+1 (206) 786-9883,538-08-0474,1,M,05/11/1972,07/07/2025,,1,005034,LAB,SUPT,AB4900,WA,WA,1,69.93270,Y
+1,031295,Holley,Anden,4378 H Street Road,Blaine,WA,98230,,andenholley@gmail.com,anden.holley@absherco.com,+1 (360) 220-9411,544-65-0848,1,M,01/07/2004,07/27/2026,,1,005030, ,,AH4904,WA,WA,1,27.00000,Y
+1,128,Holmberg,Timothy,11521 26th Avenue Northeast,Seattle,WA,98125,Apt. 9,timholmberg9@outlook.com,Tim.Holmberg@nuuco.com,+1 (971) 303-0760,556-13-1858,1,M,10/26/1968,04/13/2026,09/08/2026,1,005030, ,,NU4900,WA,WA,1,52.88460,N
+1,012471,House,Robert,307 Icey St Sw,Orting,WA,98360,,Roberthouse1972@gmail.com,robert.house@absherco.com,+1 (253) 279-9894,534-84-7962,1,M,06/02/1972,03/21/2022,,1,005035,CAR,JM,0518,WA,WA,1,0.00000,Y
+1,026600,Howell,Ren,22823 134Th Ave Se,Kent,WA,98042,,howellren23@gmail.com,ren.howell@absherco.com,+1 (206) 498-9293,533-19-5732,1,M,06/04/1985,04/24/2023,,1,006821, ,,AB4904,WA,WA,1,51.95000,Y
+1,030999,Huard,Brennan,2731 36Th St E,Puyallup,WA,98374,,,Brennan.Huard@absherco.com,+1 (253) 604-8441,538-39-5219,1,M,04/06/1998,03/18/2019,,1,005030, ,,AB4900,WA,WA,1,57.50000,Y
+1,026680,Huffaker,Steven,4529 24Th St Se,Puyallup,WA,98374,,huffaker@outlook.com,steven.huffaker@absherco.com,,532-08-3248, ,M,01/17/1979,05/12/2025,,1,006821, ,,AB4904,WA,WA,1,51.45050,Y
+1,030951,Inman,Daniel,7706 131St St Ct E,Puyallup,WA,98373,,daniel.inman224@gmail.com,Daniel.Inman@absherco.com,+1 (206) 495-8996,532-37-1648,1,M,09/16/1996,07/09/2018,09/25/2026,1,005030, ,,AB4900,WA,WA,1,69.71150,N
+1,031286,Irwin,James,118 Echo Court,Port Orchard,WA,98366,,77irwins@gmail.com,James.Irwin@absherco.com,+1 (360) 440-6075,532-19-4023,1,M,01/19/1977,06/01/2026,,1,005030, ,,AB4900,WA,WA,1,62.50000,Y
+1,605,Isakson,Michael,5310 84Th Ave W,University Place,WA,98467,,mikeisakson@gmail.com,michael.isakson@totalrentals.com,+1 (253) 985-0911,532-11-4835,1,M,02/21/1980,06/06/2022,,1,006151,0,,TR1106,WA,WA,1,144.23000,Y
+1,118,Jalainasab,Ray,12734 NE 116th Ln.,Kirkland,WA,98034,APT. G2,reza1.jalali@gmail.com,Ray.Jalali@Nuuco.com,+1 (206) 399-2868,338-64-1567, ,M,10/24/1959,09/22/2025,,1,005030, ,,NU4900,WA,WA,1,48.07690,Y
+1,031035,James,Isabella,5010 Bitterroot Way,Yakima,WA,98908,,jbella99@gmail.com,Isabella.James@absherco.com,+1 (509) 480-2704,532-43-6898,1,F,05/28/1999,09/07/2021,,1,005030, ,,AB4900,WA,WA,1,52.15000,Y
+1,031300,Jaquish,David,2112 S Ash St,Tacoma,WA,98405,,davidjaquish21@gmail.com,david.jaquish@absherco.com,+1 (206) 552-4536,532-39-6589,1,M,08/06/1997,07/27/2026,,1,005030, ,,AB4900,WA,WA,1,50.48080,Y
+1,012781,Jarman,Glenn,1226 Rd. E6 NW,Ephrata,WA,98823,,glennjarman908@gmail.com,,+1 (540) 512-0139,228-81-9468,1,M,04/29/1998,02/23/2026,,1,005035,EWACAR,C65ZP,AB0518,WA,WA,1,0.00000,Y
+1,031264,Jewsbury,Scotland,16819 Northeast 32nd Street,Bellevue,WA,98008,,sjewsb@uw.edu,scotland.jewsbury@absherco.com,+1 (425) 625-1881,533-59-6872,1,M,04/24/2006,06/22/2026,09/11/2026,1,006102, ,,AB4900,WA,WA,1,27.00000,N
+1,012773,John,Nelson,PO Box 663,omak,WA,98841,,n60679305@gmail.com,,,541-80-9437, ,N,04/18/1971,12/02/2025,,1,005035,NULAB,JM,AB0518,WA,WA,1,0.00000,Y
+1,031244,Johnson,William,30520 Kanaskat Kangley Rd SE,Ravensdale,WA,98051,,William.J.Johnson789@gmail.com,william.johnson@absherco.com,+1 (443) 703-9136,538-29-4223, ,M,12/09/1986,12/08/2025,,1,005030, ,,AH4904,WA,WA,1,32.64000,Y
+1,031284,Johnson,Nicole,17617 Pond View Court Southeas,Yelm,WA,98597,,nicole.johnson9010@gmail.com,Nicole.Johnson@absherco.com,+1 (360) 955-2699,534-21-0784,1,F,09/16/1990,05/26/2026,,1,005030, ,,AB4900,WA,WA,1,56.49030,Y
+1,030025,Johnston,Susan,12304 401St St E,Eatonville,WA,98328,,,susie.johnston@absherco.com,+1 (253) 973-3039,531-94-9418,1,F,12/06/1967,05/31/2007,,1,006912, ,,AH4904,WA,WA,1,45.02250,Y
+1,031025,Johnston,Devin,12742 Banner Road Southeast,Olalla,WA,98359,,DEVINJ14@COMCAST.NET,Devin.Johnston@absherco.com,+1 (253) 514-3016,536-29-0927,1,M,11/03/1993,01/20/2020,,1,005030, ,,AB4900,WA,WA,1,59.00000,Y
+1,012847,Jones,James,9128 60th Drive Northeast,Marysville,WA,98270,,keepup77@icloud.com,,+1 (425) 345-9246,535-92-4963,1,M,12/10/1977,07/30/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,115,Jonson,Nicholas,8909 64Th St Ct W,University Place,WA,98467,,nickcjonson@gmail.com,nick.jonson@nuuco.com,+1 (253) 617-8122,268-68-5048,1,M,07/05/1960,03/24/2025,,1,005030, ,,NU4900,WA,WA,1,69.71150,Y
+1,031311,Jorgenson,Max,380 6th Court Fi,Fox Island,WA,98333,,maxhjorgenson@gmail.com,max.jorgenson@absherco.com,+1 (253) 549-8527,537-47-7106,1,M,06/18/2001,09/28/2026,,1, , ,,AB4900,WA,WA,1,57.69240,Y
+1,012521,Julian,Ivan,2407 S 370Th Pl,Federal Way,WA,98003,,ivanjulian95@yahoo.com,,+1 (253) 332-5359,534-33-6878, ,M,02/13/1995,10/11/2022,,1,005035,CAR,JMP320,AB0518,WA,WA,1,0.00000,Y
+1,031254,Jurado,Leo,612 S 4th st,Yakima,WA,98901,,jbrosconst36@icloud.com,leo.jurardo@absherco.com,+1 (509) 731-7661,570-73-5914, ,M,11/26/1977,04/06/2026,,1,005034, ,ASSTSUPT,AB0518,WA,WA,1,60.09620,Y
+1,311,Kelly,Brandon,9968 Fairview Lk Rd Sw,Port Orchard,WA,98367,,brandonkelly51@yahoo.com,brandon.kelly@nuuco.com,+1 (360) 731-6304,537-02-7100, ,M,10/20/1986,04/07/2025,,1,005035,ELEC46,EFM8,NU0601,WA,WA,1,0.00000,Y
+1,030977,Kettman,Raygan,11821 215Th St East,Graham,WA,98338,,,Raygan.Kettman@absherco.com,+1 (253) 381-3153,537-13-7466,1,F,03/27/1979,09/10/2018,,1,005030, ,,AB4900,WA,WA,1,79.32690,Y
+1,012841,Kilts,Joshua,312 East Broadway Avenue North,Montesano,WA,98563,,kilts123@hotmail.com,kilts123@hotmail.com,+1 (360) 481-8293,524-65-1026,1,M,06/23/1988,07/27/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012852,Kilts,Drew,6919 Birdseye Avenue Northeast,Lacey,WA,98516,,kiltsdrew@icloud.com,,+1 (360) 701-0286,535-57-1195,1,M,08/04/2005,07/27/2026,,1,005035,CAR,AP1,AB0518,WA,WA,1,0.00000,Y
+1,031166,Kleinosky,Thomas,1601 237Th Pl Sw,Bothell,WA,98021,,tkleinosky@gmail.com,tj.kleinosky@absherco.com,+1 (814) 932-1869,290-92-2089,1,M,01/26/1989,09/09/2024,,1,005030, ,,AB4900,WA,WA,1,69.37500,Y
+1,031172,Knott,Brandon,6513 Ne 190Th St,Kenmore,WA,98028,,brandonknott206@gmail.com,brandon.knott@absherco.com,+1 (206) 518-4445,532-39-3461,1,M,09/11/1997,09/30/2024,,1,005030, ,,AB4900,WA,WA,1,46.80000,Y
+1,030838,Kuemper,Robert,Po Box 1205,Dear Park,WA,99006,,rkuemper@hotmail.com,Rob.Kuemper@Absherco.com,+1 (253) 545-1147,504-11-6139,1,M,12/08/1974,10/20/2014,,1,005030, ,,AB4900,WA,WA,1,84.00000,Y
+1,031159,Kuljam,Jennifer,6620 Hilltop Ln Sw,Lakewood,WA,98499,,tjkuljam@hotmail.com,jennifer.kuljam@absherco.com,+1 (253) 225-4412,406-04-8805,1,F,06/19/1970,05/29/2024,,1,006401, ,,AB4911,WA,WA,1,72.11530,Y
+1,026665,Kwan,William,4905 197Th Ave E,Bonney Lake,WA,98391,,wwkwan@gmail.com,will.kwan@absherco.com,+1 (626) 864-4923,610-76-4810,4,M,05/02/1978,09/11/2023,,1,006971, ,,AB7101,WA,WA,1,167.37500,Y
+1,031174,Kwon,HeeJu,15517 40Th Ave W Apt C106,Lynnwood,WA,98087,,heeju960618@gmail.com,heeju.kwon@absherco.com,+1 (425) 524-6808,856-11-5414,4,M,06/18/1996,12/02/2024,,1,005030, ,,AB4900,WA,WA,1,64.90390,Y
+1,031093,LaCombe,Ian,3200 Shorewood Dr Apt 128,Mercer Island,WA,98040,,ianjlacombe@gmail.com,ian.lacombe@absherco.com,+1 (425) 505-1882,592-83-9824,1,M,04/19/1999,05/16/2022,,1,005030, ,,AB4900,WA,WA,1,46.44230,Y
+1,012828,Lamb,Shannon,5711 100th Street Northeast,Marysville,WA,98270,unit 45,daysamday@aol.com,,+1 (360) 708-3366,544-76-7366,1,F,05/09/1969,06/22/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031065,Lang,Mack,7104 193rd Place Southwest,Lynnwood,WA,98036,,macklang29@gmail.com,Mack.Lang@absherco.com,+1 (360) 789-2347,533-43-9819,1,M,07/18/1999,08/16/2021,,1,005030, ,LA85A2,AB4900,WA,WA,1,52.50000,Y
+1,031272,Lang,Scott,1413 Hamilton Road Northeast,Moses Lake,WA,98837,,keysolutions97@gmail.com,Scott.Lang@Absherco.com,+1 (509) 750-2664,535-04-9671,1,M,01/14/1972,04/27/2026,,1,005030, ,,AB0518,WA,WA,1,57.69230,Y
+1,030991,Langston,Tracy,19101 Lipoma Ave East,Puyallup,WA,98374,,mr.langston@yahoo.com,Tracy.Langston@absherco.com,+1 (919) 935-8420,238-27-5996,2,M,06/20/1976,01/02/2019,,1,005030, ,,AB4900,WA,WA,1,61.80000,Y
+1,026670,Lantz,Julie,9130 65Th Ave E,Puyallup,WA,98371,,lantzjulie@gmail.com,julie.lantz@absherco.com,+1 (253) 441-9128,538-13-3777,1,F,10/17/1983,03/25/2024,,1,006912, ,,AH4904,WA,WA,1,37.81000,Y
+1,031309,Larsen,Mike,22227 85th Avenue Court East,Graham,WA,98338,,1970mikelarsen@gmail.com,Mike.Larsen@absherco.com,+1 (253) 205-4274,538-74-4526,1,M,07/01/1970,09/08/2026,,1,005030, ,,AB0518,WA,WA,1,69.71150,Y
+1,328,Lauer,Michael,40710 55th Avenue Court East,Eatonville,WA,98328,,superstock25@yahoo.com,,+1 (253) 266-3199,534-88-9929, ,M,02/05/1967,02/09/2026,,1,005035,ELEC46,JW10,NU0601,WA,WA,1,0.00000,Y
+1,026675,Lawrence,Taelor,2022 13Th Ave Se,Puyallup,WA,98372-4112,,taelorschanz@gmail.com,taelor.lawrence@absherco.com,+1 (253) 314-9210,533-41-7790,1,F,09/13/1998,09/24/2024,,1,006812, ,,AB4900,WA,WA,1,27.00000,Y
+1,031260,Layton,Jake,817 West Windrose Drive,Moses Lake,WA,98837,,laytonator0@gmail.com,jake.layton@absherco.com,+1 (602) 281-5457,632-66-2151,1,M,04/06/1999,04/13/2026,,1,005030, ,,AB4900,WA,WA,1,48.07690,Y
+1,012026,Lee,Eric,1508 - 68Th St Se,Auburn,WA,98092,,,Eric.Lee@Absherco.com,+1 (253) 255-7452,549-31-4557,1,M,09/30/1972,03/31/2008,,1,005034,C4A,SUPT,AB4900,WA,WA,1,85.28610,Y
+1,031220,Leyva,Victor,120 Mclallen Ln,Mason,WA,98831,,victorleyva493@gmail.com,victor.leyva@absherco.com,+1 (509) 421-1771,634-86-1245, ,M,04/11/2003,06/09/2025,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,030753,Lindsay,Kent,1819 N Vassault St,Tacoma,WA,98406,,,Kent.Lindsay@Absherco.com,+1 (253) 732-0898,516-90-2319,1,M,09/28/1960,04/28/2009,,1,006301, ,,AB4900,WA,WA,1,67.31000,Y
+1,031239,Littrell,Brandon,85 N Hanford Ave,East Wenatchee,WA,98802,,littrell.brandon@gmail.com,brandon.littrell@absherco.com,+1 (509) 679-6634,541-33-7844, ,M,08/14/1986,10/27/2025,,1,005030, ,,AB4900,WA,WA,1,75.60000,Y
+1,012069,Logan,Dallas,1301 W Mount Dr,Fircrest,WA,98466,,dallas.c.logan@outlook.com,,+1 (702) 622-8000,535-11-1857,1,M,08/12/1980,10/17/2022,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,012466,Lopeman,Patrick,P.O. Box 1222,Wenatchee,WA,98807,,Patrick.Lopeman@test.com,,+1 (509) 664-7900,534-98-6838,1,M,05/14/1969,07/08/2024,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,026673,Lopez,Raymond,6502 Dash Point Blvd Ne,Tacoma,WA,98422,,rlopez82@live.com,ray.lopez@absherco.com,+1 (360) 649-0068,555-79-0935, ,M,10/23/1982,09/23/2024,,1,006911, ,,AB4904,WA,WA,1,61.89900,Y
+1,012765,Low,Dallas,300 East 9Th Ave Apt. H301,Moses Lake,WA,98837,,Dallaslow@outlook.com,,+1 (509) 771-5878,531-43-9168,1,M,05/17/1999,08/04/2025,,1,005035,EWALAB,L2SR,AB0518,WA,WA,1,0.00000,Y
+1,031135,Lowe,Greg,37607 42Nd Ave S,Auburn,WA,98001,,studmanlowe@gmail.com,greg.lowe@absherco.com,+1 (253) 802-6073,539-98-4094,1,M,05/31/1970,06/12/2023,,1,005034,C4A,SUPT,AB4900,WA,WA,1,77.42550,Y
+1,031251,Lytle,Colin,15717 25th AVE SW,Seattle,WA,98166,,lytle.colin@gmail.com,Colin.Lytle@Absherco.com,+1 (253) 222-5269,533-98-5562, ,M,11/11/1970,01/26/2026,,1,005030, ,,AB4900,WA,WA,1,86.53840,Y
+1,031066,Maaliki,Khaled,1137 N Fir St,Tacoma,WA,98406,,kymaaliki@gmail.com,Khaled.Maaliki@absherco.com,+1 (832) 817-9343,677-86-7595, ,M,09/21/1984,09/27/2021,,1,006415, ,,AB4904,WA,WA,1,102.88460,Y
+1,012804,Mack,Cole,1230 Vandenberg Ave,Moses Lake,WA,98837,,bigmack273774@gmail.com,,+1 (509) 237-9197,531-47-2246,1,M,11/22/2000,04/06/2026,,1,005035,EWALAB,LA85ZP,AB0518,WA,WA,1,0.00000,Y
+1,031184,Mackay,Troy,8131 Florida Dr,Everett,WA,98203,,stmonk0928@gmail.com,troy.mackay@absherco.com,+1 (253) 282-2956,561-17-1342,1,M,10/14/1967,12/02/2024,,1,005030, ,,AB4900,WA,WA,1,74.42840,Y
+1,031189,Maldonado,Heather,7626 163Rd St Ct E,Puyallup,WA,98375,,Hmaldonado75@gmail.com,heather.maldonado@absherco.com,+1 (253) 905-5265,537-76-0052, ,F,09/15/1975,01/13/2025,,1,005030, ,,AH4904,WA,WA,1,34.32000,Y
+1,031216,Marcelino,Rainier,22328 88Th Way S Y103,Kent,WA,98031,,rcmarcelino1990@gmail.com,rainier.marcelino@absherco.com,+1 (206) 596-1153,623-81-1013,4,M,08/07/1990,05/27/2025,,1,005030, ,,AB4900,WA,WA,1,59.00000,Y
+1,012711,Mardoqueo-Sibrian,Ernesto,3001 S 288Th St #301,Federal Way,WA,98003,,elperrolucas181@gmail.com,,+1 (253) 414-2265,618-25-8783, ,M,01/20/1981,03/31/2025,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,1719,Marthaller-Schaffer,Nicholas,13237 178Th Ave Ct E,Bonney Lake,WA,98391,,NICHOLAS.MARTHALLER-SCHAFFER@test.com,,,544-29-5847,1,M,04/22/1989,01/22/2018,,1,005035,CAR,C95,AB0518,WA,WA,1,0.00000,Y
+1,1987,Martin,Dennis,33209 Locke Dr. S,Roy,WA,98580,,martinracing2002@gmail.com,,,533-17-8945,1,M,08/18/1989,08/26/2019,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,1994,Martinez Lopez,Gerardo,1628 East Truman Dr,Moses Lake,WA,98837,,gerardom1318@gmail.com,,+1 (509) 770-0855,738-91-9697, ,M,02/11/1973,04/24/2025,,1,005035,CWACAR,JMZONE,AB0518,WA,WA,1,0.00000,Y
+1,012703,Marx,Ayden,1112 S Ainsworth Ave,Tacoma,WA,98405,,aydenrm@hotmail.com,,+1 (253) 328-3732,537-53-3843, ,M,01/28/2004,01/23/2025,,1,005035,CAR,C75,AB0518,WA,WA,1,0.00000,Y
+1,012720,Mathison,Natasha,16410 10Th Ave Ct E,Spanaway,WA,98387,,missnatasha253@gmail.com,,+1 (253) 579-8929,538-92-0386, ,F,06/29/1983,04/28/2025,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031282,Matthews,Conner,12013 21st Street East,Edgewood,WA,98372,,Matthewsman076@gmail.com,conner.matthews@absherco.com,+1 (253) 904-4518,536-51-9340,1,M,03/07/2003,06/22/2026,,1,006102, ,,AB4900,WA,WA,1,27.00000,Y
+1,030275,Mayer,Erin,6801 N. 10Th St.,Tacoma,WA,98406,,emvrm@hotmail.com,erin.mayer@absherco.com,+1 (253) 691-7573,350-62-7292,1,F,08/08/1974,02/05/2001,,1,006501, ,,AB4904,WA,WA,1,73.50000,Y
+1,031267,Mayer,Connor,2425 Harbor Avenue Southwest,Seattle,WA,98126,Unit 10,connormayer0913@gmail.com,connor.mayer@absherco.com,+1 (610) 741-7059,159-78-3320,1,M,09/13/1997,05/11/2026,,1,005030, ,,AB4900,WA,WA,1,60.57690,Y
+1,031200,Mayes,Justin,1015 Spring Lane,Centralia,WA,98531,,justin.mayes77@gmail.com,justin.mayes@absherco.com,+1 (360) 931-0809,533-08-0115,1,M,10/18/1977,02/24/2025,,1,005030, ,,AB4900,WA,WA,1,72.50000,Y
+1,031310,McBride,Ken,7500 South Sunnycrest Road,Seattle,WA,98178,,kennymcbride81@gmail.com,Ken.Mcbride@absherco.com,+1 (206) 747-6462,533-08-4996,1,M,09/07/1981,09/08/2026,,1,005030, ,,AB4900,WA,WA,1,76.92300,Y
+1,026627,McCain,Melanie,23401 164Th Ave Se,Kent,WA,98042,,melaniecestrada@gmail.com,Melanie.McCain@absherco.com,+1 (707) 280-5073,545-91-3676, ,F,06/26/1985,04/17/2017,,1,006501, ,,AB4904,WA,WA,1,47.25000,Y
+1,012777,McCartney,Karl,417 Columbia St,Omak,WA,98841,,,,+1 (509) 557-5312,535-88-7555, ,M,10/04/1966,01/26/2026,,1,005035,NULAB,JM,AB0518,WA,WA,1,0.00000,Y
+1,030755,McCooey,Daniel,4504 Somerset Ln,Kent,WA,98032,,,Dan.McCooey@Absherco.com,+1 (206) 979-1436,116-42-6845,1,M,08/22/1966,05/17/2010,,1,006415, ,,AB4900,WA,WA,1,72.83650,Y
+1,031163,McCrann,Meghan,8105 Oakridge Dr Sw,Lakewood,WA,98498,,meghan.mccrann@gmail.com,meghan.mccrann@absherco.com,+1 (727) 254-7853,240-79-1234,1,F,07/22/1994,06/17/2024,,1,005030, ,, ,WA,WA,1,39.90300,Y
+1,012607,McCullough,Kaleb,4818 57Th St Ct E,Tacoma,WA,98443,,kalebmichaelm@gmail.com,,+1 (253) 202-3289,531-55-0522,1,M,04/30/2004,07/11/2023,,1,005035,CAR,C85,AB0518,WA,WA,1,0.00000,Y
+1,013056,McCullough,Joshuwauh,4818 57Th St Ct E,Tacoma,WA,98443,,,joshuwauh.mccullough@absherco.com,+1 (253) 405-8844,534-90-0113,1,M,02/28/1982,01/19/2015,,1,005035,LAB,FMSR,AB0518,WA,WA,1,0.00000,Y
+1,026668,McKenzie,Charles,3138 Harrier St Ne,Lacey,WA,98516,,charles.mckenzie50@yahoo.com,Cj.Mckenzie@absherco.com,+1 (951) 414-7505,231-37-0037,9,M,09/27/1983,11/06/2023,,1,006821, ,,AB4904,WA,WA,1,49.30260,Y
+1,030111,McNally,Brooke,4601 N - 25Th St,Tacoma,WA,98406,,justbrookefornow@gmail.com,brooke.mcnally@absherco.com,+1 (253) 377-8889,538-94-6451,1,M,09/03/1971,01/09/2006,,1,006411, ,,AB4900,WA,WA,1,73.50000,Y
+1,013226,McPhee,Richard,28121 128Th Ct Se,Kent,WA,98030,,richard.mcphee@test.com,,,538-82-1905,1,M,01/09/1979,04/22/2019,,1,005035,LAB,L5,AB0518,WA,WA,1,0.00000,Y
+1,1576,Meier,Ryan,246 Sw 138Th St,Burien,WA,98166,,ryan-meier7@hotmail.com,,+1 (206) 739-6244,535-31-7519,1,M,07/10/1994,02/27/2017,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,628,Melin,Joseph,24908 144th Avenue East,Graham,WA,98338,,jmelin66@gmail.com,Joseph.Melin@totalrentals.com,+1 (360) 761-8234,532-27-6403,1,M,12/01/1992,04/27/2026,,1,006252, ,,TR1106,WA,WA,1,27.00000,Y
+1,012582,Mell,Vuthy,250 S 162Nd St #24,Burien,WA,98148,,vuthym@gmail.com,,+1 (206) 484-1891,539-13-7364,4,M,02/04/1989,04/12/2023,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,030816,Melson,Cathleen,1124 Tanner Ave,Buckley,WA,98321,,,Cathy.Melson@Absherco.com,+1 (253) 740-1593,555-65-3831,1,F,10/25/1964,10/14/2013,,1,006501, ,,AB4904,WA,WA,1,65.00000,Y
+1,012806,Mendez,Omar,1836 Jefferson Street,Wenatchee,WA,98801,,omarmendez509@yahoo.com,,+1 (509) 433-4666,538-41-5994, ,M,02/22/1999,04/13/2026,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031280,Mendez,Fernando,9351 State Route 24,Moxee,WA,98936,,fernandomendez1011@gmail.com,Fernando.Mendez@absherco.com,+1 (509) 379-0829,619-41-1243, ,M,09/16/2003,06/08/2026,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,026685,Metsker,Chloe,12818 82nd Avenue Court East,Puyallup,WA,98373,,cmaemetsker05@gmail.com,Chloe.Metsker@absherco.com,+1 (253) 335-3802,537-57-8648,1,F,10/29/2005,03/30/2026,09/11/2026,1,006812, ,,AH4904,WA,WA,1,22.00000,N
+1,031305,Meyer,Shane,6523 55th Street Court West,Tacoma,WA,98467,,meyershane163@gmail.com,Shane.Meyer@absherco.com,+1 (253) 439-8448,534-39-5514,1,M,12/02/1997,08/24/2026,,1,006411, ,,AB4900,WA,WA,1,55.28850,Y
+1,031247,Miller,Paul,702 2nd St,Steilacoom,WA,98388,,paulmillerplu@hotmail.com,Paul.miller@absherco.com,+1 (253) 677-4196,516-23-2944, ,M,12/25/1978,01/12/2026,,1,005030, ,,AB4900,WA,WA,1,76.92310,Y
+1,012694,Milligan,Trevor,9021 17th Avenue Southwest,Seattle,WA,98106,APT. 405,trevormilgn@gmail.com,trevor.milligan@absherco.com,+1 (206) 730-2079,539-23-7445, ,M,01/21/1992,11/18/2024,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,030135,Mills,Anna-Lisa,10708 104Th St. Ct. Sw,Tacoma,WA,98498,,ALMILLS717@GMAIL.COM,anna-lisa.mills@absherco.com,+1 (253) 348-1557,533-84-5197,1,F,06/29/1963,06/12/1995,,1,006912, ,,AB4904,WA,WA,1,46.57500,Y
+1,030853,Mills,Eric,8221 Se 65Th St,Mercer Island,WA,98040,,,scott.mills@absherco.com,+1 (206) 948-3007,538-29-0666,1,M,01/27/1994,01/26/2015,,1,005030, ,,AB4900,WA,WA,1,58.00000,Y
+1,012487,Mitchell,Deontae,20602 94Th Ave E,Graham,WA,98338,,mitchell_deontae@live.com,,+1 (206) 802-4825,534-39-6816,2,M,12/11/1997,05/09/2022,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031224,Mody,Ronak,910 Lenora St. S503,Seattle,WA,98121,,ronakcmody@gmail.com,ronak.mody@absherco.com,+1 (412) 626-9045,299-43-1146, ,F,09/22/1991,06/09/2025,,1,005030, ,,AB4900,WA,WA,1,60.07130,Y
+1,030764,Montalvo,Stephen,9015 Edgewater Drive Sw,Lakewood,WA,98499,,,Stephen.Montalvo@Absherco.com,+1 (401) 474-1532,585-85-2962, ,M,09/22/1985,04/11/2011,,1,005030, ,,AB4900,HI,HI,1,105.76920,Y
+1,030764,Montalvo,Stephen,9015 Edgewater Drive Sw,Lakewood,WA,98499,,,Stephen.Montalvo@Absherco.com,+1 (401) 474-1532,585-85-2962, ,M,09/22/1985,04/11/2011,,1,005030, ,,AB4900,WA,WA,1,105.76920,Y
+1,031125,Moody,Jessica,2209 Northwest 59th Street,Seattle,WA,98107,apt 3,jessicadcgutierrez@gmail.com,jessica.moody@absherco.com,+1 (206) 696-8463,611-86-5561,1,F,11/30/1995,04/17/2023,,1,005030, ,,AB4900,WA,WA,1,80.00000,Y
+1,013005,Moore,Andy,18804 226Th Ave E,Orting,WA,98360,,mooreandy8080@gmail.com,Andy.Moore@Absherco.com,+1 (253) 381-5401,532-06-3899,1,M,06/11/1980,07/08/2014,,1,005034,C4A,SUPT,AB4900,WA,WA,1,95.91350,Y
+1,031240,Moore,Stefanie,32650 State Route 20,Oak Harbor,WA,98277,STE B102 PMB 147,Stefmoore@yahoo.com,Stefanie.Moore@absherco.com,+1 (808) 381-0833,575-86-0155, ,F,12/18/1962,01/12/2026,,1,005030, ,,AB4900,WA,WA,1,62.50000,Y
+1,012481,Morales,Eduardo,10609 202Nd Ave E,Bonneylake,WA,98391,,lalomorales7085@gmail.com,eduardo.morales@absherco.com,+1 (253) 457-8370,603-60-9699, ,M,07/09/1992,04/25/2022,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,012482,Morales,Angel,302 Belfair St Sw,Orting,WA,98360,,angmorales1989@gmail.com,,+1 (253) 339-9531,606-34-1774, ,M,11/15/1989,04/25/2022,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012819,Morales,Javier,320 F Street Northeast,Quincy,WA,98848,unit c,Javyesenia@gmail.com,,+1 (509) 717-8317,633-44-4802, ,M,10/07/1992,06/02/2026,,1,005035,CWALAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,012785,Morton,Carl,19 South Fir Street,Soap Lake,WA,98851,PO Box 403,mortonbcarl@gmail.com,,,531-37-3617,1,M,09/27/1996,03/02/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,615,Motta,Alia,3905 Grand Ave,Everett,WA,98201,,alia.motta1@gmail.com,alia.motta@totalrentals.com,+1 (302) 981-5487,539-11-5041,1,F,10/20/1986,04/21/2025,,1,006151, ,,TR1106,WA,WA,1,55.28850,Y
+1,1322,Murray,Ted,2620 Rocky Mountain Court,Puyallup,WA,98374,,,ted.murray@absherco.com,+1 (253) 225-7552,531-88-5030,1,M,04/09/1970,07/23/2014,,1,005035,LAB,L5P4,AB0518,WA,WA,1,0.00000,Y
+1,031268,Naley,Sarah,2856 Taylor Road,Oak Harbor,WA,98277,,naley.sarah@gmail.com,Sarah.Naley@Absherco.com,+1 (562) 266-7295,609-24-0981,1,F,12/31/1988,04/27/2026,,1,005030, ,,AB4900,WA,WA,1,52.88460,Y
+1,026648,Neal,Mira,13011 Meridian Ave E Apt O305,Puyallup,WA,98373,,mirabella2201@gmail.com,Mira.Neal@Absherco.com,+1 (206) 966-3581,532-47-5324,1,F,02/02/2001,06/16/2020,,1,006831, ,,AB4904,WA,WA,1,40.85590,Y
+1,031188,Nelson,Ryan,17593 150Th St Se,Monroe,WA,98272,,nelsonfamily202@gmail.com,ryand.nelson@absherco.com,+1 (206) 458-2115,533-94-5617,1,M,02/10/1974,01/06/2025,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,72.43030,Y
+1,026655,Neto,Kristina,12423 83Rd Ave E,Puyallup,WA,98373,,kristina.ceree@gmail.com,kristina.neto@absherco.com,+1 (253) 227-7170,535-02-3792, ,F,07/23/1985,08/22/2022,,1,006501, ,,AB4904,WA,WA,1,49.35000,Y
+1,031256,Nichols,Elizabeth,3426 Densmore Avenue North,Seattle,WA,98103,,eanichols206@gmail.com,Elizabeth.Nichols@absherco.com,+1 (253) 651-2137,537-27-1199,1,M,03/17/1992,03/09/2026,,1,005030, ,,AB4900,WA,WA,1,57.69230,Y
+1,012687,Nicholson,Brady,8517 178Th St Ct E,Puyallup,WA,98375,,bradys13nicholson@yahoo.com,brady.nicholson@absherco.com,+1 (253) 720-5574,539-27-9560,1,M,05/11/1993,10/21/2024,,1,005035,CAR,JMP320,AB0518,WA,WA,1,0.00000,Y
+1,1564,Nikitenko,Yevgeniy,29 115Th St Se,Everett,WA,98208,,,yevgeniy.nikitenko@absherco.com,,532-43-3922,1,M,08/27/1983,01/16/2017,,1,005035,LAB,FM,AB0518,WA,WA,1,0.00000,Y
+1,012732,Norris,Cole,21324 68Th Ave W Unit A,Lynnwood,WA,98036,,cnorris533@gmail.com,,+1 (360) 609-1143,533-08-9449,1,M,06/07/1982,06/16/2025,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031077,Nowak,Erik,5706 S Gove St,Tacoma,WA,98409,,erik.t.nowak@gmail.com,erik.nowak@absherco.com,+1 (304) 616-6240,233-21-1663,1,M,07/08/1980,01/03/2022,,1,005030, ,,AB4900,WA,WA,1,80.00000,Y
+1,012795,Noyola,Jose,1455 Road E. 5 Ne,Moses Lake,WA,98837,,Joe_Noyola@hotmail.com,,,532-76-2392, ,M,07/25/1967,03/16/2026,,1,005035,EWACAR,FM,AB0518,WA,WA,1,0.00000,Y
+1,629,O'Donnell,Sean,538 Butte Avenue Southeast,Pacific,WA,98047,,sean_odonnell@live.com,sean.odonnell@totalrentals.com,+1 (253) 424-0626,611-52-9524,1,M,06/27/1988,08/24/2026,,1, , ,,TR1106,WA,WA,1,45.67000,Y
+1,1906,O'Keefe,Megan,3811 North Bristol Street,Tacoma,WA,98407,,,megan.okeefe@absherco.com,+1 (253) 225-4126,532-27-5729,1,F,05/05/1992,05/01/2019,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,031196,Offe,Matthew,15309 Elm St E,Sumner,WA,98390,,mattoffe@gmail.com,matt.offe@absherco.com,+1 (206) 643-5319,535-23-8288,1,M,04/05/1991,01/14/2025,,1,005030, ,,AB4900,WA,WA,1,69.00000,Y
+1,603,Olmstead,Timothy,2311 Lowell Rd,Everett,WA,98203,,to4722002@yahoo.com,timothy.olmstead@totalrentals.com,+1 (425) 830-4057,533-54-7486,1,M,08/29/1954,11/18/2024,,1,006151, ,,TR1106,WA,WA,1,36.00000,Y
+1,031257,Olson,Eric,1421 West Pinehill Road,Spokane,WA,99218,,ericjonolson@gmail.com,eric.olson@absherco.com,+1 (509) 869-7387,556-69-4420,1,M,06/07/1965,03/16/2026,,1,005030, ,,AB4900,WA,WA,1,74.51920,Y
+1,1320,Olson,Benjamin,27912 80Th Avenue East,Graham,WA,98338,,,benjamin.olson@absherco.com,+1 (253) 306-1737,536-27-0673,1,M,08/08/1992,07/22/2014,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,75.92690,Y
+1,1369,Olson,Max,27912 80Th Ave E,Graham,WA,98338,,Maxolson@yahoo.com,max.olson@absherco.com,+1 (253) 306-1739,533-33-4436,1,M,03/16/1995,02/16/2015,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,342,Olvera,Victor,13624 1st Avenue Southwest,Burien,WA,98166,,victorolvera31512@gmail.com,,+1 (206) 390-7768,606-50-4580, ,M,11/14/1975,09/08/2026,,1,005035,LAB,L3,NU0219,WA,WA,1,0.00000,Y
+1,026682,Omaits,Marissa,2613 180th Avenue East,Lake Tapps,WA,98391,,marissaomaits@hotmail.com,marissa.omaits@absherco.com,+1 (425) 269-0283,531-94-9959, ,F,11/19/1978,09/22/2025,,1,006510, ,,AB4904,WA,WA,1,57.50000,Y
+1,031068,Onorati,Larry,1940 S 371St Pl,Federal Way,WA,98003,,larry@Onorati.com,larry.onorati@absherco.com,+1 (253) 740-8584,532-46-9352,1,M,07/27/1959,10/11/2021,,1,005030, ,,AB4900,WA,WA,1,75.00000,Y
+1,031190,Osman,Robert,50 Se Shadowood Dr,Shelton,WA,98584,,rlosman1@outlook.com,robert.osman@absherco.com,+1 (360) 463-1756,532-78-6211,1,M,07/14/1975,01/13/2025,,1,005030, ,,AB4900,WA,WA,1,78.92400,Y
+1,016045,Paloma,Rudolph,16724 80th Avenue Court East,Puyallup,WA,98375,,rudypaloma@hotmail.com,,+1 (253) 329-3157,558-55-0507, ,M,05/22/1977,09/26/2008,,1,005035,LAB,L5A,AB0518,WA,WA,1,0.00000,Y
+1,030355,Park,Jun,19331 Meridian Dr. Se,Bothell,WA,98012,,jprejoice@hotmail.com,Jun.Park@absherco.com,+1 (425) 366-1232,629-70-2132,4,M,02/03/1971,07/29/2019,,1,006101, ,,AB4900,WA,WA,1,91.25000,Y
+1,012547,Parsons,Robert,1011 1St St,Wenatchee,WA,98801,,thorsthebest2@gmail.com,,+1 (509) 387-1685,538-08-4171,1,M,11/02/1977,12/05/2022,,1,005035,CWALAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,026658,Patton,Courtney,2613 Glacier Ct S,Puyallup,WA,98374,,courtney1804@yahoo.com,courtney.patton@absherco.com,+1 (239) 308-6209,169-72-9824,1,F,12/04/1988,11/28/2022,,1,006821, ,,AB4904,WA,WA,1,75.00000,Y
+1,030798,Patton,Cory,37960 23Rd Pl. S.,Federal Way,WA,98003,,,corys.patton@nuuco.com,+1 (253) 709-0348,536-02-5417,1,M,08/30/1985,02/25/2013,,1,005030, ,,NU4900,WA,WA,1,0.00000,Y
+1,012698,Pearl,Brian,11819 45Th Ave Se,Everett,WA,98208,,bpearl9@gmail.com,brian.pearl@absherco.com,+1 (425) 232-3008,534-17-6911,1,M,05/17/1988,12/03/2024,,1,005035,LAB,FM,AB0518,WA,WA,1,0.00000,Y
+1,030826,Peavler,Jacob,18301 102Nd Street Court East,Bonney Lake,WA,98391,,jake.peavler@gmail.com,Jake.Peavler@Absherco.com,+1 (206) 484-9245,532-29-5690,1,M,07/27/1993,05/12/2014,,1,005030, ,,AB4900,WA,WA,1,86.53840,Y
+1,012808,Pelham,Luke,PO Box 4,Stratford,WA,98853,,lukepelham84@icloud.com,,+1 (509) 797-4800,536-96-5342,1,M,10/30/1984,04/20/2026,,1,005035,EWALAB,L2SR,AB0518,WA,WA,1,0.00000,Y
+1,607,Perry,Dionte,22237 Se 268Th St,Maple Valley,WA,98038,,diontegoodlife@gmail.com,dj.perry@totalrentals.com,+1 (206) 883-4830,536-33-7182,1,M,01/09/1993,01/01/2025,,1,006151, ,,TR1106,WA,WA,1,62.01920,Y
+1,016006,Peterson,Mathew,26110 49Th Ave Ct E,Spanaway,WA,98387,,,mat.peterson@absherco.com,,534-04-4700,1,M,06/22/1975,07/29/1997,,1,005034,C4A,SUPT,AB4900,WA,WA,1,100.40340,Y
+1,031207,Petitt,Amy,13157 175Th Ave E Unit B3,Bonney Lake,WA,98391,,petittamy@gmail.com,amy.petitt@absherco.com,+1 (253) 341-2557,531-21-8575, ,F,03/03/1988,05/12/2025,,1,005030, ,,AB4900,WA,WA,1,50.00000,Y
+1,012798,Petrick,Corey,1308 Mill Creek Boulevard,Mill Creek,WA,98012,apt o 306,coreyerospower2012@gmail.com,,,531-90-4227,1,M,08/20/1969,03/23/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,1104,Phan,Hai,4615 S. Holly St.,Seattle,WA,98118-3329,,HAI.PHAN@test.com,,,536-27-6868,4,M,09/19/1971,11/08/2004,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,1828,Phelps,Michael,19125 Denmark St Sw,Rochester,WA,98579,,,michael.phelps@absherco.com,+1 (253) 389-2658,537-02-1077,1,M,05/02/1986,07/08/2019,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,1332,Phipps,Anthony,5090 Nw Knute Anderson Rd,Silverdale,WA,98383,,ANTHONY.PHIPPS@test.com,,,604-05-1729,1,M,09/20/1978,08/04/2014,,1,005035,CAR,JMP2,AB0518,WA,WA,1,0.00000,Y
+1,1811,Pimentel,Gustavo,61 Vista Ln,Yakima,WA,98908,,,,,537-92-6298, ,M,06/06/1983,08/09/2018,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012859,Pineda Yanez,Audel,910 Pine Street,Sultan,WA,98294,,audelpineda123@gmail.com,,+1 (425) 508-5522,286-77-0601, ,M,04/08/1989,09/09/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031162,Plante,Jerod,4809 Osprey Dr Ne,Tacoma,WA,98422,,jerod.plante@gmail.com,jerod.plante@absherco.com,+1 (310) 717-1996,470-15-9206,1,M,11/20/1978,07/08/2024,,1,006101, ,,AB4900,WA,WA,1,102.00000,Y
+1,030210,Porter,Bret,29509 - 132Nd Ave. E.,Graham,WA,98338,,,bret.porter@absherco.com,+1 (253) 606-0917,532-04-0544,1,M,06/08/1973,06/15/1998,,1,006101, ,,AB7101,WA,WA,1,127.37740,Y
+1,030943,Porter,Jake,14702 105th Avenue East,Puyallup,WA,98374,,cjakeporter@aol.com,jake.porter@absherco.com,+1 (253) 219-7353,534-47-0125,1,M,03/16/2001,08/01/2017,,1,005030, ,,AB4900,WA,WA,1,45.95000,Y
+1,026687,Powell,Jessica,4319 320th Street East,Eatonville,WA,98328,,jessicagpowell@gmail.com,jessica.powell@absherco.com,+1 (253) 334-6877,536-94-8254,1,F,06/30/1981,07/13/2026,,1,006912, ,,AH4904,WA,WA,1,36.00000,Y
+1,012848,Purkiss,Jacy,11808 137th Drive Northeast,Lake Stevens,WA,98258,,ims.jacyP@gmail.com,,+1 (425) 501-3652,535-80-8173,1,M,09/25/1977,08/03/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012664,Quetin,Ethan,18117 Patterson Rd E,Orting,WA,98360,,eoquetin@gmail.com,,+1 (253) 355-2470,539-35-7276,1,M,08/08/1996,06/17/2024,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,030773,Quijano,Matthew,3409 Saint Andrews Ct NE,Tacoma,WA,98422,,,Matt.Quijano@Absherco.com,+1 (253) 226-9858,519-31-6945,9,M,06/07/1984,08/29/2011,,1,006411, ,,AB4900,WA,WA,1,66.63460,Y
+1,132,Rajput,Aditi,1300 Eagle Ridge Drive South,Renton,WA,98055,A2007,aditirajput2020@gmail.com,aditi.rajput@nuuco.com,+1 (657) 445-5792,851-11-5333,4,F,05/24/1997,06/22/2026,,1, , ,,NU4911,WA,WA,1,57.69230,Y
+1,030893,Ramanan,Richard,9932 Terra Glenn St Se,Yelm,WA,98597,,richard.ramanan@gmail.com,Richard.Ramanan@Absherco.com,+1 (253) 820-0838,078-74-9190,4,M,06/30/1962,03/01/2016,,1,005030, ,,AB4900,WA,WA,1,70.20000,Y
+1,031138,Ramsey,Charlton,7508 120Th St E,Puyallup,WA,98373,,charlton.ramsey@yahoo.com,charlton.ramsey@absherco.com,+1 (206) 471-3100,536-11-4425, ,M,08/28/1981,07/03/2023,,1,005034,C4A,SUPT,AB4900,WA,WA,1,78.42450,Y
+1,012613,Ranger,Justin,711 12Th Ave,Milton,WA,98354,,justinranger01@yahoo.com,,+1 (253) 249-1933,538-47-1596,1,M,07/14/2001,07/31/2023,,1,005035,LAB,L4,AB0518,WA,WA,1,0.00000,Y
+1,012628,Ranger,Nathan,1210 Hemlock St,Milton,WA,98354,,rangernate2@gmail.com,nathan.ranger@absherco.com,+1 (253) 361-7364,535-92-2379,1,M,01/24/1982,09/11/2023,,1,005035,LAB,FM,AB0518,WA,WA,1,0.00000,Y
+1,012710,Ranger,Matthew,1210 Hamlock St,Milton,WA,98354,,matthewranger55@gmail.com,,+1 (253) 250-3747,535-92-1750,1,M,01/24/1982,03/26/2025,,1,005035,LAB,L4,AB0518,WA,WA,1,0.00000,Y
+1,334,Rank,James,14500 Admiralty Way,Lynnwood,WA,98087,H207,rankjames1@gmail.com,,+1 (815) 370-1177,319-90-5626,1,M,12/07/1993,06/22/2026,,1,005035,ELEC191,E75NV,NU0601,WA,WA,1,0.00000,Y
+1,031299,Rattlinggourd,Isaac,10214 109th Avenue Southwest,Tacoma,WA,98498,,isaacsr30@gmail.com,,+1 (253) 754-8486,532-84-4584,1,M,07/20/1978,06/24/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031000,Rausch,John,18018 114Th St E,Bonney Lake,WA,98391,,rauschjrza@hotmail.com,John.Rausch@absherco.com,+1 (253) 987-2391,574-66-7494,1,M,02/01/1981,03/18/2019,,1,005034,LAB,SUPT,AB4900,WA,WA,1,92.41110,Y
+1,122,Raynor,Liz,10655 Main St. Apt #308,Bellevue,WA,98004,,lizmerrick1@gmail.com,Elizabeth.Raynor@Nuuco.com,+1 (206) 802-8881,536-90-6826, ,F,02/04/1982,10/13/2025,,1,006401, ,,NU4911,WA,WA,1,69.71150,Y
+1,012771,Retkowski,David,1521 South Ridgewood Avenue,Tacoma,WA,98405,,davidonaldretkowski@gmail.com,,+1 (253) 312-6840,535-98-2786, ,N,11/10/1982,10/29/2025,,1,005035,CEM,CMF,AB0518,WA,WA,1,0.00000,Y
+1,031210,Rich,Berry,156 123Rd St E,Tacoma,WA,98445,,rambrojr@yahoo.com,berry.rich@absherco.com,+1 (253) 861-1161,534-94-6730,9,M,02/04/1984,04/21/2025,09/25/2026,1,005030, ,,AB4900,WA,WA,1,59.00000,N
+1,030545,Richards,Jeffrey,8410 Se 72Nd Place,Mercer Island,WA,98040,,,jeff.richards@absherco.com,+1 (206) 579-0105,536-88-6610,1,M,08/19/1979,06/30/2003,,1,006971, ,,AB7101,WA,WA,1,252.40380,Y
+1,012787,Richardson,Brendan,51 Grand Drive Unit A,Ephrata,WA,98823,,daxtenmarley2024@gmail.com,,+1 (509) 237-5637,536-37-8410,1,M,04/09/1997,03/09/2026,,1,005035,EWACAR,C85,AB0518,WA,WA,1,0.00000,Y
+1,1356,Richardson,Charles,Po Box 5958,Bremerton,WA,98312,,richardsoncp@comcast.net,Charlie.Richardson@Absherco.com,+1 (360) 621-6390,539-06-0459,1,M,07/08/1972,11/04/2014,,1,005034,C4A,ASSTSUPT,AB0518,WA,WA,1,75.92690,Y
+1,312,Richardson,Jeffrey,21775 Clearcreek Rd. Nw,Poulsbo,WA,87370,,jrichardsonus@msn.com,jeffrey.richardson@nuuco.com,+1 (360) 265-4500,538-25-1928, ,M,05/26/1976,05/29/2025,,1,005035,ELEC46,EFM10,NU0601,WA,WA,1,0.00000,Y
+1,1341,Rios,Damico,23827 44Th Ave Ct E,Spanaway,WA,98387,,,Damico.Rios@absherco.com,+1 (206) 348-5081,533-23-5184,9,M,06/07/1991,08/27/2014,,1,005034,LAB,ASSTSUPT,AB0518,WA,WA,1,75.42740,Y
+1,031209,Ripkin,Justin,19209 15Th Ave Ne,Shoreline,WA,98155,,JustaRip@gmail.com,justin.ripkin@absherco.com,+1 (214) 566-8116,467-57-3674, ,M,08/26/1981,05/12/2025,,1,005030, ,,AB4900,WA,WA,1,92.50000,Y
+1,621,Rishell,Padon,5706 S. Gove St.,Tacoma,WA,98409,,prishell@gmail.com,Padon.Rishell@TotalRentals.com,+1 (814) 771-4446,192-76-0075, ,M,07/04/1996,10/13/2025,,1,006252, ,,TR1106,WA,WA,1,40.00000,Y
+1,012307,Rivera,Adrian,6821 Udall Pl Se Apt C202,Auburn,WA,98092,,Adrian.Rivera@test.com,,,614-46-8420, ,M,03/30/1991,11/20/2019,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031285,Rivera,Miguel,5824 Morningside Drive,Yakima,WA,98901,,riveracwu@gmail.com,miguel.rivera@absherco.com,+1 (509) 314-5698,532-29-9402, ,M,08/29/1993,05/26/2026,,1,005030, ,,AB4900,WA,WA,1,50.48070,Y
+1,012862,Roberts,Dustin,10 North Cottonwood Road,Yakima,WA,98908,,Doroberts15@yahoo.com,,+1 (509) 853-5520,534-98-3690,1,M,08/16/1985,09/24/2026,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031279,Roberts,Michael,5056 North Hubbard Hill Road,Oak Harbor,WA,98277,"32650 St Rt 20, B102, PMB 147",mrob299193@aol.com,michael.roberts@absherco.com,+1 (808) 953-7006,533-86-9345,1,M,08/10/1962,05/11/2026,,1,005030, ,,AB4900,WA,WA,1,52.88460,Y
+1,012662,Rockas,Rebecca,1549 Ne 177Th St Apt 310,Shoreline,WA,98155,,rarockas@hotmail.com,,+1 (206) 466-7407,533-74-3729, ,F,05/25/1966,05/16/2024,,1,005035,LAB,L2,AB0518,WA,WA,1,0.00000,Y
+1,012472,Rodriguez,Shannon,726 Williams St Nw,Orting,WA,98360,,srd8180@yahoo.com,shannon.rodriguez@absherco.com,+1 (253) 250-1250,562-11-1886,9,M,05/02/1968,03/28/2022,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,012802,Rodriguez,Dominique,2272 S Nevada Ct Unit B107,East Wenatchee,WA,98802,,Nick.Rodriguez70@gmail.com,,,544-45-0827, ,M,01/17/1995,12/03/2025,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,018011,Rogers,James,708 Market St #704,Tacoma,WA,98402,,,jim.rogers@absherco.com,+1 (253) 377-2115,534-58-0298,1,M,10/30/1953,05/23/1984,,1,005034,C4A,SUPT,AB4900,WA,WA,1,83.41970,Y
+1,134,Rogers,David,334 Orr Street,Monroe,WA,98272,,dieselndave@gmail.com,dave.rogers@nuuco.com,+1 (425) 870-4211,533-82-3833,1,M,06/03/1966,09/14/2026,,1,006101, ,,AB4900,WA,WA,1,60.09610,Y
+1,344,Romero,Kenneth,1019 Pecks Drive,Everett,WA,98203,,kcredw13@hotmail.com,,+1 (206) 999-8264,523-93-3949, ,M,07/21/1994,09/16/2026,,1,005035,ELEC191,JM,NU0601,WA,WA,1,0.00000,Y
+1,327,Ruddock,Braden,4623 116th Ave NE,Lake Stevens,WA,98258,,bradenruddock@gmail.com,braden.ruddock@nuuco.com,+1 (425) 598-9358,531-35-5797, ,M,01/08/1996,12/01/2025,,1,005035,ELEC46,EGF,NU0601,WA,WA,1,0.00000,Y
+1,130,Rutherford,Amber,33434 206th Avenue Southeast,Auburn,WA,98092,,rutherford.amberd@gmail.com,amber.rutherford@nuuco.com,+1 (206) 747-5309,537-96-5122,1,F,03/13/1983,06/01/2026,,1,005030, ,,NU4900,WA,WA,1,64.90390,Y
+1,030939,Sakagami,Mako,16213 Se 116Th Street,Renton,WA,98059,,makosakagami@gmail.com,mako.sakagami@absherco.com,+1 (206) 255-8229,542-67-9948,4,M,10/04/1976,05/01/2017,,1,005030, ,,AB4900,WA,WA,1,91.00000,Y
+1,031057,Salas-Robles,Jennifer,5606 220th St. SW,Mountlake Terrace,WA,98043,,jeylo9905@yahoo.com,jenny.salas-robles@absherco.com,+1 (425) 678-5621,535-43-8990, ,F,09/21/1999,06/14/2021,,1,005030, ,,AB4900,WA,WA,1,56.73080,Y
+1,012774,Sam,Gerald,4 Bentham Road,Omak,WA,98841,,gerald.sam2015@gmail.com,,,531-39-4139, ,N,07/18/1997,12/01/2025,,1,005035,NULAB,JM,AB0518,WA,WA,1,0.00000,Y
+1,012837,Samol,Laureano,12830 26th Avenue South,SeaTac,WA,98168,,juliosamol70@gmail.com,,+1 (206) 931-1140,623-16-9503, ,M,07/04/1966,07/21/2026,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,026679,San Nicolas,Eric John,2606 Hamilton Ave,Dupont,WA,98327,,eric.c.sannicolas@outlook.com,eric.nicolas@absherco.com,+1 (253) 228-2589,586-17-0388,6,M,08/30/1993,04/21/2025,,1,006821, ,,AB4904,WA,WA,1,46.45530,Y
+1,1977,Saravia,Carlos,94 Depot Street,Wenatchee,WA,98801,,bossdawg1992@outlook.com,,+1 (509) 668-0992,532-27-0054, ,M,06/25/1992,08/19/2019,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031098,Sawant,Vinaya,10232 Southeast 185th Place,Renton,WA,98055,,svinayaa97@gmail.com,vinaya.sawant@absherco.com,+1 (206) 307-5655,827-24-3673,1,F,10/05/1997,06/13/2022,,1,005030, ,,AB4900,WA,WA,1,46.73080,Y
+1,012323,Saylor,Jason,Po Box 248,Graham,WA,98338,,jasonsaylor@msn.com,Jason.Saylor@absherco.com,+1 (253) 318-5873,538-08-4251,1,M,12/07/1971,03/02/2020,,1,005034,C4A,SUPT,AB4900,WA,WA,1,82.89660,Y
+1,031242,Schafer,Elisa,898 Autumn Crest Drive,Wenatchee,WA,98801,,elisa.m.schafer@gmail.com,elisa.schafer@absherco.com,+1 (206) 755-4256,506-17-0878, ,F,11/10/1975,12/08/2025,,1,005030, ,,AB4900,WA,WA,1,68.14900,Y
+1,030840,Schanz,Jennifer,1817 163Rd St E,Tacoma,WA,98445,,missjschanz@msn.com,Jennifer.Schanz@Absherco.com,+1 (253) 209-0308,531-78-0370,1,F,04/09/1969,11/12/2014,,1,006912, ,,AH4904,WA,WA,1,45.53940,Y
+1,031186,Schlosser,Zachry,21415 146Th Pl,Woodinville,WA,98077,,schlosserzach@yahoo.com,zach.schlosser@absherco.com,+1 (425) 384-0165,539-21-9813,1,M,05/16/1986,01/27/2025,,1,006116, ,,AB4900,WA,WA,1,83.07690,Y
+1,339,Schultz,Rodney,3010 317th Street Northwest,Stanwood,WA,98292,,rodney.shultz@test.com,,+1 (425) 595-9257,387-72-1095,1,M,06/03/1968,07/30/2026,,1,005035,OP,JMWW,NU0107,WA,WA,1,0.00000,Y
+1,031289,Scollard,Kaylee,5904 South I Street,Tacoma,WA,98408,,kayleescollard24@gmail.com,Kaylee.Scollard@absherco.com,+1 (951) 230-1671,605-11-9478,1,F,11/24/1998,07/27/2026,,1, , ,,AB4904,WA,WA,1,52.88460,Y
+1,012776,Scott,Justin,24305 70th Ave E,Graham,WA,98338,,jcscott1988@gmail.com,justin.scott@absherco.com,+1 (253) 861-2395,441-96-1677, ,M,08/07/1988,12/15/2025,,1,005034,CAR,ASSTSUPT,AB4900,WA,WA,1,67.30770,Y
+1,012856,Scott,Andrew,68 Diana Place,Camano,WA,98282,,andrew.a.scott1984@gmail.com,,+1 (425) 677-0428,214-06-3753,1,M,03/08/1984,08/24/2026,,1,005035,LAB,LA95,AB0518,WA,WA,1,0.00000,Y
+1,031277,Seabrands,Noah,37407 160th Avenue Southeast,Auburn,WA,98092,,seabrandsnoah@gmail.com,Noah.Seabrands@Absherco.com,+1 (253) 259-8118,532-55-8132,1,M,07/03/2004,06/08/2026,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,012816,Segundo,Rogelio,815 South Taylor Road,Othello,WA,99344,c 29,royer15segundo@gmail.com,,+1 (509) 361-4934,896-31-8180, ,M,08/15/1991,05/18/2026,,1,005035,EWACAR,C65ZP,AB0518,WA,WA,1,0.00000,Y
+1,1076,Seibold,Kyler,300 Kenyon St Nw Apt. A9,Olympia,WA,98502,,kseibold92@hotmail.com,,,534-27-1274,1,M,05/21/1992,01/14/2019,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012373,Selin,Mathias,510 Pearl St,Snohomish,WA,98290,,mathiasselin@gmail.com,mathias.selin@absherco.com,+1 (425) 471-5491,537-11-2600,1,M,06/25/1979,08/24/2020,,1,005035,CAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,030247,Seto,Mason,8015 131St Ct E,Puyallup,WA,98373,,masonseto@hotmail.com,mason.seto@absherco.com,+1 (253) 279-5528,576-78-1538,6,M,07/26/1969,03/20/2000,,1,005030, ,,AB4900,WA,WA,1,60.00000,Y
+1,012748,Shaw,Trampus,6426 Road 2.15 Ne,Moses Lake,WA,98837,,trampusshaw@gmail.com,trampus.shaw@absherco.com,+1 (509) 398-7444,537-86-6967,1,M,05/27/1979,07/07/2025,,1,005035,EWALAB,L2A2FM,AB0518,WA,WA,1,0.00000,Y
+1,026666,Shumate,Travis,3119 N Huson St,Tacoma,WA,98407,,travisshu@gmail.com,travis.shumate@absherco.com,+1 (253) 224-1835,536-06-4119,1,M,09/21/1983,09/29/2023,,1,006501, ,,AB4904,WA,WA,1,53.56000,Y
+1,026646,Simmons,Melissa,22403 112Th St Ct East,Buckley,WA,98321,,,Melissa.Simmons@absherco.com,+1 (253) 381-1193,306-84-3653,1,F,04/20/1970,12/02/2019,,1,006911, ,,AB4904,WA,WA,1,64.93750,Y
+1,618,Singh,Jashandeep,3733 151St Place Southeast,Bothell,WA,98012,,jasschouhan2000@gmail.com,Jashandeep.Singh@totalrentals.com,+1 (206) 483-3601,682-38-4724, ,M,04/06/2000,08/30/2025,,1,006152, ,,TR1106,WA,WA,1,32.00000,Y
+1,1877,Siolo,Pale,3942 East T Street,Tacoma,WA,98404,,pale.siolo@test.com,,,534-41-5297,9,M,09/21/1998,01/08/2019,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012835,Sixta,Ronald,2806 145th St. SW,Lynwood,WA,98087,,ronaldsixta5@gmail.com,,+1 (206) 266-0289,531-61-1273, ,M,11/09/2006,07/21/2026,,1,005035,LAB,LA70,AB0518,WA,WA,1,0.00000,Y
+1,031070,Slettevold,Cody,804 289Th St E,Roy,WA,98580,,slettevold.cody@yahoo.com,cody.slettevold@absherco.com,+1 (253) 691-4716,539-33-9291,1,M,10/19/1995,10/25/2021,,1,005030, ,,AB4900,WA,WA,1,49.40000,Y
+1,019020,Smalyuk,Sergey,3780 East Q St.,Tacoma,WA,98404,,sergeysmalyuk38@gmail.com,,,534-37-9331,1,M,06/11/1982,11/27/2006,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,026657,Smith,Kainui,11903 Northeast 128th Street,Kirkland,WA,98034,615,kainuimichael@gmail.com,kainui.smith@absherco.com,+1 (808) 497-9396,576-43-1865,6,M,04/26/1987,09/06/2022,,1,006971, ,,AB7101,WA,WA,1,153.84620,Y
+1,030918,Smith,Kyle,2919 66Th Ave Ct Nw,Gig Harbor,WA,98335,,kds_3_31@hotmail.com,kyle.smith@absherco.com,+1 (206) 769-9759,538-92-6179,1,M,03/31/1983,10/31/2016,,1,005030, ,,AB4900,WA,WA,1,70.00000,Y
+1,031185,Smith,James,14460 Se 368Th Pl,Auburn,WA,98092,,jamesosmith@gmail.com,james.smith@absherco.com,+1 (206) 303-8732,605-28-0721,1,M,03/23/1982,01/06/2025,,1,005030, ,,AB4911,WA,WA,1,52.50000,Y
+1,031291,Smith,Michelle,14414 East Black Road,Chattaroy,WA,99003,,msmithcedar7@gmail.com,Michelle.Smith@absherco.com,+1 (509) 651-0636,531-08-4555,1,M,02/07/1977,06/08/2026,,1, , ,,AB4900,WA,WA,1,67.30770,Y
+1,107,Smith,Kyle,2840 Chester Ct,Billings,MT,59102,,wksmithe@gmail.com,kylew.smith@nuuco.com,+1 (406) 690-9338,516-92-8631, ,M,12/18/1975,01/29/2024,,1,006401, ,,NU4911,MT,MT,1,61.05770,Y
+1,1589,Smith,Jordan,1115 S 35Th St,Tacoma,WA,98418,,jojosmith253@gmail.com,,,532-13-6612,2,M,09/15/1986,05/08/2017,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,026626,Smoot,Julie,6704 81St St Ct E,Puyallup,WA,98371,,jrsmoot@comcast.net,julie.smoot@absherco.com,+1 (253) 230-6674,569-63-4530,1,F,12/10/1967,12/19/2016,,1,006912, ,,AH4904,WA,WA,1,42.19700,Y
+1,012587,Soelter,Josh,19127 3Rd Ave Nw,Shoreline,WA,98177,,,,+1 (206) 458-5375,538-11-7572,1,M,06/29/1983,04/24/2023,,1,005035,CAR,JM,0518,WA,WA,1,0.00000,Y
+1,031130,Soldal,Makenna,5601 North 37Th St Apt Aa-11,Tacoma,WA,98407,,msoldal@mail.bradley.edu,makenna.soldal@absherco.com,+1 (309) 620-3028,325-94-9711,1,F,07/30/1997,06/05/2023,,1,005030, ,,AB4900,WA,WA,1,66.50000,Y
+1,012674,Soriano,Manuel,23509 58Th Ave S Apt Ee203,Kent,WA,98032,,manuel.balinsoriano83@gmail.com,,+1 (425) 572-7868,744-24-7269, ,M,12/31/1983,09/10/2024,,1,005035,CEM,CM,AB0217,WA,WA,1,0.00000,Y
+1,030809,Sours,Ryan,3234 Ne 90Th St,Seattle,WA,98115,,rdsours@gmail.com,Ryan.Sours@Absherco.com,+1 (509) 737-7602,532-23-5926,1,M,04/26/1988,06/24/2013,,1,006401, ,, ,WA,WA,1,86.53800,Y
+1,031287,Spear,Lauren,14316 35th Avenue Northeast,Seattle,WA,98125,#B,lrnspear@gmail.com,Lauren.Spear@absherco.com,+1 (509) 986-2063,602-60-8327,1,F,09/05/1992,05/26/2026,,1, , ,,AB4900,WA,WA,1,40.86530,Y
+1,026644,St. George,Laurie,24108 Meridian E,Graham,WA,98338,,lllstg@gmail.com,Laurie.St.George@absherco.com,+1 (206) 326-0636,537-70-8806,1,F,09/07/1962,03/11/2019,,1,006912, ,,AH4904,WA,WA,1,33.24800,Y
+1,012557,Staten,Delshawn,17561 110Th Ln Se,Renton,WA,98055,,delshawnvstaten@live.com,,+1 (206) 482-3542,532-29-6117,2,M,03/06/1993,01/18/2023,,1,005035,LAB,LA95,AB0518,WA,WA,1,0.00000,Y
+1,031191,Steele,Dorian,11501 Clear Creek RD NW,Silverdale,WA,98383,,steeledorian27@gmail.com,dorian.steele@absherco.com,+1 (408) 593-6272,609-09-1540, ,M,02/25/1971,01/13/2025,,1,005030, ,,AH4904,WA,WA,1,36.40000,Y
+1,337,Steensma,John,14423 Ramblewood Road Southeas,Monroe,WA,98272,,jjsteensma0108@gmail.com,,+1 (425) 314-0765,538-15-7004,1,M,01/08/1976,07/24/2026,,1,005035,OP,IIIMLAWW,NU0219,WA,WA,1,0.00000,Y
+1,031067,Stephens,Ian,7003 Linden Avenue North,Seattle,WA,98103,,iandouglasstephens@gmail.com,Ian.Stephens@absherco.com,+1 (253) 970-6462,532-41-3124,1,M,07/07/1998,09/27/2021,,1,005030, ,,AB4900,WA,WA,1,48.08080,Y
+1,031243,Stephens,Jonathan,214 B St SE,Quincy,WA,98848,,jonstephens725@icloud.com,jonathan.stephens@absherco.com,+1 (360) 810-1019,532-96-5126, ,N,07/25/1981,12/08/2025,,1,005035,EWACAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,019131,Stone,Michael,403 East Chestnut St,Centralia,WA,98531,,,michael.stone@absherco.com,+1 (360) 280-4516,573-13-3912,1,M,11/14/1966,05/22/2000,,1,005035,CAR,LEAD,AB0518,WA,WA,1,0.00000,Y
+1,012316,Stoudt,Blake,P.O. Box 197,Indianola,WA,98342,,BPHSTOUDT@GMAIL.COM,,,539-37-4076,1,M,07/15/1997,01/27/2020,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,1731,Stoudt,Brandon,2417 Cascade Trail,Bremerton,WA,98310,,Stoudt357@gmail.com,,,539-08-3483,1,M,10/22/1982,02/22/2018,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012409,Sweeney,Jeffrey,212 Antles Ave Apt #405,Wenatchee,WA,98801,,jeff.sweeney4385@gmail.com,jeffrey.sweeney@absherco.com,+1 (425) 346-5099,533-19-7831,1,M,04/03/1985,11/11/2024,,1,005035,CWALAB,FM,AB0518,WA,WA,1,0.00000,Y
+1,031158,Swinney,Luke,8714 62Nd Ave Ct E,Puyallup,WA,98371,,lukeswins20@gmail.com,luke.swinney@absherco.com,+1 (253) 722-4162,536-49-1131,1,M,03/13/2002,06/10/2024,,1,005030, ,,AB4900,WA,WA,1,50.48100,Y
+1,020049,Taylor,Sean,2719 Briarwood Ct N,Puyallup,WA,98374,,seantaylor70@gmail.com,Sean.Taylor@Absherco.com,+1 (253) 224-8165,531-02-3967,1,M,08/18/1979,10/08/1998,,1,005034,C4A,SUPT,AB0518,WA,WA,1,71.59620,Y
+1,031100,Tellez,Mark,12413 108Th Ave Ct E,Puyallup,WA,98374,,mark.e.tellez00@gmail.com,mark.tellez@absherco.com,+1 (253) 307-6428,413-65-3866,1,M,07/18/1988,06/27/2022,,1,005030, ,,AB4900,WA,WA,1,65.38460,Y
+1,012767,Templin,Travis,2301 Wetmore Ave,Everett,WA,98201,,templintravis@gmail.com,,+1 (425) 583-9236,537-98-9611,1,M,02/27/1969,08/04/2025,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,012739,Thomas,Jerry,451 Slade Rd,Selah,WA,98942,,jt.compass@yahoo.com,,+1 (509) 945-3008,533-60-8055,1,M,07/20/1960,06/16/2025,,1,005035,CWACAR,CF,AB0518,WA,WA,1,0.00000,Y
+1,026676,Thompson,Jade,13008 174Th St E,Puyallup,WA,98374,,clarejade@icloud.com,jade.thompson@absherco.com,+1 (253) 709-3443,533-35-3854,1,F,03/30/1988,01/21/2025,,1,006831, ,,AB4904,WA,WA,1,70.00000,Y
+1,030986,Thompson,Edwin,8815 164Th St East,Puyallup,WA,98375,,,edwin.thompson@absherco.com,+1 (208) 406-3089,585-79-3525,6,M,08/04/1981,11/26/2018,,1,005030, ,,AB4900,WA,WA,1,45.31010,Y
+1,030979,Tibbets,Jessica,6316 65Th Ave Nw,Gig Harbor,WA,98335,,jjtibbets@gmail.com,Jessica.Tibbets@absherco.com,+1 (253) 313-4322,557-85-4052,4,F,11/16/1970,10/01/2018,,1,005030, ,,AB4900,WA,WA,1,80.61060,Y
+1,031263,Toledo,Natalie,8823 Holly Drive,Everett,WA,98208,508,nataliegtoledo@gmail.com,natalie.toledo@absherco.com,+1 (425) 595-7348,537-53-8774, ,F,02/06/2004,06/22/2026,,1,005030, ,,AB4900,WA,WA,1,40.38460,Y
+1,031180,Trask,Jason,26813 204Th Ave Se,Covington,WA,98042,,trasker15@gmail.com,jason.trask@absherco.com,+1 (253) 797-2397,537-98-4729,1,M,09/30/1971,11/11/2024,,1,005034,C4A,SUPT,AB4900,WA,WA,1,77.42550,Y
+1,1725,Tukutau,Toakase,6229 S Fife Street,Tacoma,WA,98409,,Toakase.tukutau@gmail.com,,,534-13-0288,6,F,06/19/1988,02/05/2018,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,020028,Turner,Joe,3505 Stanfield Rd Se,Lacey,WA,98503,,,Joe.Turner@Absherco.com,+1 (360) 239-5734,531-15-1005,1,M,07/07/1979,05/19/2008,,1,006101,C4A,SUPT,AB4900,WA,WA,1,117.90870,Y
+1,020039,Turner,Scott,P.O. Box 534,Gig Harbor,WA,98335,,sturner882@gmail.com,,,537-92-7519,1,M,01/17/1980,07/03/1998,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,031227,Turner,Michael,151 Dutch Hills Rd,Cle Elum,WA,98922,,iomcbigload@gmail.com,michael.turner@absherco.com,+1 (509) 769-8698,516-84-4706,1,M,01/09/1968,06/23/2025,,1,005030, ,,AB4900,WA,WA,1,102.88400,Y
+1,031167,Tusler,Logan,617 153Rd St Ct E,Tacoma,WA,98445,,ltusler86@gmail.com,loganw.tusler@nuuco.com,+1 (808) 256-5517,533-02-3702,1,M,05/28/1986,08/26/2024,,1,006301, ,,NU4900,WA,WA,1,62.50000,Y
+1,135,Tusler,Logan,617 153Rd St Ct E,Tacoma,WA,98445,,ltusler86@gmail.com,loganw.tusler@nuuco.com,+1 (808) 256-5517,533-02-3702,1,M,05/28/1986,08/26/2024,,1, , ,,NU4900,WA,WA,1,62.50000,Y
+1,012495,Urcino,David,9741 Dibble Ave Nw,Seattle,WA,98117,,davidurcinojr1@gmail.com,,+1 (206) 701-4285,533-31-0187, ,M,05/19/1994,07/13/2022,,1,005035,CAR,C95,AB0518,WA,WA,1,0.00000,Y
+1,012858,Valencia,Ramon,1013 Cashmere Street,Wenatchee,WA,98801,,ramon.valencia@test.com,,+1 (509) 881-8335,046-63-6575, ,M,11/14/1964,08/25/2026,,1,005035,CWACAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,315,Valenzuela,Justin,710 8Th Ave Ne Unit 2,Issaquah,WA,98029,,jst.valen@gmail.com,,+1 (559) 731-5551,624-84-9149, ,M,10/11/1995,07/02/2025,,1,005035,ELEC46,E85,NU0601,WA,WA,1,0.00000,Y
+1,031124,Valverde,Alexandra,1913 336Th St S,Roy,WA,98580,,alexxvaalrod@gmail.com,alexandra.valverde@absherco.com,+1 (253) 507-3633,532-43-1890, ,F,05/19/1999,04/03/2023,,1,005030, ,,AB4900,WA,WA,1,46.73080,Y
+1,022008,Van Auken,Kip,1945 71St Ave Se,Tumwater,WA,98501,,kipvanauken@yahoo.com,kip.van.auken@absherco.com,+1 (360) 867-3151,539-02-2534,1,M,04/07/1979,10/12/2015,,1,005034,C4A,SUPT,AB4900,WA,WA,1,78.50000,Y
+1,031103,Vance,Glenn,16125 Juanita Woodinville Way,Bothell,WA,98011,NE,vances1234@gmx.com,glenn.vance@absherco.com,+1 (206) 554-1520,156-62-2655, ,M,06/06/1963,07/18/2022,,1,005030, ,,AB4900,WA,WA,1,72.92980,Y
+1,012788,Vargas,Rigoberto,1106 North 4th Street,Yakima,WA,98901,,vbassman33@gmail.com,,+1 (509) 823-7271,133-93-2257,1,M,01/30/1969,03/09/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,012811,Vazquez,Nestor,1413 Megan Drive,Moses Lake,WA,98837,,noemail@gmail.com,,+1 (509) 750-3471,841-43-0720, ,M,04/16/1994,04/27/2026,,1,005035,EWACAR,JMZP,AB0518,WA,WA,1,0.00000,Y
+1,012833,Velasquez,Alejandro,1108 183rd Street Court East,Spanaway,WA,98387,,arosas_@yahoo.com,,+1 (253) 269-9834,537-37-3901, ,M,04/07/1997,07/13/2026,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,336,Vester,Edward,14402 52nd Pl W,Edmonds,WA,98026,,edwardvester@gmail.com,,+1 (206) 940-0153,576-11-4967,1,M,11/08/1979,07/17/2026,,1,005035,ELEC46,WFM,NU0601,WA,WA,1,0.00000,Y
+1,031161,Vonderscheer,Eric,19830 133Rd Place Se,Renton,WA,98058,,vondey1980@gmail.com,eric.vonderscheer@absherco.com,+1 (425) 417-0329,571-77-2818,1,M,02/19/1980,05/28/2024,,1,006101, ,,AB4900,WA,WA,1,110.57690,Y
+1,031306,Vos,Mike,22951 SE 287th St,Maple Valley,WA,98038,,mikegvos@gmail.com,Mike.Vos@absherco.com,+1 (360) 228-9843,539-84-5347,1,M,01/24/1980,08/03/2026,,1,005030, ,,AB0518,WA,WA,1,72.11540,Y
+1,031250,Walker,Ryan,260 Scenic Dr. SE,Moses Lake,WA,98837,,ryan.elliwalker@outlook.com,ryan.walker@absherco.com,+1 (360) 853-3601,538-41-3430, ,M,02/17/1999,01/26/2026,09/29/2026,1,005030, ,,AB4900,WA,WA,1,52.88460,N
+1,012595,Walter,Jenelle,1717 S M Street,Tacoma,WA,98405,,jenellewalter3@gmail.com,,+1 (253) 391-7644,517-19-3662,1,F,05/31/1987,05/15/2023,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012831,Washburn,John,201 South 14th Street,Renton,WA,98055,,jcabledub@gmail.com,,+1 (425) 679-1509,538-08-8505,9,M,07/28/1983,06/29/2026,,1,005035,CAR,C95,AB0518,WA,WA,1,0.00000,Y
+1,602,Watne,Andy,2507 61St St Se Apt C,Everett,WA,98203,,andyd213@gmail.com,andy.watne@totalrentals.com,+1 (425) 900-3464,533-96-2679,1,M,10/30/1979,11/18/2024,,1,006151, ,,TR1106,WA,WA,1,25.50000,Y
+1,012590,Wayman,Nathan,2325 165Th St E,Tacoma,WA,98445,,nathan.wayman@outlook.com,ashli.person@outlook.com,+1 (360) 593-2247,532-25-5379,1,M,12/13/1991,05/03/2023,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012723,Webster,Nolan,1304 Nunnally Avenue Northwest,Orting,WA,98360,,nolan.webster@test.com,,+1 (253) 545-9162,536-80-1363,9,M,10/12/1976,05/05/2025,,1,005035,LAB,L5A,AB0518,WA,WA,1,0.00000,Y
+1,023004,Webster,Jason,Po Box 503,Orting,WA,98360,,jasonweb45@gmail.com,Jason.Webster@Absherco.com,+1 (253) 224-5438,535-11-6810,1,M,05/20/1974,05/12/2014,,1,005034,C4A,SUPT,AB4900,WA,WA,1,76.61300,Y
+1,031308,Weeger,Ryan,656 Southwest 142nd Street,Burien,WA,98166,,ryanweeger@gmail.com,Ryan.Weeger@Absherco.com,+1 (425) 229-5638,555-93-7983,1,M,03/26/1984,08/31/2026,,1,006401, ,,AB4900,WA,WA,1,127.40380,Y
+1,026633,Weidinger,Alysa,4723 215Th St East,Spanaway,WA,98387,,alysaj77@gmail.com,alysa.weidinger@absherco.com,+1 (253) 468-4069,534-04-7386,1,F,03/08/1977,08/31/2017,09/11/2026,1,006831, ,,AB4904,WA,WA,1,47.17000,N
+1,026672,Welch,Danielle,13810 224Th St E,Graham,WA,98338,,mund_hoym@hotmail.com,danielle.welch@absherco.com,+1 (253) 324-8361,539-49-3409,1,F,01/20/1984,06/17/2024,,1,006911, ,,AB4904,WA,WA,1,91.71170,Y
+1,026683,Wells,Autumn,1727 12th Avenue Northeast,Issaquah,WA,98029,,autumnwells44@gmail.com,autumn.wells@absherco.com,+1 (425) 260-5251,547-55-0958,1,F,09/12/1978,09/29/2025,,1,006811, ,,AB4904,WA,WA,1,44.56730,Y
+1,023108,Welmers,Jerome,14915 38th Drive Southeast,Bothell,WA,98012,,jeromewelmers@gmail.com,,+1 (425) 220-7089,533-90-0521,9,M,11/26/1980,09/04/2008,,1,005035,CAR,JM,AB0518,WA,WA,1,0.00000,Y
+1,012809,Werner,Adam,1918 94th Drive Southeast,Lake Stevens,WA,98258,unit b,3508awerner@gmail.com,,+1 (425) 312-8827,532-08-8835,1,M,09/25/1978,04/27/2026,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,012676,West,Leon,944 Bay Street Unit 100,Port Orchard,WA,98366,,leonjwest@gmail.com,,+1 (360) 328-0341,530-78-9804,5,M,08/26/1973,09/23/2024,,1,005035,LAB,L3,AB0518,WA,WA,1,0.00000,Y
+1,031265,Weston,John,PO Box 3102,Chelan,WA,98816,,jiwiii@msn.com,john.weston@absherco.com,+1 (509) 881-9865,536-29-8385,1,M,06/20/1977,04/13/2026,,1,005030, ,,AB0518,WA,WA,1,57.69230,Y
+1,031204,Weythman,Jarvis,70 E Rock Way,Shelton,WA,98584,,JarvisWeythman@gmail.com,jarvis.weythman@absherco.com,+1 (253) 888-9028,536-15-6127,1,M,07/13/1989,03/24/2025,,1,005034,LAB,ASSTSUPT,AB0518,WA,WA,1,69.93270,Y
+1,031292,Wharton,Jeff,11677 Southeast 318th Court,Auburn,WA,98092,,wartdoggie@gmail.com,Jeff.Wharton@absherco.com,+1 (206) 708-4320,568-47-9859,1,M,01/23/1973,06/08/2026,,1,006301, ,,AB4900,WA,WA,1,62.50000,Y
+1,026641,Wheeler,John,9218 57Th Ave Sw B304,Lakewood,WA,98499,,Johnwglp@gmail.com,John.Wheeler@absherco.com,+1 (206) 931-3738,532-78-0361,2,M,09/11/1973,08/13/2018,,1,006821, ,,AB4904,WA,WA,1,47.38000,Y
+1,031145,White,Carly,3524 Parker Ln,Bremerton,WA,98310,,carly.d.white81@gmail.com,Carly.white@absherco.com,+1 (480) 231-4189,574-84-7947, ,F,05/29/1981,10/30/2023,,1,005030, ,,AB4900,WA,WA,1,84.00000,Y
+1,031164,Wilhelm,Ian,944 Bay St,Pt Orchard,WA,98366,,ianwlhlm@yahoo.com,ian.wilhelm@absherco.com,+1 (360) 689-0250,390-80-8311,1,M,03/09/1976,07/22/2024,,1,005034,C4A,SUPT,AB4900,WA,WA,1,78.42450,Y
+1,012394,Williams,Robert,615 3Rd St,Hoquiam,WA,98550,,robert.williams80@outlook.com,,+1 (360) 310-2506,532-08-1018,1,M,01/22/1980,03/28/2024,,1,005035,LAB,L5A,AB0518,WA,WA,1,0.00000,Y
+1,012794,Williams,Andrew,1221 S. Balsam St. #20,Moses Lake,WA,98823,,andwilly03@gmail.com,,+1 (509) 759-2723,536-51-9287,1,M,03/06/2003,03/16/2026,,1,005035,EWACAR,C65ZP,AB0518,WA,WA,1,0.00000,Y
+1,630,Williams,Shomps,8815 20th Avenue Southwest,Seattle,WA,98106,,shompsw@msn.com,Shomps.Williams@TotalRentals.com,+1 (206) 853-0303,551-27-8359,2,M,03/07/1965,09/14/2026,,1,006151, ,,TR1106,WA,WA,1,48.08000,Y
+1,026663,Williamson,Carrie,608 39Th Ave Sw G103,Puyallup,WA,98373,,carrieangelina@msn.com,carrie.williamson@absherco.com,+1 (253) 592-9028,532-02-7310,1,F,06/02/1985,07/03/2023,,1,006812, ,,AH4904,WA,WA,1,38.46000,Y
+1,023255,Wilson,Jonathan,389 Golden Pond St.,Port Orchard,WA,98366,,,jon.wilson@absherco.com,+1 (360) 434-8225,520-04-9572,1,M,09/23/1969,06/03/2002,,1,005034,C4A,ASSTSUPT,AB4900,WA,WA,1,81.00000,Y
+1,031241,Wilson,Denny,3202 170th Avenue E,Lake Tapps,WA,98391,,dennywww24@icloud.com,denny.wilson@absherco.com,+1 (253) 426-8086,535-02-9379, ,M,06/20/1973,11/24/2025,09/03/2026,1,005034,C4A,SUPT,AB4900,WA,WA,1,0.00000,N
+1,031255,Wilson,Trevor,32703 71st Avenue Court East,Eatonville,WA,98328,,twilly5326@gmail.com,Trevor.Wilson@absherco.com,+1 (425) 223-0444,274-94-0687,1,M,05/22/1987,03/23/2026,,1,005030, ,,AB4900,WA,WA,1,74.51920,Y
+1,313,Wilson,Adam,1800 Se Auburn Street,Port Orchard,WA,98367,,a2w000@gmail.com,,+1 (360) 731-9183,531-31-2954, ,M,07/30/1978,05/30/2025,,1,005035,ELEC46,E854,NU0601,WA,WA,1,0.00000,Y
+1,030197,Wolfe,Blaine,22618 - 147Th Ave Ct. E.,Graham,WA,98338,,bwolfe1971@gmail.com,blaine.wolfe@absherco.com,+1 (253) 606-2570,531-86-0988,1,M,11/13/1971,06/13/1995,,1,006510, ,,AB4900,WA,WA,1,102.50000,Y
+1,103,Wood,Scott,7007 Grange Street,Kennewick,WA,99338,,scott.wood@live.com,scott.wood@nuuco.com,+1 (208) 539-7175,518-25-6660,1,M,11/05/1975,08/28/2023,,1,006971, ,,NU4904,WA,WA,1,139.42310,Y
+1,106,Woodard,Paris,7001 Seaview Ave Nw Ste 160-57,Seattle,WA,98117,,paris.woodard@gmail.com,paris.woodard@nuuco.com,+1 (206) 930-7918,538-74-3026, ,M,04/27/1957,01/16/2024,,1,006101, ,,NH4904,WA,WA,1,33.65390,Y
+1,012641,Worcester,Darryl,31407 27Th Ave Sw,Federal Way,WA,98023,,darrylworcester99@gmail.com,darryl.worcester@absherco.com,+1 (253) 431-0225,217-57-3251,1,M,06/07/1999,12/04/2023,,1,006415, ,,AB4900,WA,WA,1,44.23080,Y
+1,030938,Worcester,Angela,4918 21St Ave Ne,Tacoma,WA,98422,,angelaworc@yahoo.com,Angela.Worcester@absherco.com,+1 (253) 709-4242,383-74-5615,1,F,07/06/1971,06/26/2017,,1,006415, ,,AB4900,WA,WA,1,70.67310,Y
+1,031237,Xu,Cherry,9882 6th Ave SW,Seattle,WA,98106,,paris243779@gmail.com,cherry.xu@absherco.com,+1 (206) 618-9599,886-77-6983, ,F,11/22/1995,10/13/2025,,1,005030, ,,AB4900,WA,WA,1,63.70190,Y
+1,012663,Zaragoza,Mark,711 12Th Ave,Milton,WA,98354,,mark.zaragoza81@yahoo.com,,+1 (253) 332-5462,536-92-7868, ,M,07/14/1981,05/17/2024,,1,005035,LAB,L4,AB0518,WA,WA,1,0.00000,Y
+1,031150,Zermeno,Martin,201 Deangela Dr,Grandview,WA,98930,,martingzc@live.com,martin.zermeno@absherco.com,+1 (509) 305-2666,534-31-5886, ,M,07/16/1994,02/26/2024,,1,005030, ,,AB4900,WA,WA,1,63.60000,Y
+1,031236,Zhong,Yuhan,9726 216Th Ave Ne,Redmond,WA,98053,,shannonzhongyuhan@gmail.com,yuhan.zhong@absherco.com,+1 (213) 910-9966,056-51-2472,4,F,03/24/1992,09/08/2025,,1,005030, ,,AB4900,WA,WA,1,70.21900,Y
+1,1933,Zielinski,Michael,16512 132Nd Pl Se,Renton,WA,98058,,mzielinski22@hotmail.com,,,534-08-9329,1,M,03/22/1978,11/04/2024,,1,005035,LAB,L5A,AB0518,WA,WA,1,0.00000,Y
+1,031288,Zoodsma,Adrian,1718 South 80th Street,Tacoma,WA,98408,,adrian.j.zoodsma@hotmail.com,Adrian.Zoodsma@Absherco.com,+1 (419) 356-1470,278-94-4813,1,M,01/18/1990,05/26/2026,,1,005030, ,,AB4900,WA,WA,1,55.28840,Y
