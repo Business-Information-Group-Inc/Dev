@@ -177,9 +177,14 @@ BEGIN TRY
 
         SET @LiveRows = N'SELECT ' + @CompareColumns + N' FROM ' + @LiveName + @LockedScope + @KeyJoin;
         SET @AfterRows = N'SELECT ' + @CompareColumns + N' FROM ' + @AfterName + @Scope + @KeyJoin;
-        SET @Sql = N'IF EXISTS (' + @LiveRows + N' EXCEPT ' + @AfterRows + N')
+        -- A row goal can pick nested loops expecting an early mismatch. Matching
+        -- snapshots require a full comparison in both directions.
+        SET @Sql = N'DECLARE @Mismatch bit;
+                     SELECT @Mismatch = CASE WHEN EXISTS (' + @LiveRows + N' EXCEPT ' + @AfterRows + N')
                         OR EXISTS (' + @AfterRows + N' EXCEPT ' + @LiveRows + N')
-                         THROW 51811, @ErrorText, 1;';
+                        THEN 1 ELSE 0 END
+                     OPTION (USE HINT (''DISABLE_OPTIMIZER_ROWGOAL''));
+                     IF @Mismatch = 1 THROW 51811, @ErrorText, 1;';
         SET @ErrorText = N'Live records in ' + @LiveName + N' have changed since the saved phase. No recovery has been applied.';
         EXEC sys.sp_executesql @Sql, N'@ErrorText nvarchar(2048)', @ErrorText;
 
@@ -202,7 +207,11 @@ BEGIN TRY
         SET @Sql = N'IF (SELECT COUNT(*)' + @OriginalAssetRows + N') <> @WorkCount
                      OR EXISTS (SELECT 1' + @OriginalAssetRows + N' WHERE v.' + @DisposalField + N' IS NOT NULL)
                         THROW 51812, ''The disposal backup does not contain the original blank disposal records.'', 1;
-                     IF EXISTS (' + @AfterScheduleValues + N' EXCEPT ' + @BeforeScheduleValues + N')
+                     DECLARE @Mismatch bit;
+                     SELECT @Mismatch = CASE WHEN EXISTS (' + @AfterScheduleValues + N' EXCEPT ' + @BeforeScheduleValues + N')
+                        THEN 1 ELSE 0 END
+                     OPTION (USE HINT (''DISABLE_OPTIMIZER_ROWGOAL''));
+                     IF @Mismatch = 1
                         THROW 51813, ''The disposal changed retained schedule rows. Review recovery with the backup copies.'', 1;
                      SELECT COUNT_BIG(*) AS ScheduleRowsToRestore' + @MissingSchedule + N';';
         EXEC sys.sp_executesql @Sql, N'@WorkCount int', @WorkCount;
@@ -314,15 +323,23 @@ BEGIN TRY
     BEGIN
         DECLARE @BeforeMasterValues nvarchar(max) = N'SELECT ' + @MasterRestoreColumns + @OriginalAssetRows;
         DECLARE @RecoveredMasterValues nvarchar(max) = N'SELECT ' + @MasterRestoreColumns + N' FROM ' + @Master + @Scope + @MasterJoin;
-        SET @Sql = N'IF EXISTS (' + @RecoveredMasterValues + N' EXCEPT ' + @BeforeMasterValues + N')
+        SET @Sql = N'DECLARE @Mismatch bit;
+                     SELECT @Mismatch = CASE WHEN EXISTS (' + @RecoveredMasterValues + N' EXCEPT ' + @BeforeMasterValues + N')
                        OR EXISTS (' + @BeforeMasterValues + N' EXCEPT ' + @RecoveredMasterValues + N')
+                       THEN 1 ELSE 0 END
+                     OPTION (USE HINT (''DISABLE_OPTIMIZER_ROWGOAL''));
+                     IF @Mismatch = 1
                         THROW 51820, ''The recovered asset records did not match the backup.'', 1;';
         EXEC sys.sp_executesql @Sql;
     END;
 
     DECLARE @RecoveredScheduleValues nvarchar(max) = N'SELECT ' + @ScheduleRestoreColumns + N' FROM ' + @Schedule + @Scope + @ScheduleJoin;
-    SET @Sql = N'IF EXISTS (' + @RecoveredScheduleValues + N' EXCEPT ' + @BeforeScheduleValues + N')
+    SET @Sql = N'DECLARE @Mismatch bit;
+                 SELECT @Mismatch = CASE WHEN EXISTS (' + @RecoveredScheduleValues + N' EXCEPT ' + @BeforeScheduleValues + N')
                    OR EXISTS (' + @BeforeScheduleValues + N' EXCEPT ' + @RecoveredScheduleValues + N')
+                   THEN 1 ELSE 0 END
+                 OPTION (USE HINT (''DISABLE_OPTIMIZER_ROWGOAL''));
+                 IF @Mismatch = 1
                     THROW 51821, ''The recovered schedule records did not match the backup.'', 1;';
     EXEC sys.sp_executesql @Sql;
 
