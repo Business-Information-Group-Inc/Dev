@@ -1,0 +1,1 @@
+CREATE   VIEW dbo.HFFS_MobileFieldTicketIdMapping AS SELECT * FROM [KDS-HRIM].dbo.MobileFieldTicketIdMapping

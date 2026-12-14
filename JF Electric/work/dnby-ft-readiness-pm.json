@@ -1,0 +1,649 @@
+[
+  {
+    "label": "01 PM and contract audit fields",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "ColumnName",
+      "DataType"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "Country",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "State",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "PriceIndex",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "MatlGroup",
+        "DataType": "bGroup"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "FinishedMatl",
+        "DataType": "bMatl"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "ComponentMatl",
+        "DataType": "bMatl"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bHQPM",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCM",
+        "ColumnName": "ProjCloseDate",
+        "DataType": "bDate"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCM",
+        "ColumnName": "ArchitectProject",
+        "DataType": "bDesc"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCM",
+        "ColumnName": "OverProjNotes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCM",
+        "ColumnName": "PotentialProject",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjMethod",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjMinPct",
+        "DataType": "bPct"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjPercent",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjOverUnder",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjRemain",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjInactivePhases",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjPostForecast",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjJobInMultiBatch",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjResDetOpt",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjRemainUCOpt",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "AuditProjectionOverrides",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCCO",
+        "ColumnName": "ProjNoteTimeStamp",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "PhaseGroup",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "Phase",
+        "DataType": "bPhase"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "Description",
+        "DataType": "bItemDesc"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "ProjMinPct",
+        "DataType": "bPct"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "bJCPM",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "vJCFT",
+        "ColumnName": "DateCreated",
+        "DataType": "bDate"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "vJCFT",
+        "ColumnName": "CreatedBy",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "vJCFT",
+        "ColumnName": "PMDLKeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 PM and contract audit fields",
+        "ObjectName": "vJCFT",
+        "ColumnName": "CreatedByUserKeyID",
+        "DataType": "int"
+      }
+    ]
+  },
+  {
+    "label": "02 PM cross-reference company and IDs",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "NewJCCo",
+      "MappedPMs",
+      "BlankNewPMs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 PM cross-reference company and IDs",
+        "OldJCCo": 1,
+        "NewJCCo": 130,
+        "MappedPMs": 7,
+        "BlankNewPMs": 0
+      }
+    ]
+  },
+  {
+    "label": "03 Destination job slots by legacy PM",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "OldProjectMgr",
+      "SameCompanyPMMappings",
+      "FirstMappedPM"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2620001.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30005
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2620001.00",
+        "OldProjectMgr": 413,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30008
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2620001.00",
+        "OldProjectMgr": 417,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30010
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2620002.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30001
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2620002.00",
+        "OldProjectMgr": 351,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30003
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2620002.00",
+        "OldProjectMgr": 414,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30009
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720001.00",
+        "OldProjectMgr": 401,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30004
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720001.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30005
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720002.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30001
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720002.00",
+        "OldProjectMgr": 413,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30008
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720002.00",
+        "OldProjectMgr": 417,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30010
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720003.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30005
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720004.00",
+        "OldProjectMgr": 413,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30008
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2720004.00",
+        "OldProjectMgr": 417,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30010
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721001.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30001
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721001.00",
+        "OldProjectMgr": 401,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30004
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721001.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30005
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721002.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30001
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721003.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30005
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721004.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30001
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721004.00",
+        "OldProjectMgr": 351,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30003
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721004.00",
+        "OldProjectMgr": 414,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30009
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 130,
+        "NewContract": "2721005.00",
+        "OldProjectMgr": 414,
+        "SameCompanyPMMappings": 1,
+        "FirstMappedPM": 30009
+      }
+    ]
+  },
+  {
+    "label": "04 Imported contract templates",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "CrosswalkJBTemplate",
+      "OldContracts",
+      "MatchesInTargetCompany",
+      "SameNameMatchesInCompany230"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2620001.00",
+        "CrosswalkJBTemplate": "AmerSubIL",
+        "OldContracts": 2,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2620001.00",
+        "CrosswalkJBTemplate": "ILAmerOHUG",
+        "OldContracts": 5,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2620002.00",
+        "CrosswalkJBTemplate": "AmOHUGnoPD",
+        "OldContracts": 4,
+        "MatchesInTargetCompany": 0,
+        "SameNameMatchesInCompany230": 0
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2620002.00",
+        "CrosswalkJBTemplate": "AmerenOHUG",
+        "OldContracts": 24,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2620002.00",
+        "CrosswalkJBTemplate": "AmrnStrmMO",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2720001.00",
+        "CrosswalkJBTemplate": "988646",
+        "OldContracts": 6,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2720002.00",
+        "CrosswalkJBTemplate": "AmerenStrm",
+        "OldContracts": 36,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2720003.00",
+        "CrosswalkJBTemplate": "AmerSubIL",
+        "OldContracts": 45,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2720004.00",
+        "CrosswalkJBTemplate": "ILAmerOHUG",
+        "OldContracts": 431,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721001.00",
+        "CrosswalkJBTemplate": "988646MO",
+        "OldContracts": 4,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721001.00",
+        "CrosswalkJBTemplate": "AmrnStrmMO",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721002.00",
+        "CrosswalkJBTemplate": "AmrnStrmMO",
+        "OldContracts": 32,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721003.00",
+        "CrosswalkJBTemplate": null,
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 0,
+        "SameNameMatchesInCompany230": 0
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721003.00",
+        "CrosswalkJBTemplate": "AmerSubIL",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721003.00",
+        "CrosswalkJBTemplate": "AmerenSUB",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721004.00",
+        "CrosswalkJBTemplate": "AmerenOHUG",
+        "OldContracts": 2604,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721004.00",
+        "CrosswalkJBTemplate": "ILAmerOHUG",
+        "OldContracts": 2,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 130,
+        "NewContract": "2721005.00",
+        "CrosswalkJBTemplate": "AmerenUGD",
+        "OldContracts": 20,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "JCCo",
+      "Contract",
+      "JBTemplate",
+      "DefaultBillType"
+    ],
+    "rows": []
+  },
+  {
+    "label": "06 Missing old contracts alternate-format check",
+    "columns": [
+      "ResultSet",
+      "MissingInSource",
+      "AlternateSourceFormat",
+      "SameCodeInOtherVistaCompanies"
+    ],
+    "rows": [
+      {
+        "ResultSet": "06 Missing old contracts alternate-format check",
+        "MissingInSource": 114,
+        "AlternateSourceFormat": 0,
+        "SameCodeInOtherVistaCompanies": 0
+      }
+    ]
+  }
+]

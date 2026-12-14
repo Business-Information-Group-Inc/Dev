@@ -1,0 +1,1014 @@
+[
+  {
+    "label": "01 Crosswalk columns and keys",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "ColumnName",
+      "DataType",
+      "is_nullable",
+      "DefaultDefinition",
+      "UniqueIndex",
+      "key_ordinal"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "ConvType",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "JBTemplate",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "NewContract",
+        "DataType": "bContract",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "NewJCCo",
+        "DataType": "bCompany",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "OldContract",
+        "DataType": "bContract",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": "biudCrossRefContracts",
+        "key_ordinal": 2
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "OldJCCo",
+        "DataType": "bCompany",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": "biudCrossRefContracts",
+        "key_ordinal": 1
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "Notes",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "KeyID",
+        "DataType": "bigint",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefContracts",
+        "ColumnName": "Description",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "OldJCCo",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "OldJob",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "OldContract",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "OldPhase",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "NewJCCo",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "NewJob",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "NewContract",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "NewPhase",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "KeyID",
+        "DataType": "bigint",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "budCrossRefJCJobCP",
+        "ColumnName": "Seq",
+        "DataType": "bigint",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "ConvType",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "JBTemplate",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "NewContract",
+        "DataType": "bContract",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "NewJCCo",
+        "DataType": "bCompany",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "OldContract",
+        "DataType": "bContract",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "OldJCCo",
+        "DataType": "bCompany",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "Notes",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "KeyID",
+        "DataType": "bigint",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefContracts",
+        "ColumnName": "Description",
+        "DataType": "varchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "OldJCCo",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "OldJob",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "OldContract",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "OldPhase",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "NewJCCo",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "NewJob",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "NewContract",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "NewPhase",
+        "DataType": "nvarchar",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier",
+        "is_nullable": true,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "KeyID",
+        "DataType": "bigint",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      },
+      {
+        "ResultSet": "01 Crosswalk columns and keys",
+        "ObjectName": "udCrossRefJCJobCP",
+        "ColumnName": "Seq",
+        "DataType": "bigint",
+        "is_nullable": false,
+        "DefaultDefinition": null,
+        "UniqueIndex": null,
+        "key_ordinal": null
+      }
+    ]
+  },
+  {
+    "label": "02 Contract conversion type values",
+    "columns": [
+      "ResultSet",
+      "ConvType",
+      "OldJCCo",
+      "NewJCCo",
+      "ContractRows"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Contract conversion type values",
+        "ConvType": null,
+        "OldJCCo": 1,
+        "NewJCCo": 130,
+        "ContractRows": 1600
+      },
+      {
+        "ResultSet": "02 Contract conversion type values",
+        "ConvType": null,
+        "OldJCCo": 1,
+        "NewJCCo": 140,
+        "ContractRows": 233
+      }
+    ]
+  },
+  {
+    "label": "03 Visible crosswalk definitions",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "type_desc",
+      "Definition"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Visible crosswalk definitions",
+        "ObjectName": "udCrossRefContracts",
+        "type_desc": "VIEW",
+        "Definition": "CREATE VIEW [udCrossRefContracts] AS \r\nSELECT a.* \r\nFROM dbo.[budCrossRefContracts] a"
+      },
+      {
+        "ResultSet": "03 Visible crosswalk definitions",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "Definition": "CREATE VIEW dbo.udCrossRefJCJobCP AS SELECT * FROM dbo.budCrossRefJCJobCP;"
+      },
+      {
+        "ResultSet": "03 Visible crosswalk definitions",
+        "ObjectName": "vtbudCrossRefContracts_Audit_Delete",
+        "type_desc": "SQL_TRIGGER",
+        "Definition": "CREATE TRIGGER dbo.[vtbudCrossRefContracts_Audit_Delete] ON [dbo].[budCrossRefContracts]\r\n AFTER DELETE\r\n NOT FOR REPLICATION AS\r\n SET NOCOUNT ON \r\n -- generated by vspHQCreateAuditTriggers on Oct 21 2026  4:05PM\r\n\r\n BEGIN TRY \r\nDECLARE @HQMAKeys TABLE\r\n\t(\r\n\t\t  AuditID\t\tbigint\r\n\t\t, KeyString\t\tvarchar(max)\r\n\t);\r\n   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(deleted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(deleted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'D' , NULL , NULL , NULL , GETDATE() , SUSER_SNAME()\r\n\tFROM deleted\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', d.NewJCCo, CAST(d.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM deleted AS d\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(d.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(d.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', d.OldJCCo, CAST(d.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM deleted AS d\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(d.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(d.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', d.OldJCCo, d.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM deleted AS d\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(d.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(d.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', d.OldJCCo, d.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM deleted AS d\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(d.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(d.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n END TRY \r\n BEGIN CATCH \r\n   DECLARE\t@ErrorMessage\tNVARCHAR(4000), \r\n\t\t\t\t@ErrorSeverity\tINT; \r\n\r\n   SELECT\t@ErrorMessage = 'Error '+ ISNULL(ERROR_MESSAGE(),'') +' in [dbo].[dbo.[vtbudCrossRefContracts_Audit_Delete]] trigger', \r\n\t\t\t\t@ErrorSeverity = ERROR_SEVERITY(); \r\n\r\n   RAISERROR(@ErrorMessage, @ErrorSeverity, 1 ) \r\n END CATCH "
+      },
+      {
+        "ResultSet": "03 Visible crosswalk definitions",
+        "ObjectName": "vtbudCrossRefContracts_Audit_Insert",
+        "type_desc": "SQL_TRIGGER",
+        "Definition": "CREATE TRIGGER dbo.[vtbudCrossRefContracts_Audit_Insert] ON dbo.[budCrossRefContracts]\r\n AFTER INSERT\r\n NOT FOR REPLICATION AS\r\n SET NOCOUNT ON \r\n -- generated by vspHQCreateAuditTriggers on Oct 21 2026  4:05PM\r\n\r\n BEGIN TRY \r\nDECLARE @HQMAKeys TABLE\r\n\t(\r\n\t\t  AuditID\t\tbigint\r\n\t\t, KeyString\t\tvarchar(max)\r\n\t);\r\n   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'A' , NULL , NULL , NULL , GETDATE() , SUSER_SNAME()\r\n\tFROM inserted\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n END TRY \r\n BEGIN CATCH \r\n   DECLARE\t@ErrorMessage\tNVARCHAR(4000), \r\n\t\t\t\t@ErrorSeverity\tINT; \r\n\r\n   SELECT\t@ErrorMessage = 'Error '+ ISNULL(ERROR_MESSAGE(),'') +' in [dbo].[dbo.[vtbudCrossRefContracts_Audit_Insert]] trigger', \r\n\t\t\t\t@ErrorSeverity = ERROR_SEVERITY(); \r\n\r\n   RAISERROR(@ErrorMessage, @ErrorSeverity, 1 ) \r\n END CATCH "
+      },
+      {
+        "ResultSet": "03 Visible crosswalk definitions",
+        "ObjectName": "vtbudCrossRefContracts_Audit_Update",
+        "type_desc": "SQL_TRIGGER",
+        "Definition": "CREATE TRIGGER dbo.[vtbudCrossRefContracts_Audit_Update] ON dbo.[budCrossRefContracts]\r\n AFTER UPDATE \r\n NOT FOR REPLICATION AS \r\n SET NOCOUNT ON \r\n -- generated by vspHQCreateAuditTriggers on Oct 21 2026  4:05PM\r\n\r\n BEGIN TRY \r\nDECLARE @HQMAKeys TABLE\r\n\t(\r\n\t\t  AuditID\t\tbigint\r\n\t\t, KeyString\t\tvarchar(max)\r\n\t);\r\n IF UPDATE([ConvType])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[ConvType]' ,  CONVERT(VARCHAR(MAX), deleted.[ConvType]) ,  CONVERT(VARCHAR(MAX), inserted.[ConvType]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[ConvType] <> deleted.[ConvType]) OR (inserted.[ConvType] IS NULL AND deleted.[ConvType] IS NOT NULL) OR (inserted.[ConvType] IS NOT NULL AND deleted.[ConvType] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([JBTemplate])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[JBTemplate]' ,  CONVERT(VARCHAR(MAX), deleted.[JBTemplate]) ,  CONVERT(VARCHAR(MAX), inserted.[JBTemplate]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[JBTemplate] <> deleted.[JBTemplate]) OR (inserted.[JBTemplate] IS NULL AND deleted.[JBTemplate] IS NOT NULL) OR (inserted.[JBTemplate] IS NOT NULL AND deleted.[JBTemplate] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([NewContract])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[NewContract]' ,  CONVERT(VARCHAR(MAX), deleted.[NewContract]) ,  CONVERT(VARCHAR(MAX), inserted.[NewContract]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[NewContract] <> deleted.[NewContract]) OR (inserted.[NewContract] IS NULL AND deleted.[NewContract] IS NOT NULL) OR (inserted.[NewContract] IS NOT NULL AND deleted.[NewContract] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([NewJCCo])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[NewJCCo]' ,  CONVERT(VARCHAR(MAX), deleted.[NewJCCo]) ,  CONVERT(VARCHAR(MAX), inserted.[NewJCCo]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[NewJCCo] <> deleted.[NewJCCo]) OR (inserted.[NewJCCo] IS NULL AND deleted.[NewJCCo] IS NOT NULL) OR (inserted.[NewJCCo] IS NOT NULL AND deleted.[NewJCCo] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([OldContract])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[OldContract]' ,  CONVERT(VARCHAR(MAX), deleted.[OldContract]) ,  CONVERT(VARCHAR(MAX), inserted.[OldContract]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[OldContract] <> deleted.[OldContract]) OR (inserted.[OldContract] IS NULL AND deleted.[OldContract] IS NOT NULL) OR (inserted.[OldContract] IS NOT NULL AND deleted.[OldContract] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([OldJCCo])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[OldJCCo]' ,  CONVERT(VARCHAR(MAX), deleted.[OldJCCo]) ,  CONVERT(VARCHAR(MAX), inserted.[OldJCCo]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[OldJCCo] <> deleted.[OldJCCo]) OR (inserted.[OldJCCo] IS NULL AND deleted.[OldJCCo] IS NOT NULL) OR (inserted.[OldJCCo] IS NOT NULL AND deleted.[OldJCCo] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([Notes])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[Notes]' ,  CONVERT(VARCHAR(MAX), deleted.[Notes]) ,  CONVERT(VARCHAR(MAX), inserted.[Notes]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[Notes] <> deleted.[Notes]) OR (inserted.[Notes] IS NULL AND deleted.[Notes] IS NOT NULL) OR (inserted.[Notes] IS NOT NULL AND deleted.[Notes] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([UniqueAttchID])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[UniqueAttchID]' ,  CONVERT(VARCHAR(MAX), deleted.[UniqueAttchID]) ,  CONVERT(VARCHAR(MAX), inserted.[UniqueAttchID]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[UniqueAttchID] <> deleted.[UniqueAttchID]) OR (inserted.[UniqueAttchID] IS NULL AND deleted.[UniqueAttchID] IS NOT NULL) OR (inserted.[UniqueAttchID] IS NOT NULL AND deleted.[UniqueAttchID] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n IF UPDATE([Description])\r\n BEGIN   INSERT dbo.HQMA (TableName, KeyString, Co, RecType, FieldName, OldValue, NewValue, DateTime, UserName)\r\n\t\tOUTPUT inserted.AuditID, inserted.KeyString INTO @HQMAKeys (AuditID, KeyString) \r\n   SELECT 'budCrossRefContracts' , '<KeyString OldJCCo = \"' + REPLACE(CAST(inserted.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(inserted.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />' , '' , 'C' , '[Description]' ,  CONVERT(VARCHAR(MAX), deleted.[Description]) ,  CONVERT(VARCHAR(MAX), inserted.[Description]) , GETDATE() , SUSER_SNAME()\r\n\t\tFROM inserted\r\n\t\t\tINNER JOIN deleted\r\n         ON  inserted.[KeyID] = deleted.[KeyID] \r\n         AND ((inserted.[Description] <> deleted.[Description]) OR (inserted.[Description] IS NULL AND deleted.[Description] IS NOT NULL) OR (inserted.[Description] IS NOT NULL AND deleted.[Description] IS NULL))\r\n\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.NewJCCo, CAST(i.NewJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bJCCo', i.OldJCCo, CAST(i.OldJCCo AS VARCHAR(30)), 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.NewContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n INSERT INTO HQSA ( AuditID, Datatype, Qualifier, Instance, TableName)\r\n\t\t\t\tSELECT Keys.AuditID, 'bContract', i.OldJCCo, i.OldContract, 'budCrossRefContracts'\r\n\t\t\t\tFROM inserted AS i\r\n\t\t\t\tINNER JOIN @HQMAKeys AS Keys ON Keys.KeyString = '<KeyString OldJCCo = \"' + REPLACE(CAST(i.[OldJCCo] AS VARCHAR(MAX)),'\"', '&quot;') + '\" OldContract = \"' + REPLACE(CAST(i.[OldContract] AS VARCHAR(MAX)),'\"', '&quot;') + '\" />'\r\n\r\n DELETE FROM @HQMAKeys; \r\n END \r\n\r\n END TRY \r\n BEGIN CATCH \r\n   DECLARE\t@ErrorMessage\tNVARCHAR(4000), \r\n\t\t\t\t@ErrorSeverity\tINT; \r\n\r\n   SELECT\t@ErrorMessage = 'Error '+ ISNULL(ERROR_MESSAGE(),'') +' in [dbo].dbo.[vtbudCrossRefContracts_Audit_Update] TRIGGER', \r\n\t\t\t\t@ErrorSeverity = ERROR_SEVERITY(); \r\n\r\n   RAISERROR(@ErrorMessage, @ErrorSeverity, 1 ) \r\n END CATCH "
+      }
+    ]
+  },
+  {
+    "label": "04 Vista UD metadata surfaces",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "ColumnName"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "TableName"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "ColumnName"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "Description"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "KeySeq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "DataType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "InputType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "InputMask"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "InputLength"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "Prec"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "FormSeq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "ControlType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "OptionButtons"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "StatusText"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "Tab"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "Notes"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "DDFISeq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "UniqueAttchID"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "KeyID"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "AutoSeqType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTC",
+        "ColumnName": "ComboType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "TableName"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "Description"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "FormName"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "CompanyBasedYN"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "CreatedBy"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "DateCreated"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "LastRunDate"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "Notes"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "Created"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "Dirty"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "UniqueAttchID"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "UseNotesTab"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "KeyID"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "AuditTable"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "bUDTH",
+        "ColumnName": "EnableFieldView"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDCBc",
+        "ColumnName": "ComboType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDCBc",
+        "ColumnName": "Description"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDCIc",
+        "ColumnName": "ComboType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDCIc",
+        "ColumnName": "Seq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDCIc",
+        "ColumnName": "DatabaseValue"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDCIc",
+        "ColumnName": "DisplayValue"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Form"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Seq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ViewName"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ColumnName"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Description"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Datatype"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "InputType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "InputMask"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "InputLength"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Prec"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ActiveLookup"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "LookupParams"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "LookupLoadSeq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "SetupForm"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "SetupParams"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "StatusText"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Tab"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "TabIndex"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Req"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ValProc"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ValParams"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ValLevel"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "UpdateGroup"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ControlType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ControlPosition"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "FieldType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "DefaultType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "DefaultValue"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "InputSkip"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Label"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ShowGrid"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ShowForm"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "GridCol"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "AutoSeqType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "MinValue"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "MaxValue"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ValExpression"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ValExpError"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ComboType"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "GridColHeading"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "HeaderLinkSeq"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "CustomControlSize"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "Computed"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ShowDesc"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ColWidth"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "DescriptionColWidth"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "IsFormFilter"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ExcludeFromAggregation"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "MaskText"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "DisableInput"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "ShowInSearchLabel"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "OverrideStdDefaultYN"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "LoadOnDemand"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "MappedColumnNameToSource"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "TimeStampNotesYN"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDFIc",
+        "ColumnName": "EnablePasswordSecurity"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDMFc",
+        "ColumnName": "Mod"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDMFc",
+        "ColumnName": "Form"
+      },
+      {
+        "ResultSet": "04 Vista UD metadata surfaces",
+        "ObjectName": "vDDMFc",
+        "ColumnName": "Active"
+      }
+    ]
+  }
+]

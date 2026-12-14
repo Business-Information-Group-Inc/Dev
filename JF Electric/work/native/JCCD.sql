@@ -1,0 +1,3 @@
+CREATE VIEW [JCCD] AS 
+SELECT a.* 
+FROM dbo.[bJCCD] a

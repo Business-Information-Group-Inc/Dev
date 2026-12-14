@@ -1,0 +1,57 @@
+[
+  {
+    "label": "01 Load summary",
+    "columns": [
+      "ResultSet",
+      "ApplyMode",
+      "DestinationCompany",
+      "BlockingIssues",
+      "ProposedPOs",
+      "NewUnbilledTickets",
+      "NewHistoricalTickets",
+      "HistoricalFinalizationEnabled"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Load summary",
+        "ApplyMode": false,
+        "DestinationCompany": 130,
+        "BlockingIssues": 0,
+        "ProposedPOs": 1,
+        "NewUnbilledTickets": 0,
+        "NewHistoricalTickets": 0,
+        "HistoricalFinalizationEnabled": false
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "Issue",
+      "GroupCode",
+      "LegacyCostKeyID",
+      "TargetCostKeyID",
+      "Contract"
+    ],
+    "rows": []
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "GroupCode",
+      "Contract",
+      "TicketJob",
+      "CustomerPO",
+      "Bucket",
+      "BillMonth",
+      "BillNumber",
+      "ExistingFieldTicket",
+      "SeparateInvoiceYN",
+      "Costs",
+      "ActualCost"
+    ],
+    "rows": []
+  }
+]

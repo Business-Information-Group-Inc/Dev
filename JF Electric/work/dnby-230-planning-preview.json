@@ -1,0 +1,2628 @@
+[
+  {
+    "label": "01 Flagged contract scope",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "OldCustomer",
+      "SourceCustomer",
+      "SourceScope",
+      "FlaggedRows",
+      "LegacyContracts",
+      "DestinationContracts",
+      "BlankLegacyPO",
+      "PopulatedCustRef",
+      "LegacyPOMatchesCustRef"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1355,
+        "SourceCustomer": null,
+        "SourceScope": "MISSING SOURCE CONTRACT",
+        "FlaggedRows": 91,
+        "LegacyContracts": 91,
+        "DestinationContracts": 3,
+        "BlankLegacyPO": 91,
+        "PopulatedCustRef": 75,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1355,
+        "SourceCustomer": 1355,
+        "SourceScope": "OPEN TM WITH NON-NULL PO",
+        "FlaggedRows": 2404,
+        "LegacyContracts": 2404,
+        "DestinationContracts": 5,
+        "BlankLegacyPO": 0,
+        "PopulatedCustRef": 2355,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1355,
+        "SourceCustomer": 1355,
+        "SourceScope": "OUTSIDE OVERVIEW SAMPLE FILTER",
+        "FlaggedRows": 196,
+        "LegacyContracts": 196,
+        "DestinationContracts": 5,
+        "BlankLegacyPO": 163,
+        "PopulatedCustRef": 171,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1356,
+        "SourceCustomer": null,
+        "SourceScope": "MISSING SOURCE CONTRACT",
+        "FlaggedRows": 23,
+        "LegacyContracts": 23,
+        "DestinationContracts": 1,
+        "BlankLegacyPO": 23,
+        "PopulatedCustRef": 23,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1356,
+        "SourceCustomer": 1356,
+        "SourceScope": "OPEN TM WITH NON-NULL PO",
+        "FlaggedRows": 486,
+        "LegacyContracts": 486,
+        "DestinationContracts": 6,
+        "BlankLegacyPO": 0,
+        "PopulatedCustRef": 443,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1356,
+        "SourceCustomer": 1356,
+        "SourceScope": "OUTSIDE OVERVIEW SAMPLE FILTER",
+        "FlaggedRows": 20,
+        "LegacyContracts": 20,
+        "DestinationContracts": 7,
+        "BlankLegacyPO": 10,
+        "PopulatedCustRef": 15,
+        "LegacyPOMatchesCustRef": 0
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "OldContract",
+      "FlaggedRows",
+      "DestinationContracts"
+    ],
+    "rows": []
+  },
+  {
+    "label": "03 Flagged outside original SQL filter",
+    "columns": [
+      "ResultSet",
+      "SourceCustomer",
+      "SourceStatus",
+      "SourceBillType",
+      "LegacyPOState",
+      "FlaggedContracts"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 1,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 152
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 9
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "PO PRESENT",
+        "FlaggedContracts": 33
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 3,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 2
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1356,
+        "SourceStatus": 1,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 9
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1356,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 1
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1356,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "PO PRESENT",
+        "FlaggedContracts": 10
+      }
+    ]
+  },
+  {
+    "label": "04 Destination contract job ticket and PO readiness",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "SourceContracts",
+      "SourceJobs",
+      "LegacyPMs",
+      "JobsWithNoLegacyPM",
+      "DestinationContractKey",
+      "DestinationContractStatus",
+      "DestinationBillType",
+      "DestinationJBTemplate",
+      "MapTemplateCount",
+      "FirstMapTemplate",
+      "DistinctLegacyPOs",
+      "SourceContractsWithBlankPO",
+      "MissingLegacyPOs",
+      "SourceContractsWithUnmatchedPO",
+      "TargetJobs",
+      "TargetPMs",
+      "TargetPOs",
+      "ExistingTickets"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "SourceContracts": 7,
+        "SourceJobs": 7,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "AmerSubIL",
+        "DistinctLegacyPOs": 4,
+        "SourceContractsWithBlankPO": 1,
+        "MissingLegacyPOs": 4,
+        "SourceContractsWithUnmatchedPO": 6,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "SourceContracts": 29,
+        "SourceJobs": 31,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 3,
+        "FirstMapTemplate": "AmOHUGnoPD",
+        "DistinctLegacyPOs": 10,
+        "SourceContractsWithBlankPO": 10,
+        "MissingLegacyPOs": 10,
+        "SourceContractsWithUnmatchedPO": 19,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "SourceContracts": 6,
+        "SourceJobs": 6,
+        "LegacyPMs": 2,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "988646",
+        "DistinctLegacyPOs": 3,
+        "SourceContractsWithBlankPO": 3,
+        "MissingLegacyPOs": 3,
+        "SourceContractsWithUnmatchedPO": 3,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "SourceContracts": 36,
+        "SourceJobs": 36,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmerenStrm",
+        "DistinctLegacyPOs": 6,
+        "SourceContractsWithBlankPO": 4,
+        "MissingLegacyPOs": 6,
+        "SourceContractsWithUnmatchedPO": 32,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "SourceContracts": 45,
+        "SourceJobs": 45,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmerSubIL",
+        "DistinctLegacyPOs": 45,
+        "SourceContractsWithBlankPO": 0,
+        "MissingLegacyPOs": 45,
+        "SourceContractsWithUnmatchedPO": 45,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "SourceContracts": 431,
+        "SourceJobs": 408,
+        "LegacyPMs": 2,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "ILAmerOHUG",
+        "DistinctLegacyPOs": 7,
+        "SourceContractsWithBlankPO": 23,
+        "MissingLegacyPOs": 7,
+        "SourceContractsWithUnmatchedPO": 408,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "SourceContracts": 5,
+        "SourceJobs": 5,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "988646MO",
+        "DistinctLegacyPOs": 4,
+        "SourceContractsWithBlankPO": 1,
+        "MissingLegacyPOs": 4,
+        "SourceContractsWithUnmatchedPO": 4,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "SourceContracts": 32,
+        "SourceJobs": 31,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmrnStrmMO",
+        "DistinctLegacyPOs": 4,
+        "SourceContractsWithBlankPO": 18,
+        "MissingLegacyPOs": 4,
+        "SourceContractsWithUnmatchedPO": 14,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "SourceContracts": 3,
+        "SourceJobs": 3,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "AmerSubIL",
+        "DistinctLegacyPOs": 2,
+        "SourceContractsWithBlankPO": 1,
+        "MissingLegacyPOs": 2,
+        "SourceContractsWithUnmatchedPO": 2,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "SourceContracts": 2606,
+        "SourceJobs": 2521,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "AmerenOHUG",
+        "DistinctLegacyPOs": 66,
+        "SourceContractsWithBlankPO": 219,
+        "MissingLegacyPOs": 66,
+        "SourceContractsWithUnmatchedPO": 2387,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "SourceContracts": 20,
+        "SourceJobs": 16,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmerenUGD",
+        "DistinctLegacyPOs": 6,
+        "SourceContractsWithBlankPO": 7,
+        "MissingLegacyPOs": 6,
+        "SourceContractsWithUnmatchedPO": 13,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      }
+    ]
+  },
+  {
+    "label": "05 Job cross-reference resolution",
+    "columns": [
+      "ResultSet",
+      "ContractCompany",
+      "FirstMappedCompany",
+      "LastMappedCompany",
+      "LegacyJobs",
+      "JobsWithoutMap",
+      "JobsWithOneMap",
+      "JobsWithMultipleMaps",
+      "ExactJobMatches"
+    ],
+    "rows": [
+      {
+        "ResultSet": "05 Job cross-reference resolution",
+        "ContractCompany": 230,
+        "FirstMappedCompany": null,
+        "LastMappedCompany": null,
+        "LegacyJobs": 990,
+        "JobsWithoutMap": 990,
+        "JobsWithOneMap": 0,
+        "JobsWithMultipleMaps": 0,
+        "ExactJobMatches": 0
+      },
+      {
+        "ResultSet": "05 Job cross-reference resolution",
+        "ContractCompany": 230,
+        "FirstMappedCompany": 230,
+        "LastMappedCompany": 230,
+        "LegacyJobs": 2119,
+        "JobsWithoutMap": 0,
+        "JobsWithOneMap": 2119,
+        "JobsWithMultipleMaps": 0,
+        "ExactJobMatches": 0
+      }
+    ]
+  },
+  {
+    "label": "06 Legacy job availability",
+    "columns": [
+      "ResultSet",
+      "LegacyJobs",
+      "LegacyContracts",
+      "ContractsWithoutSourceJobs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "06 Legacy job availability",
+        "LegacyJobs": 3109,
+        "LegacyContracts": 3220,
+        "ContractsWithoutSourceJobs": 114
+      }
+    ]
+  },
+  {
+    "label": "02 PM cross-reference company and IDs",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "NewJCCo",
+      "MappedPMs",
+      "BlankNewPMs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 PM cross-reference company and IDs",
+        "OldJCCo": 1,
+        "NewJCCo": 130,
+        "MappedPMs": 7,
+        "BlankNewPMs": 0
+      }
+    ]
+  },
+  {
+    "label": "03 Destination job slots by legacy PM",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "OldProjectMgr",
+      "SameCompanyPMMappings",
+      "FirstMappedPM"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "OldProjectMgr": 413,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "OldProjectMgr": 417,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "OldProjectMgr": 351,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "OldProjectMgr": 414,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "OldProjectMgr": 401,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "OldProjectMgr": 413,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "OldProjectMgr": 417,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "OldProjectMgr": 413,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "OldProjectMgr": 417,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "OldProjectMgr": 401,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "OldProjectMgr": 409,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "OldProjectMgr": 300,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "OldProjectMgr": 351,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "OldProjectMgr": 414,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      },
+      {
+        "ResultSet": "03 Destination job slots by legacy PM",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "OldProjectMgr": 414,
+        "SameCompanyPMMappings": 0,
+        "FirstMappedPM": null
+      }
+    ]
+  },
+  {
+    "label": "04 Imported contract templates",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "CrosswalkJBTemplate",
+      "OldContracts",
+      "MatchesInTargetCompany",
+      "SameNameMatchesInCompany230"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "CrosswalkJBTemplate": "AmerSubIL",
+        "OldContracts": 2,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "CrosswalkJBTemplate": "ILAmerOHUG",
+        "OldContracts": 5,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CrosswalkJBTemplate": "AmOHUGnoPD",
+        "OldContracts": 4,
+        "MatchesInTargetCompany": 0,
+        "SameNameMatchesInCompany230": 0
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CrosswalkJBTemplate": "AmerenOHUG",
+        "OldContracts": 24,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CrosswalkJBTemplate": "AmrnStrmMO",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "CrosswalkJBTemplate": "988646",
+        "OldContracts": 6,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CrosswalkJBTemplate": "AmerenStrm",
+        "OldContracts": 36,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CrosswalkJBTemplate": "AmerSubIL",
+        "OldContracts": 45,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CrosswalkJBTemplate": "ILAmerOHUG",
+        "OldContracts": 431,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "CrosswalkJBTemplate": "988646MO",
+        "OldContracts": 4,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "CrosswalkJBTemplate": "AmrnStrmMO",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "CrosswalkJBTemplate": "AmrnStrmMO",
+        "OldContracts": 32,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "CrosswalkJBTemplate": null,
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 0,
+        "SameNameMatchesInCompany230": 0
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "CrosswalkJBTemplate": "AmerSubIL",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "CrosswalkJBTemplate": "AmerenSUB",
+        "OldContracts": 1,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CrosswalkJBTemplate": "AmerenOHUG",
+        "OldContracts": 2604,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CrosswalkJBTemplate": "ILAmerOHUG",
+        "OldContracts": 2,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      },
+      {
+        "ResultSet": "04 Imported contract templates",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CrosswalkJBTemplate": "AmerenUGD",
+        "OldContracts": 20,
+        "MatchesInTargetCompany": 1,
+        "SameNameMatchesInCompany230": 1
+      }
+    ]
+  },
+  {
+    "label": "01 Flagged cost population by native state",
+    "columns": [
+      "ResultSet",
+      "JBBillStatus",
+      "TicketableSource",
+      "SourceCostRows",
+      "SourceJobs",
+      "ExistingTicketReferences",
+      "RowsWithBillReference"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": null,
+        "TicketableSource": 0,
+        "SourceCostRows": 97731,
+        "SourceJobs": 3109,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 0
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": null,
+        "TicketableSource": 1,
+        "SourceCostRows": 16879,
+        "SourceJobs": 1385,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 0
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": "0",
+        "TicketableSource": 1,
+        "SourceCostRows": 1064,
+        "SourceJobs": 90,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 0
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": "1",
+        "TicketableSource": 1,
+        "SourceCostRows": 100062,
+        "SourceJobs": 2629,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 100062
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": "2",
+        "TicketableSource": 1,
+        "SourceCostRows": 157876,
+        "SourceJobs": 2614,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 157876
+      }
+    ]
+  },
+  {
+    "label": "Historical source bill groups",
+    "columns": [
+      "ResultSet",
+      "BillEvidence",
+      "JobBillGroups",
+      "SourceCostRows"
+    ],
+    "rows": [
+      {
+        "ResultSet": "Historical source bill groups",
+        "BillEvidence": "AR INTERFACED",
+        "JobBillGroups": 5012,
+        "SourceCostRows": 97094
+      },
+      {
+        "ResultSet": "Historical source bill groups",
+        "BillEvidence": "PENDING AR",
+        "JobBillGroups": 121,
+        "SourceCostRows": 2968
+      }
+    ]
+  },
+  {
+    "label": "03 Unbilled candidate size before target reconciliation",
+    "columns": [
+      "ResultSet",
+      "EligibleSourceRows",
+      "CandidateJobGroups",
+      "ExistingSourceTicketLinks"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Unbilled candidate size before target reconciliation",
+        "EligibleSourceRows": 17943,
+        "CandidateJobGroups": 1397,
+        "ExistingSourceTicketLinks": 0
+      }
+    ]
+  },
+  {
+    "label": "04 Target billing rows for the mapped contracts",
+    "columns": [
+      "ResultSet",
+      "TargetBills",
+      "TargetARInterfacedBills"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Target billing rows for the mapped contracts",
+        "TargetBills": 0,
+        "TargetARInterfacedBills": 0
+      }
+    ]
+  },
+  {
+    "label": "05 Legacy customer mapping candidates",
+    "columns": [
+      "ResultSet",
+      "Customer Group",
+      "Old Customer Number",
+      "New Customer Number"
+    ],
+    "rows": [
+      {
+        "ResultSet": "05 Legacy customer mapping candidates",
+        "Customer Group": "1",
+        "Old Customer Number": "1355",
+        "New Customer Number": "1094"
+      },
+      {
+        "ResultSet": "05 Legacy customer mapping candidates",
+        "Customer Group": "1",
+        "Old Customer Number": "1356",
+        "New Customer Number": "1095"
+      }
+    ]
+  },
+  {
+    "label": "Candidate PO setup",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "CustomerPO",
+      "LegacyContracts",
+      "POState",
+      "LimitAmt",
+      "SeparateInvoiceYN"
+    ],
+    "rows": [
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "CustomerPO": "P2003505",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "CustomerPO": "P2018274",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "CustomerPO": "P2022401",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "CustomerPO": "P2035976",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3017484",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3017800\r\n\r\n",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3021518",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3026111",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3026410",
+        "LegacyContracts": 3,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3026411",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3033947",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3042370",
+        "LegacyContracts": 4,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3058077",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "CustomerPO": "P3086975",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "CustomerPO": "P2060939",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "CustomerPO": "P2073230",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "CustomerPO": "P3142512",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CustomerPO": "P2064677",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CustomerPO": "P2064722",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CustomerPO": "P2068766",
+        "LegacyContracts": 8,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CustomerPO": "P2068878",
+        "LegacyContracts": 19,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CustomerPO": "P2068895",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "CustomerPO": "P2071175",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2035490",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2045802",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2048167",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2049074",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2049173",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2049344",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2054722",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2055160",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2056679",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2058044",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2059001",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2059923",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062014\r\n",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062077",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062382",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062558",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062560",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062594",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062702",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2062704",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2063340",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2063720",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2066408",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2067666",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2068027",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2068205",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2068934",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2070035",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2070092",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2070390",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2070857",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2070949",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2071134",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2071423",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2071588",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2071991",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2072038",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2072039",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2072468",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2072620",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2073317",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P2074448",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P6005857",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P6006199",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "CustomerPO": "P6006302",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2052287",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2054763",
+        "LegacyContracts": 36,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2064677",
+        "LegacyContracts": 109,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2064722",
+        "LegacyContracts": 35,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2068766",
+        "LegacyContracts": 49,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2068878",
+        "LegacyContracts": 161,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "CustomerPO": "P2068895",
+        "LegacyContracts": 17,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "CustomerPO": "P3116555",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "CustomerPO": "P3124824",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "CustomerPO": "P3125912",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "CustomerPO": "P3129048",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "CustomerPO": "P3104312",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "CustomerPO": "P3105271",
+        "LegacyContracts": 3,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "CustomerPO": "P3127658",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "CustomerPO": "P3130244",
+        "LegacyContracts": 8,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "CustomerPO": "P2075028",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "CustomerPO": "P3122018",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "Changed to P3130383",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P2068878",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3063863",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3065229",
+        "LegacyContracts": 34,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3102066",
+        "LegacyContracts": 2,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3102068",
+        "LegacyContracts": 4,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104167",
+        "LegacyContracts": 134,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104168",
+        "LegacyContracts": 18,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104170",
+        "LegacyContracts": 29,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104185",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104305\r\n",
+        "LegacyContracts": 5,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104305",
+        "LegacyContracts": 114,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104306",
+        "LegacyContracts": 41,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104308",
+        "LegacyContracts": 35,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104309",
+        "LegacyContracts": 304,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104310",
+        "LegacyContracts": 24,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104311",
+        "LegacyContracts": 5,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104312",
+        "LegacyContracts": 27,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104313",
+        "LegacyContracts": 7,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104314\r\n",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104314",
+        "LegacyContracts": 108,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104315",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104316",
+        "LegacyContracts": 214,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104485",
+        "LegacyContracts": 85,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104491",
+        "LegacyContracts": 115,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104493\r\n",
+        "LegacyContracts": 9,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3104493",
+        "LegacyContracts": 33,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105270",
+        "LegacyContracts": 4,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105271",
+        "LegacyContracts": 95,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105272",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105511",
+        "LegacyContracts": 19,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105512",
+        "LegacyContracts": 31,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105514",
+        "LegacyContracts": 13,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105791",
+        "LegacyContracts": 52,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3105792",
+        "LegacyContracts": 27,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3107922",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3117648",
+        "LegacyContracts": 54,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3117653",
+        "LegacyContracts": 15,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3118834",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3128032",
+        "LegacyContracts": 27,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130150",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130155",
+        "LegacyContracts": 15,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130204",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130206",
+        "LegacyContracts": 8,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130228",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130244",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130250",
+        "LegacyContracts": 49,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130271",
+        "LegacyContracts": 3,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130294",
+        "LegacyContracts": 125,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130304",
+        "LegacyContracts": 51,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130305",
+        "LegacyContracts": 83,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130314",
+        "LegacyContracts": 35,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130356",
+        "LegacyContracts": 28,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130367",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130375",
+        "LegacyContracts": 51,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3130478",
+        "LegacyContracts": 3,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3131633",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133291",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133292",
+        "LegacyContracts": 35,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133293",
+        "LegacyContracts": 3,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133294",
+        "LegacyContracts": 5,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133295",
+        "LegacyContracts": 22,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133298",
+        "LegacyContracts": 125,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3133299",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3134841",
+        "LegacyContracts": 28,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "CustomerPO": "P3134842",
+        "LegacyContracts": 17,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CustomerPO": "P3094591",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CustomerPO": "P3101182",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CustomerPO": "P3108084",
+        "LegacyContracts": 5,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CustomerPO": "P3117641",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CustomerPO": "P3130261",
+        "LegacyContracts": 4,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      },
+      {
+        "ResultSet": "Candidate PO setup",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "CustomerPO": "P3139546",
+        "LegacyContracts": 1,
+        "POState": "MISSING",
+        "LimitAmt": null,
+        "SeparateInvoiceYN": null
+      }
+    ]
+  }
+]

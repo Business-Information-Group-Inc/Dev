@@ -1,0 +1,15 @@
+[
+  {
+    "label": "00 No journaled loads",
+    "columns": [
+      "ResultSet",
+      "Finding"
+    ],
+    "rows": [
+      {
+        "ResultSet": "00 No journaled loads",
+        "Finding": "Use the journal-enabled loader for new loads."
+      }
+    ]
+  }
+]

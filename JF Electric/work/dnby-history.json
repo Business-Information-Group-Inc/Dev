@@ -1,0 +1,558 @@
+[
+  {
+    "label": "01 Catalog column availability",
+    "columns": [
+      "ResultSet",
+      "CatalogName",
+      "ContractTable",
+      "OwnerPOBytes",
+      "CostTable",
+      "BridgeTable",
+      "BillHeaderTable"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Catalog column availability",
+        "CatalogName": "Viewpoint",
+        "ContractTable": 440388638,
+        "OwnerPOBytes": null,
+        "CostTable": 1419868125,
+        "BridgeTable": 1263343565,
+        "BillHeaderTable": 1519344477
+      },
+      {
+        "ResultSet": "01 Catalog column availability",
+        "CatalogName": "CV_Viewpoint_Source",
+        "ContractTable": 1319675749,
+        "OwnerPOBytes": 30,
+        "CostTable": 1255675521,
+        "BridgeTable": 503672842,
+        "BillHeaderTable": 663673412
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "Bucket",
+      "Contracts"
+    ],
+    "rows": []
+  },
+  {
+    "label": "03 Sample link exceptions by bridge state",
+    "columns": [
+      "ResultSet",
+      "JBBillStatus",
+      "HasBridge",
+      "BridgeStatus",
+      "HasLineAndSeq",
+      "Costs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Sample link exceptions by bridge state",
+        "JBBillStatus": "1",
+        "HasBridge": true,
+        "BridgeStatus": "1",
+        "HasLineAndSeq": true,
+        "Costs": 3
+      },
+      {
+        "ResultSet": "03 Sample link exceptions by bridge state",
+        "JBBillStatus": "2",
+        "HasBridge": null,
+        "BridgeStatus": null,
+        "HasLineAndSeq": null,
+        "Costs": 15
+      },
+      {
+        "ResultSet": "03 Sample link exceptions by bridge state",
+        "JBBillStatus": "2",
+        "HasBridge": true,
+        "BridgeStatus": "2",
+        "HasLineAndSeq": false,
+        "Costs": 12
+      }
+    ]
+  },
+  {
+    "label": "04 Known sample bill and JCFT view",
+    "columns": [
+      "ResultSet",
+      "JBCo",
+      "BillMonth",
+      "BillNumber",
+      "BillType",
+      "Contract",
+      "ARTrans",
+      "InvStatus",
+      "FieldTicket",
+      "Line",
+      "TicketKeyID"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Known sample bill and JCFT view",
+        "JBCo": 130,
+        "BillMonth": "2026-08-01T00:00:00.0000000",
+        "BillNumber": 826,
+        "BillType": "T",
+        "Contract": "2000000.",
+        "ARTrans": null,
+        "InvStatus": "A",
+        "FieldTicket": 53,
+        "Line": 10,
+        "TicketKeyID": 106
+      }
+    ]
+  },
+  {
+    "label": "05 Posted cost examples in current Viewpoint",
+    "columns": [
+      "ResultSet",
+      "JBCo",
+      "Contract",
+      "BillMonth",
+      "BillNumber",
+      "ARTrans",
+      "JCMonth",
+      "JCTrans",
+      "Line",
+      "Seq",
+      "BillStatus",
+      "JBBillStatus",
+      "Job",
+      "JCFTKeyID",
+      "FieldTicket"
+    ],
+    "rows": [
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2630266.00",
+        "BillMonth": "2026-04-01T00:00:00.0000000",
+        "BillNumber": 4916,
+        "ARTrans": 3535,
+        "JCMonth": "2026-07-01T00:00:00.0000000",
+        "JCTrans": 376,
+        "Line": 10,
+        "Seq": 51,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2630266.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2630266.00",
+        "BillMonth": "2026-04-01T00:00:00.0000000",
+        "BillNumber": 4916,
+        "ARTrans": 3535,
+        "JCMonth": "2026-07-01T00:00:00.0000000",
+        "JCTrans": 375,
+        "Line": 10,
+        "Seq": 41,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2630266.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2630266.00",
+        "BillMonth": "2026-04-01T00:00:00.0000000",
+        "BillNumber": 4916,
+        "ARTrans": 3535,
+        "JCMonth": "2026-07-01T00:00:00.0000000",
+        "JCTrans": 374,
+        "Line": 10,
+        "Seq": 21,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2630266.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2630266.00",
+        "BillMonth": "2026-04-01T00:00:00.0000000",
+        "BillNumber": 4916,
+        "ARTrans": 3535,
+        "JCMonth": "2026-07-01T00:00:00.0000000",
+        "JCTrans": 373,
+        "Line": 10,
+        "Seq": 11,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2630266.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2630266.00",
+        "BillMonth": "2026-04-01T00:00:00.0000000",
+        "BillNumber": 4916,
+        "ARTrans": 3535,
+        "JCMonth": "2026-07-01T00:00:00.0000000",
+        "JCTrans": 372,
+        "Line": 10,
+        "Seq": 31,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2630266.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2530013.00",
+        "BillMonth": "2026-01-01T00:00:00.0000000",
+        "BillNumber": 2949,
+        "ARTrans": 3465,
+        "JCMonth": "2026-02-01T00:00:00.0000000",
+        "JCTrans": 573,
+        "Line": 100,
+        "Seq": 20,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2530013.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2538030.00",
+        "BillMonth": "2026-02-01T00:00:00.0000000",
+        "BillNumber": 933,
+        "ARTrans": 995,
+        "JCMonth": "2026-02-01T00:00:00.0000000",
+        "JCTrans": 865,
+        "Line": 20,
+        "Seq": 10,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2538030.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      },
+      {
+        "ResultSet": "05 Posted cost examples in current Viewpoint",
+        "JBCo": 130,
+        "Contract": "2530006.00",
+        "BillMonth": "2026-07-01T00:00:00.0000000",
+        "BillNumber": 948,
+        "ARTrans": 1083,
+        "JCMonth": "2026-07-01T00:00:00.0000000",
+        "JCTrans": 1442,
+        "Line": 120,
+        "Seq": 30,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "Job": "2530006.00",
+        "JCFTKeyID": null,
+        "FieldTicket": null
+      }
+    ]
+  },
+  {
+    "label": "06 Source-catalog legacy scope",
+    "columns": [
+      "ResultSet",
+      "Customer",
+      "JBTemplate",
+      "OpenTMContracts",
+      "Jobs",
+      "CrosswalkContracts",
+      "DistinctTargetContractCodes"
+    ],
+    "rows": [
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1355,
+        "JBTemplate": "988646MO",
+        "OpenTMContracts": 6,
+        "Jobs": 6,
+        "CrosswalkContracts": 4,
+        "DistinctTargetContractCodes": 4
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1355,
+        "JBTemplate": "AmerenC&I",
+        "OpenTMContracts": 1,
+        "Jobs": 1,
+        "CrosswalkContracts": 0,
+        "DistinctTargetContractCodes": 0
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1355,
+        "JBTemplate": "AmerenOHUG",
+        "OpenTMContracts": 2530,
+        "Jobs": 2531,
+        "CrosswalkContracts": 440,
+        "DistinctTargetContractCodes": 440
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1355,
+        "JBTemplate": "AmerenSUB",
+        "OpenTMContracts": 1,
+        "Jobs": 1,
+        "CrosswalkContracts": 1,
+        "DistinctTargetContractCodes": 1
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1355,
+        "JBTemplate": "AmerenUGD",
+        "OpenTMContracts": 17,
+        "Jobs": 17,
+        "CrosswalkContracts": 6,
+        "DistinctTargetContractCodes": 6
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1355,
+        "JBTemplate": "AmrnStrmMO",
+        "OpenTMContracts": 32,
+        "Jobs": 32,
+        "CrosswalkContracts": 0,
+        "DistinctTargetContractCodes": 0
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1356,
+        "JBTemplate": null,
+        "OpenTMContracts": 3,
+        "Jobs": 3,
+        "CrosswalkContracts": 0,
+        "DistinctTargetContractCodes": 0
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1356,
+        "JBTemplate": "988646",
+        "OpenTMContracts": 8,
+        "Jobs": 8,
+        "CrosswalkContracts": 5,
+        "DistinctTargetContractCodes": 5
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1356,
+        "JBTemplate": "AmerSubIL",
+        "OpenTMContracts": 44,
+        "Jobs": 44,
+        "CrosswalkContracts": 26,
+        "DistinctTargetContractCodes": 26
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1356,
+        "JBTemplate": "AmerenOHUG",
+        "OpenTMContracts": 1,
+        "Jobs": 1,
+        "CrosswalkContracts": 0,
+        "DistinctTargetContractCodes": 0
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1356,
+        "JBTemplate": "AmerenStrm",
+        "OpenTMContracts": 37,
+        "Jobs": 37,
+        "CrosswalkContracts": 0,
+        "DistinctTargetContractCodes": 0
+      },
+      {
+        "ResultSet": "06 Source-catalog legacy scope",
+        "Customer": 1356,
+        "JBTemplate": "ILAmerOHUG",
+        "OpenTMContracts": 408,
+        "Jobs": 408,
+        "CrosswalkContracts": 79,
+        "DistinctTargetContractCodes": 79
+      }
+    ]
+  },
+  {
+    "label": "07 Source-catalog posted cost examples",
+    "columns": [
+      "ResultSet",
+      "Customer",
+      "JCCo",
+      "Contract",
+      "Job",
+      "BillMonth",
+      "BillNumber",
+      "ARTrans",
+      "JCMonth",
+      "JCTrans",
+      "Line",
+      "Seq",
+      "BillStatus",
+      "JBBillStatus",
+      "NewJCCo",
+      "NewContract"
+    ],
+    "rows": [
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253845.17",
+        "Job": "2253845.17",
+        "BillMonth": "2026-11-01T00:00:00.0000000",
+        "BillNumber": 2820,
+        "ARTrans": 3831,
+        "JCMonth": "2026-11-01T00:00:00.0000000",
+        "JCTrans": 178745,
+        "Line": 10,
+        "Seq": 30,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253845.17",
+        "Job": "2253845.17",
+        "BillMonth": "2026-11-01T00:00:00.0000000",
+        "BillNumber": 2820,
+        "ARTrans": 3831,
+        "JCMonth": "2026-11-01T00:00:00.0000000",
+        "JCTrans": 178746,
+        "Line": 10,
+        "Seq": 10,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253845.17",
+        "Job": "2253845.17",
+        "BillMonth": "2026-11-01T00:00:00.0000000",
+        "BillNumber": 2820,
+        "ARTrans": 3831,
+        "JCMonth": "2026-11-01T00:00:00.0000000",
+        "JCTrans": 178747,
+        "Line": 10,
+        "Seq": 20,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253855.85",
+        "Job": "2253855.85",
+        "BillMonth": "2026-09-01T00:00:00.0000000",
+        "BillNumber": 1334,
+        "ARTrans": 1246,
+        "JCMonth": "2026-08-01T00:00:00.0000000",
+        "JCTrans": 214074,
+        "Line": 30,
+        "Seq": 20,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253855.85",
+        "Job": "2253855.85",
+        "BillMonth": "2026-09-01T00:00:00.0000000",
+        "BillNumber": 1334,
+        "ARTrans": 1246,
+        "JCMonth": "2026-08-01T00:00:00.0000000",
+        "JCTrans": 214073,
+        "Line": 30,
+        "Seq": 10,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253855.85",
+        "Job": "2253855.85",
+        "BillMonth": "2026-09-01T00:00:00.0000000",
+        "BillNumber": 1334,
+        "ARTrans": 1246,
+        "JCMonth": "2026-08-01T00:00:00.0000000",
+        "JCTrans": 214072,
+        "Line": 30,
+        "Seq": 30,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253855.85",
+        "Job": "2253855.85",
+        "BillMonth": "2026-09-01T00:00:00.0000000",
+        "BillNumber": 1334,
+        "ARTrans": 1246,
+        "JCMonth": "2026-08-01T00:00:00.0000000",
+        "JCTrans": 214071,
+        "Line": 10,
+        "Seq": 20,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      },
+      {
+        "ResultSet": "07 Source-catalog posted cost examples",
+        "Customer": 1355,
+        "JCCo": 1,
+        "Contract": "2253855.85",
+        "Job": "2253855.85",
+        "BillMonth": "2026-09-01T00:00:00.0000000",
+        "BillNumber": 1334,
+        "ARTrans": 1246,
+        "JCMonth": "2026-08-01T00:00:00.0000000",
+        "JCTrans": 214070,
+        "Line": 10,
+        "Seq": 10,
+        "BillStatus": "1",
+        "JBBillStatus": "1",
+        "NewJCCo": null,
+        "NewContract": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,228 @@
+[
+  {
+    "label": "01 Load summary",
+    "columns": [
+      "ResultSet",
+      "ApplyMode",
+      "DestinationCompany",
+      "BlockingIssues",
+      "ReadyPOs",
+      "HeldPOs",
+      "ReadyTickets",
+      "HeldTickets",
+      "ExistingTickets",
+      "ReadyCostRows",
+      "HistoricalFinalizationEnabled"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Load summary",
+        "ApplyMode": false,
+        "DestinationCompany": 130,
+        "BlockingIssues": 12,
+        "ReadyPOs": 0,
+        "HeldPOs": 2,
+        "ReadyTickets": 0,
+        "HeldTickets": 2,
+        "ExistingTickets": 0,
+        "ReadyCostRows": 0,
+        "HistoricalFinalizationEnabled": false
+      }
+    ]
+  },
+  {
+    "label": "02 Held exceptions",
+    "columns": [
+      "ResultSet",
+      "Issue",
+      "GroupCode",
+      "LegacyCostKeyID",
+      "TargetCostKeyID",
+      "Contract",
+      "CustomerPO"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Cost key is claimed by more than one mapping",
+        "GroupCode": "TEST-dependent",
+        "LegacyCostKeyID": -1000,
+        "TargetCostKeyID": -2000,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Cost key is claimed by more than one mapping",
+        "GroupCode": "TEST-historical",
+        "LegacyCostKeyID": -1000,
+        "TargetCostKeyID": -2001,
+        "Contract": "2620001.00",
+        "CustomerPO": null
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Destination contract missing",
+        "GroupCode": "TEST-dependent",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Destination contract missing",
+        "GroupCode": "TEST-historical",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": null
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Historical ticket finalization needs approval",
+        "GroupCode": "TEST-historical",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": null
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Legacy cost, job, or contract missing",
+        "GroupCode": "TEST-dependent",
+        "LegacyCostKeyID": -1000,
+        "TargetCostKeyID": -2000,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Legacy cost, job, or contract missing",
+        "GroupCode": "TEST-historical",
+        "LegacyCostKeyID": -1000,
+        "TargetCostKeyID": -2001,
+        "Contract": "2620001.00",
+        "CustomerPO": null
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "PO destination contract missing",
+        "GroupCode": null,
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-DIFFERENT-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "PO destination contract missing",
+        "GroupCode": null,
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Resolve the submitted customer PO exception first",
+        "GroupCode": "TEST-dependent",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Supplied cost keys do not match the approved group count",
+        "GroupCode": "TEST-dependent",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      },
+      {
+        "ResultSet": "02 Held exceptions",
+        "Issue": "Unbilled ticket needs an open T&M contract and template",
+        "GroupCode": "TEST-dependent",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      }
+    ]
+  },
+  {
+    "label": "03 Ticket groups",
+    "columns": [
+      "ResultSet",
+      "Selection",
+      "GroupCode",
+      "Contract",
+      "TicketJob",
+      "CustomerPO",
+      "Bucket",
+      "BillMonth",
+      "BillNumber",
+      "ExistingFieldTicket",
+      "SeparateInvoiceYN",
+      "ExpectedCostRows",
+      "SuppliedCostRows"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Ticket groups",
+        "Selection": "HELD",
+        "GroupCode": "TEST-historical",
+        "Contract": "2620001.00",
+        "TicketJob": null,
+        "CustomerPO": null,
+        "Bucket": "B",
+        "BillMonth": "2026-01-01T00:00:00.0000000",
+        "BillNumber": 100,
+        "ExistingFieldTicket": null,
+        "SeparateInvoiceYN": null,
+        "ExpectedCostRows": 1,
+        "SuppliedCostRows": 1
+      },
+      {
+        "ResultSet": "03 Ticket groups",
+        "Selection": "HELD",
+        "GroupCode": "TEST-dependent",
+        "Contract": "2620001.00",
+        "TicketJob": null,
+        "CustomerPO": "TEST-HELD-PO",
+        "Bucket": "U",
+        "BillMonth": null,
+        "BillNumber": null,
+        "ExistingFieldTicket": null,
+        "SeparateInvoiceYN": "N",
+        "ExpectedCostRows": 2,
+        "SuppliedCostRows": 1
+      }
+    ]
+  },
+  {
+    "label": "04 PO selection",
+    "columns": [
+      "ResultSet",
+      "Selection",
+      "Contract",
+      "CustomerPO"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 PO selection",
+        "Selection": "HELD",
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-DIFFERENT-PO"
+      },
+      {
+        "ResultSet": "04 PO selection",
+        "Selection": "HELD",
+        "Contract": "2620001.00",
+        "CustomerPO": "TEST-HELD-PO"
+      }
+    ]
+  }
+]

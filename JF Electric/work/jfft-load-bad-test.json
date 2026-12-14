@@ -1,0 +1,97 @@
+[
+  {
+    "label": "01 Load summary",
+    "columns": [
+      "ResultSet",
+      "ApplyMode",
+      "DestinationCompany",
+      "BlockingIssues",
+      "ProposedPOs",
+      "NewUnbilledTickets",
+      "NewHistoricalTickets",
+      "HistoricalFinalizationEnabled"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Load summary",
+        "ApplyMode": false,
+        "DestinationCompany": 130,
+        "BlockingIssues": 3,
+        "ProposedPOs": 0,
+        "NewUnbilledTickets": 1,
+        "NewHistoricalTickets": 0,
+        "HistoricalFinalizationEnabled": false
+      }
+    ]
+  },
+  {
+    "label": "02 Blocking exceptions",
+    "columns": [
+      "ResultSet",
+      "Issue",
+      "GroupCode",
+      "LegacyCostKeyID",
+      "TargetCostKeyID",
+      "Contract"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Blocking exceptions",
+        "Issue": "Destination contract missing",
+        "GroupCode": "PREVIEW-missing-destination",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00"
+      },
+      {
+        "ResultSet": "02 Blocking exceptions",
+        "Issue": "Legacy cost, job, or contract missing",
+        "GroupCode": "PREVIEW-missing-destination",
+        "LegacyCostKeyID": -1,
+        "TargetCostKeyID": -1,
+        "Contract": "2620001.00"
+      },
+      {
+        "ResultSet": "02 Blocking exceptions",
+        "Issue": "Unbilled ticket needs an open T&M contract and template",
+        "GroupCode": "PREVIEW-missing-destination",
+        "LegacyCostKeyID": null,
+        "TargetCostKeyID": null,
+        "Contract": "2620001.00"
+      }
+    ]
+  },
+  {
+    "label": "03 Ticket groups",
+    "columns": [
+      "ResultSet",
+      "GroupCode",
+      "Contract",
+      "TicketJob",
+      "CustomerPO",
+      "Bucket",
+      "BillMonth",
+      "BillNumber",
+      "ExistingFieldTicket",
+      "SeparateInvoiceYN",
+      "Costs",
+      "ActualCost"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Ticket groups",
+        "GroupCode": "PREVIEW-missing-destination",
+        "Contract": "2620001.00",
+        "TicketJob": null,
+        "CustomerPO": null,
+        "Bucket": "U",
+        "BillMonth": null,
+        "BillNumber": null,
+        "ExistingFieldTicket": null,
+        "SeparateInvoiceYN": null,
+        "Costs": 1,
+        "ActualCost": null
+      }
+    ]
+  }
+]

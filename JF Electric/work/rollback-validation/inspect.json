@@ -1,0 +1,336 @@
+[
+  {
+    "label": "01 Inbound ticket or PO foreign keys",
+    "columns": [
+      "ResultSet",
+      "ReferencedTable",
+      "ReferencingTable",
+      "name",
+      "delete_referential_action_desc",
+      "ReferencingColumn"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bAPTL",
+        "name": "FK_bAPTL_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCCo"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bAPTL",
+        "name": "FK_bAPTL_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "FieldTicket"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bAPUL",
+        "name": "FK_bAPUL_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCCo"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bAPUL",
+        "name": "FK_bAPUL_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "FieldTicket"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bEMRD",
+        "name": "FK_bEMRD_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCCo"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bEMRD",
+        "name": "FK_bEMRD_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "FieldTicket"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bINMI",
+        "name": "FK_bINMI_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCCo"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bINMI",
+        "name": "FK_bINMI_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "FieldTicket"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bJCCD",
+        "name": "FK_bJCCD_vJCFT",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bPOIT",
+        "name": "FK_bPOIT_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCCo"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bPOIT",
+        "name": "FK_bPOIT_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "FieldTicket"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bPRTH",
+        "name": "FK_bPRTH_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "JCCo"
+      },
+      {
+        "ResultSet": "01 Inbound ticket or PO foreign keys",
+        "ReferencedTable": "vJCFT",
+        "ReferencingTable": "bPRTH",
+        "name": "FK_bPRTH_vJCFT_JCCoFieldTicket",
+        "delete_referential_action_desc": "NO_ACTION",
+        "ReferencingColumn": "FieldTicket"
+      }
+    ]
+  },
+  {
+    "label": "02 Ticket and customer PO storage",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "ColumnName"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bAPJC",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bAPLB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bAPLB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bAPTL",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bAPUL",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bEMBF",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bEMBF",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bEMJC",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bEMRD",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bINCJ",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bINIB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bINIB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bINJC",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bINMI",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJBIL",
+        "ColumnName": "Contract"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJBIN",
+        "ColumnName": "Contract"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJBIN",
+        "ColumnName": "CurrContract"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJCCB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJCCB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJCCD",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bJCPP",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPMMF",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPOIB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPOIB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPOIT",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPORJ",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPRJC",
+        "ColumnName": "JCFTKeyID"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPRTB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPRTB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bPRTH",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "bRQRL",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vJCCMPO",
+        "ColumnName": "Contract"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vJCCMPO",
+        "ColumnName": "CustomerPO"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vJCFT",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vJCFT",
+        "ColumnName": "Contract"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vJCFT",
+        "ColumnName": "CustomerPO"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vPOItemLine",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Ticket and customer PO storage",
+        "ObjectName": "vPOPendingPurchaseOrderItem",
+        "ColumnName": "FieldTicket"
+      }
+    ]
+  },
+  {
+    "label": "03 Conversion artifacts currently on DNBY",
+    "columns": [
+      "ResultSet",
+      "DestinationContracts",
+      "PriorMigrationTickets",
+      "ExistingJournal"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Conversion artifacts currently on DNBY",
+        "DestinationContracts": 0,
+        "PriorMigrationTickets": 0,
+        "ExistingJournal": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "label": "01 PM cross-reference for flagged legacy jobs",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "OldProjectMgr",
+      "NewJCCo",
+      "NewProjectMgr",
+      "PMName",
+      "CrossRefRows"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 300,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30001,
+        "PMName": "Darran Ayres",
+        "CrossRefRows": 1
+      },
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 351,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30003,
+        "PMName": "Jason Elrod",
+        "CrossRefRows": 1
+      },
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 401,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30004,
+        "PMName": "Kyle Rickey",
+        "CrossRefRows": 1
+      },
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 409,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30005,
+        "PMName": "Jacob Koons",
+        "CrossRefRows": 1
+      },
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 413,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30008,
+        "PMName": "Lee Bradley",
+        "CrossRefRows": 1
+      },
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 414,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30009,
+        "PMName": "Rich Robinson",
+        "CrossRefRows": 1
+      },
+      {
+        "ResultSet": "01 PM cross-reference for flagged legacy jobs",
+        "OldJCCo": 1,
+        "OldProjectMgr": 417,
+        "NewJCCo": 130,
+        "NewProjectMgr": 30010,
+        "PMName": "Keith Cange",
+        "CrossRefRows": 1
+      }
+    ]
+  },
+  {
+    "label": "02 Field Ticket contract and PM combinations",
+    "columns": [
+      "ResultSet",
+      "TicketCompany",
+      "DestinationContractPMPairs",
+      "DistinctLegacyPMs",
+      "PairsWithOnePMMapToDestination"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Field Ticket contract and PM combinations",
+        "TicketCompany": 230,
+        "DestinationContractPMPairs": 23,
+        "DistinctLegacyPMs": 7,
+        "PairsWithOnePMMapToDestination": 0
+      }
+    ]
+  },
+  {
+    "label": "03 Project manager cross-reference view",
+    "columns": [
+      "ResultSet",
+      "ViewDefinition"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Project manager cross-reference view",
+        "ViewDefinition": "CREATE VIEW dbo.[udCrossRefJCPM] AS SELECT * FROM dbo.[budCrossRefJCPM];"
+      }
+    ]
+  }
+]

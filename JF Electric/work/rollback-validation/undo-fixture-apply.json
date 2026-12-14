@@ -1,0 +1,118 @@
+[
+  {
+    "label": "01 Rollback preview",
+    "columns": [
+      "ResultSet",
+      "RunID",
+      "JCCo",
+      "CostLinks",
+      "Tickets",
+      "CustomerPOs",
+      "RestoreTicketNumberSetting",
+      "BlockingIssues"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Rollback preview",
+        "RunID": "ed8d3ce3-804f-4a79-8de6-343768292457",
+        "JCCo": 250,
+        "CostLinks": 2,
+        "Tickets": 2,
+        "CustomerPOs": 1,
+        "RestoreTicketNumberSetting": true,
+        "BlockingIssues": 0
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "Reason",
+      "Entity",
+      "KeyID"
+    ],
+    "rows": []
+  },
+  {
+    "label": "03 Journaled records",
+    "columns": [
+      "ResultSet",
+      "EntryType",
+      "KeyID",
+      "TicketKeyID",
+      "TicketNumber"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "C",
+        "KeyID": -2002,
+        "TicketKeyID": -1002,
+        "TicketNumber": null
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "C",
+        "KeyID": -2001,
+        "TicketKeyID": -1001,
+        "TicketNumber": null
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "P",
+        "KeyID": -3001,
+        "TicketKeyID": null,
+        "TicketNumber": null
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "T",
+        "KeyID": -1002,
+        "TicketKeyID": null,
+        "TicketNumber": 2147000001
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "T",
+        "KeyID": -1001,
+        "TicketKeyID": null,
+        "TicketNumber": 2147000000
+      }
+    ]
+  },
+  {
+    "label": "04 Rollback committed",
+    "columns": [
+      "ResultSet",
+      "RunID",
+      "CostLinksCleared",
+      "TicketsRemoved",
+      "POsRemoved",
+      "NumberingRestored"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Rollback committed",
+        "RunID": "ed8d3ce3-804f-4a79-8de6-343768292457",
+        "CostLinksCleared": 2,
+        "TicketsRemoved": 2,
+        "POsRemoved": 1,
+        "NumberingRestored": true
+      }
+    ]
+  },
+  {
+    "label": "Fixture verification",
+    "columns": [
+      "ResultSet",
+      "Finding"
+    ],
+    "rows": [
+      {
+        "ResultSet": "Fixture verification",
+        "Finding": "Rollback restored balances and links and kept unrelated rows."
+      }
+    ]
+  }
+]

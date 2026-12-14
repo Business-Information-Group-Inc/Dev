@@ -1,0 +1,5 @@
+CREATE VIEW JBIJ AS 
+SELECT a.* 
+FROM dbo.bJBIJ a
+
+

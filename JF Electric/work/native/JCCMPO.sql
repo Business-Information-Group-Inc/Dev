@@ -1,0 +1,5 @@
+CREATE VIEW JCCMPO AS 
+SELECT a.* 
+FROM dbo.vJCCMPO a
+
+

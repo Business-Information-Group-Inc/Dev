@@ -1,0 +1,139 @@
+[
+  {
+    "label": "01 Flagged cost population by native state",
+    "columns": [
+      "ResultSet",
+      "JBBillStatus",
+      "TicketableSource",
+      "SourceCostRows",
+      "SourceJobs",
+      "ExistingTicketReferences",
+      "RowsWithBillReference"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": null,
+        "TicketableSource": 0,
+        "SourceCostRows": 97731,
+        "SourceJobs": 3109,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 0
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": null,
+        "TicketableSource": 1,
+        "SourceCostRows": 16879,
+        "SourceJobs": 1385,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 0
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": "0",
+        "TicketableSource": 1,
+        "SourceCostRows": 1064,
+        "SourceJobs": 90,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 0
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": "1",
+        "TicketableSource": 1,
+        "SourceCostRows": 100062,
+        "SourceJobs": 2629,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 100062
+      },
+      {
+        "ResultSet": "01 Flagged cost population by native state",
+        "JBBillStatus": "2",
+        "TicketableSource": 1,
+        "SourceCostRows": 157876,
+        "SourceJobs": 2614,
+        "ExistingTicketReferences": 0,
+        "RowsWithBillReference": 157876
+      }
+    ]
+  },
+  {
+    "label": "02 Historical billed cost evidence",
+    "columns": [
+      "ResultSet",
+      "BillEvidence",
+      "JobBillGroups",
+      "SourceCostRows"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Historical billed cost evidence",
+        "BillEvidence": "AR INTERFACED",
+        "JobBillGroups": 5012,
+        "SourceCostRows": 97094
+      },
+      {
+        "ResultSet": "02 Historical billed cost evidence",
+        "BillEvidence": "PENDING AR",
+        "JobBillGroups": 121,
+        "SourceCostRows": 2968
+      }
+    ]
+  },
+  {
+    "label": "03 Unbilled candidate size before target reconciliation",
+    "columns": [
+      "ResultSet",
+      "EligibleSourceRows",
+      "CandidateJobGroups",
+      "ExistingSourceTicketLinks"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Unbilled candidate size before target reconciliation",
+        "EligibleSourceRows": 17943,
+        "CandidateJobGroups": 1397,
+        "ExistingSourceTicketLinks": 0
+      }
+    ]
+  },
+  {
+    "label": "04 Target billing rows for the mapped contracts",
+    "columns": [
+      "ResultSet",
+      "TargetBills",
+      "TargetARInterfacedBills"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Target billing rows for the mapped contracts",
+        "TargetBills": 0,
+        "TargetARInterfacedBills": 0
+      }
+    ]
+  },
+  {
+    "label": "05 Legacy customer mapping candidates",
+    "columns": [
+      "ResultSet",
+      "Customer Group",
+      "Old Customer Number",
+      "New Customer Number"
+    ],
+    "rows": [
+      {
+        "ResultSet": "05 Legacy customer mapping candidates",
+        "Customer Group": "1",
+        "Old Customer Number": "1355",
+        "New Customer Number": "1094"
+      },
+      {
+        "ResultSet": "05 Legacy customer mapping candidates",
+        "Customer Group": "1",
+        "Old Customer Number": "1356",
+        "New Customer Number": "1095"
+      }
+    ]
+  }
+]

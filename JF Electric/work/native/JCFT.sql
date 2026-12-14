@@ -1,0 +1,5 @@
+CREATE VIEW JCFT AS 
+SELECT a.* 
+FROM dbo.vJCFT a
+
+

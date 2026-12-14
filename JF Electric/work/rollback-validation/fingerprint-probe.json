@@ -1,0 +1,43 @@
+[
+  {
+    "label": "Native ticket row fingerprint",
+    "columns": [
+      "ResultSet",
+      "HashBytes"
+    ],
+    "rows": [
+      {
+        "ResultSet": "Native ticket row fingerprint",
+        "HashBytes": 32
+      }
+    ]
+  },
+  {
+    "label": "Native PO and JB reference fingerprints",
+    "columns": [
+      "ResultSet",
+      "HashBytes",
+      "ReferenceHashBytes"
+    ],
+    "rows": [
+      {
+        "ResultSet": "Native PO and JB reference fingerprints",
+        "HashBytes": 32,
+        "ReferenceHashBytes": 32
+      }
+    ]
+  },
+  {
+    "label": "Native JCCD row fingerprint",
+    "columns": [
+      "ResultSet",
+      "HashBytes"
+    ],
+    "rows": [
+      {
+        "ResultSet": "Native JCCD row fingerprint",
+        "HashBytes": 32
+      }
+    ]
+  }
+]

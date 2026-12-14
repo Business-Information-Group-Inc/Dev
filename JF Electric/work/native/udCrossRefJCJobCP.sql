@@ -1,0 +1,1 @@
+CREATE VIEW dbo.udCrossRefJCJobCP AS SELECT * FROM dbo.budCrossRefJCJobCP;

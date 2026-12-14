@@ -1,0 +1,3767 @@
+[
+  {
+    "label": "01 Flagged contract scope",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "OldCustomer",
+      "SourceCustomer",
+      "SourceScope",
+      "FlaggedRows",
+      "LegacyContracts",
+      "DestinationContracts",
+      "BlankLegacyPO",
+      "PopulatedCustRef",
+      "LegacyPOMatchesCustRef"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1355,
+        "SourceCustomer": null,
+        "SourceScope": "MISSING SOURCE CONTRACT",
+        "FlaggedRows": 91,
+        "LegacyContracts": 91,
+        "DestinationContracts": 3,
+        "BlankLegacyPO": 91,
+        "PopulatedCustRef": 75,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1355,
+        "SourceCustomer": 1355,
+        "SourceScope": "OPEN TM WITH NON-NULL PO",
+        "FlaggedRows": 2404,
+        "LegacyContracts": 2404,
+        "DestinationContracts": 5,
+        "BlankLegacyPO": 0,
+        "PopulatedCustRef": 2355,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1355,
+        "SourceCustomer": 1355,
+        "SourceScope": "OUTSIDE OVERVIEW SAMPLE FILTER",
+        "FlaggedRows": 196,
+        "LegacyContracts": 196,
+        "DestinationContracts": 5,
+        "BlankLegacyPO": 163,
+        "PopulatedCustRef": 171,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1356,
+        "SourceCustomer": null,
+        "SourceScope": "MISSING SOURCE CONTRACT",
+        "FlaggedRows": 23,
+        "LegacyContracts": 23,
+        "DestinationContracts": 1,
+        "BlankLegacyPO": 23,
+        "PopulatedCustRef": 23,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1356,
+        "SourceCustomer": 1356,
+        "SourceScope": "OPEN TM WITH NON-NULL PO",
+        "FlaggedRows": 486,
+        "LegacyContracts": 486,
+        "DestinationContracts": 6,
+        "BlankLegacyPO": 0,
+        "PopulatedCustRef": 443,
+        "LegacyPOMatchesCustRef": 0
+      },
+      {
+        "ResultSet": "01 Flagged contract scope",
+        "OldJCCo": 1,
+        "OldCustomer": 1356,
+        "SourceCustomer": 1356,
+        "SourceScope": "OUTSIDE OVERVIEW SAMPLE FILTER",
+        "FlaggedRows": 20,
+        "LegacyContracts": 20,
+        "DestinationContracts": 7,
+        "BlankLegacyPO": 10,
+        "PopulatedCustRef": 15,
+        "LegacyPOMatchesCustRef": 0
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "OldContract",
+      "FlaggedRows",
+      "DestinationContracts"
+    ],
+    "rows": []
+  },
+  {
+    "label": "03 Flagged outside original SQL filter",
+    "columns": [
+      "ResultSet",
+      "SourceCustomer",
+      "SourceStatus",
+      "SourceBillType",
+      "LegacyPOState",
+      "FlaggedContracts"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 1,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 152
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 9
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "PO PRESENT",
+        "FlaggedContracts": 33
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1355,
+        "SourceStatus": 3,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 2
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1356,
+        "SourceStatus": 1,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 9
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1356,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "NO USABLE PO",
+        "FlaggedContracts": 1
+      },
+      {
+        "ResultSet": "03 Flagged outside original SQL filter",
+        "SourceCustomer": 1356,
+        "SourceStatus": 2,
+        "SourceBillType": "T",
+        "LegacyPOState": "PO PRESENT",
+        "FlaggedContracts": 10
+      }
+    ]
+  },
+  {
+    "label": "04 Destination contract job ticket and PO readiness",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "NewContract",
+      "SourceContracts",
+      "SourceJobs",
+      "LegacyPMs",
+      "JobsWithNoLegacyPM",
+      "DestinationContractKey",
+      "DestinationContractStatus",
+      "DestinationBillType",
+      "DestinationJBTemplate",
+      "MapTemplateCount",
+      "FirstMapTemplate",
+      "DistinctLegacyPOs",
+      "SourceContractsWithBlankPO",
+      "MissingLegacyPOs",
+      "SourceContractsWithUnmatchedPO",
+      "TargetJobs",
+      "TargetPMs",
+      "TargetPOs",
+      "ExistingTickets"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2620001.00",
+        "SourceContracts": 7,
+        "SourceJobs": 7,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "AmerSubIL",
+        "DistinctLegacyPOs": 4,
+        "SourceContractsWithBlankPO": 1,
+        "MissingLegacyPOs": 4,
+        "SourceContractsWithUnmatchedPO": 6,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2620002.00",
+        "SourceContracts": 29,
+        "SourceJobs": 31,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 3,
+        "FirstMapTemplate": "AmOHUGnoPD",
+        "DistinctLegacyPOs": 10,
+        "SourceContractsWithBlankPO": 10,
+        "MissingLegacyPOs": 10,
+        "SourceContractsWithUnmatchedPO": 19,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720001.00",
+        "SourceContracts": 6,
+        "SourceJobs": 6,
+        "LegacyPMs": 2,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "988646",
+        "DistinctLegacyPOs": 3,
+        "SourceContractsWithBlankPO": 3,
+        "MissingLegacyPOs": 3,
+        "SourceContractsWithUnmatchedPO": 3,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720002.00",
+        "SourceContracts": 36,
+        "SourceJobs": 36,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmerenStrm",
+        "DistinctLegacyPOs": 6,
+        "SourceContractsWithBlankPO": 4,
+        "MissingLegacyPOs": 6,
+        "SourceContractsWithUnmatchedPO": 32,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720003.00",
+        "SourceContracts": 45,
+        "SourceJobs": 45,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmerSubIL",
+        "DistinctLegacyPOs": 45,
+        "SourceContractsWithBlankPO": 0,
+        "MissingLegacyPOs": 45,
+        "SourceContractsWithUnmatchedPO": 45,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2720004.00",
+        "SourceContracts": 431,
+        "SourceJobs": 408,
+        "LegacyPMs": 2,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "ILAmerOHUG",
+        "DistinctLegacyPOs": 7,
+        "SourceContractsWithBlankPO": 23,
+        "MissingLegacyPOs": 7,
+        "SourceContractsWithUnmatchedPO": 408,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721001.00",
+        "SourceContracts": 5,
+        "SourceJobs": 5,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "988646MO",
+        "DistinctLegacyPOs": 4,
+        "SourceContractsWithBlankPO": 1,
+        "MissingLegacyPOs": 4,
+        "SourceContractsWithUnmatchedPO": 4,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721002.00",
+        "SourceContracts": 32,
+        "SourceJobs": 31,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmrnStrmMO",
+        "DistinctLegacyPOs": 4,
+        "SourceContractsWithBlankPO": 18,
+        "MissingLegacyPOs": 4,
+        "SourceContractsWithUnmatchedPO": 14,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721003.00",
+        "SourceContracts": 3,
+        "SourceJobs": 3,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "AmerSubIL",
+        "DistinctLegacyPOs": 2,
+        "SourceContractsWithBlankPO": 1,
+        "MissingLegacyPOs": 2,
+        "SourceContractsWithUnmatchedPO": 2,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721004.00",
+        "SourceContracts": 2606,
+        "SourceJobs": 2521,
+        "LegacyPMs": 3,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 2,
+        "FirstMapTemplate": "AmerenOHUG",
+        "DistinctLegacyPOs": 66,
+        "SourceContractsWithBlankPO": 219,
+        "MissingLegacyPOs": 66,
+        "SourceContractsWithUnmatchedPO": 2387,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      },
+      {
+        "ResultSet": "04 Destination contract job ticket and PO readiness",
+        "NewJCCo": 230,
+        "NewContract": "2721005.00",
+        "SourceContracts": 20,
+        "SourceJobs": 16,
+        "LegacyPMs": 1,
+        "JobsWithNoLegacyPM": 0,
+        "DestinationContractKey": null,
+        "DestinationContractStatus": null,
+        "DestinationBillType": null,
+        "DestinationJBTemplate": null,
+        "MapTemplateCount": 1,
+        "FirstMapTemplate": "AmerenUGD",
+        "DistinctLegacyPOs": 6,
+        "SourceContractsWithBlankPO": 7,
+        "MissingLegacyPOs": 6,
+        "SourceContractsWithUnmatchedPO": 13,
+        "TargetJobs": 0,
+        "TargetPMs": 0,
+        "TargetPOs": 0,
+        "ExistingTickets": 0
+      }
+    ]
+  },
+  {
+    "label": "05 Job cross-reference resolution",
+    "columns": [
+      "ResultSet",
+      "ContractCompany",
+      "FirstMappedCompany",
+      "LastMappedCompany",
+      "LegacyJobs",
+      "JobsWithoutMap",
+      "JobsWithOneMap",
+      "JobsWithMultipleMaps",
+      "ExactJobMatches"
+    ],
+    "rows": [
+      {
+        "ResultSet": "05 Job cross-reference resolution",
+        "ContractCompany": 230,
+        "FirstMappedCompany": null,
+        "LastMappedCompany": null,
+        "LegacyJobs": 990,
+        "JobsWithoutMap": 990,
+        "JobsWithOneMap": 0,
+        "JobsWithMultipleMaps": 0,
+        "ExactJobMatches": 0
+      },
+      {
+        "ResultSet": "05 Job cross-reference resolution",
+        "ContractCompany": 230,
+        "FirstMappedCompany": 230,
+        "LastMappedCompany": 230,
+        "LegacyJobs": 2119,
+        "JobsWithoutMap": 0,
+        "JobsWithOneMap": 2119,
+        "JobsWithMultipleMaps": 0,
+        "ExactJobMatches": 0
+      }
+    ]
+  },
+  {
+    "label": "06 Legacy job availability",
+    "columns": [
+      "ResultSet",
+      "LegacyJobs",
+      "LegacyContracts",
+      "ContractsWithoutSourceJobs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "06 Legacy job availability",
+        "LegacyJobs": 3109,
+        "LegacyContracts": 3220,
+        "ContractsWithoutSourceJobs": 114
+      }
+    ]
+  },
+  {
+    "label": "07 Conversion objects and relevant native fields",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "type_desc",
+      "ColumnName",
+      "DataType"
+    ],
+    "rows": [
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "HQPM",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "Initial_Mock2_JC_CrossRef_113026$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bHQPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJBIN",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Invoice",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJBIN",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "ARTrans",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJBIN",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CostTrans",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JCTransType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "GLTransAcct",
+        "DataType": "bGLAcct"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "APTrans",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "MSTrans",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JBBillStatus",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JBBillMonth",
+        "DataType": "bMonth"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JBBillNumber",
+        "DataType": "int"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EMTrans",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PMCostProjection",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PORDKeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCD",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JCFTKeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCO",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCCO",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NextFieldTicket",
+        "DataType": "int"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCJM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "bk_OldJCCrossRef_Mock1$",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "VendorGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Vendor-NEW",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Vendor-OLD",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Name",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefAPVendors",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Customer Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Old Customer Number",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Customer Number",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Name",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARCustomers",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "ARCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "RecType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Rec Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Column5",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefARRecTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EMCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Category",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Category",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCat",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EMGroup",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CostType",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Cost Type",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCost",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EMGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CostType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Cost Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMCostType",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EMCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EMGroup",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "RevCode",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Basis",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Rev Code",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEMRev",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEarnTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EarnType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEarnTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEarnTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Earn Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEarnTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEarnTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefEarnTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefFreqCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Old Code ",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefFreqCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefFreqCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefFreqCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefFreqCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefFreqCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "GLCo",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "GLAcct",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "AcctType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "LastUsedPeriod",
+        "DataType": "bDate"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New GL Account",
+        "DataType": "bGLAcct"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefGLAC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Old Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Column3",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Column4",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewTaxCode",
+        "DataType": "bTaxCode"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewTaxGroup",
+        "DataType": "bGroup"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldDescription",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldTaxCode",
+        "DataType": "bTaxCode"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldTaxGroup",
+        "DataType": "bGroup"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHQTaxCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Code",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewCode",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Type",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefHRCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PhaseGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CostType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Cost Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Phase Group ",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCCostTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New JC Co",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New JC Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCDepts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Old JCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Old ProjectMgr",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New JCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New ProjectMgr",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PM Name",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefJCPM",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefLiabTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "LiabType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefLiabTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefLiabTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Liab Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefLiabTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefLiabTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefLiabTypes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Class",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Class",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Old Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRCrafts",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EDLCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EDLType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Notes",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Column28",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDL",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRCo",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRDept",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "udDivision",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRDept",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPREC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "EDLCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPREC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPREC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Earn Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPREC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPREC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPREC",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "old PRGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PayFreq",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New PR Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New  ChkSort",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRGroups",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRInsCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "InsCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRInsCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRInsCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRInsCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRInsCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRInsCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "LeaveCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "New Leave Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLeaveCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "LocalCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NEW LocalCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefPRLocalCodes",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefProjectTyp",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "ProjectType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefProjectTyp",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "StructureType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefProjectTyp",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefProjectTyp",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "budCrossRefProjectTyp",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "VendorGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "Vendor-NEW",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "Vendor-OLD",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "Name",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefAPVendors",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "Customer Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "Old Customer Number",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "New Customer Number",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "Name",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARCust",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "ARCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "RecType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "New Rec Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Column5",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefARRecTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "EMCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "Category",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "New Category",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCat",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "EMGroup",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "CostType",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "New Cost Type",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCost",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "EMGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "CostType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "New Cost Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMCostType",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "EMCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "New Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMDept",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "EMGroup",
+        "DataType": "tinyint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "RevCode",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "Basis",
+        "DataType": "char"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "New Rev Code",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEMRev",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEarnTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "EarnType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEarnTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEarnTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "New Earn Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEarnTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEarnTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefEarnTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefFreqCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Old Code ",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefFreqCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefFreqCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "New Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefFreqCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefFreqCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefFreqCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "GLCo",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "GLAcct",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "AcctType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "LastUsedPeriod",
+        "DataType": "bDate"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "New GL Account",
+        "DataType": "bGLAcct"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefGLAC",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "Old Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "New Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "Column3",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "Column4",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "NewTaxCode",
+        "DataType": "bTaxCode"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "NewTaxGroup",
+        "DataType": "bGroup"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "OldDescription",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "OldTaxCode",
+        "DataType": "bTaxCode"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "OldTaxGroup",
+        "DataType": "bGroup"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHQTaxCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Code",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "NewCode",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "NewType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Type",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefHRCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "PhaseGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "CostType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "New Cost Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "New Phase Group ",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCCost",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "JCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "New JC Co",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "New JC Department",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCDepts",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "Old JCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "Old ProjectMgr",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "New JCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "New ProjectMgr",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "PM Name",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefJCPM",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefLiabTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "LiabType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefLiabTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefLiabTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "New Liab Type",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefLiabTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefLiabTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefLiabTypes",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "Class",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "New Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "New Class",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCC",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "Old Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "New Craft",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRCrafts",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "EDLCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "EDLType",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "New Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "Notes",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "Column28",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDL",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "PRCo",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "PRDept",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "udDivision",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRDept",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bTrans"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPREC",
+        "type_desc": "VIEW",
+        "ColumnName": "EDLCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPREC",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPREC",
+        "type_desc": "VIEW",
+        "ColumnName": "New Earn Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPREC",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPREC",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPREC",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "old PRGroup",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "PayFreq",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "New PR Group",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "New  ChkSort",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRGroups",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRInsCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "InsCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRInsCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRInsCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "New Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRInsCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRInsCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRInsCodes",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "LeaveCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "New Leave Code",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLeave",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "PRCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "LocalCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "NEW LocalCode",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefPRLocal",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefProjectTyp",
+        "type_desc": "VIEW",
+        "ColumnName": "ProjectType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefProjectTyp",
+        "type_desc": "VIEW",
+        "ColumnName": "StructureType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefProjectTyp",
+        "type_desc": "VIEW",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefProjectTyp",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "udCrossRefProjectTyp",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCCMPO",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCCMPO",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CustomerPO",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "FieldTicket",
+        "DataType": "int"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CustomerPO",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JBBillMonth",
+        "DataType": "bMonth"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JBBillNumber",
+        "DataType": "int"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PMDLKeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "TicketJob",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "ApprovedByUserKeyID",
+        "DataType": "int"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CreatedByUserKeyID",
+        "DataType": "int"
+      },
+      {
+        "ResultSet": "07 Conversion objects and relevant native fields",
+        "ObjectName": "vJCFT",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "SubmittedByUserKeyID",
+        "DataType": "int"
+      }
+    ]
+  }
+]

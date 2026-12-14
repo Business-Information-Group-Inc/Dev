@@ -1,0 +1,13 @@
+SET NOCOUNT ON;
+SELECT TOP (1) 'Native ticket row fingerprint' AS ResultSet,
+       DATALENGTH(HASHBYTES('SHA2_256',(SELECT f.* FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER))) AS HashBytes
+FROM dbo.vJCFT AS f WHERE f.JCCo=130;
+SELECT TOP (1) 'Native PO and JB reference fingerprints' AS ResultSet,
+       DATALENGTH(HASHBYTES('SHA2_256',(SELECT p.* FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER))) AS HashBytes,
+       DATALENGTH(HASHBYTES('SHA2_256',COALESCE((SELECT b.KeyID FROM dbo.bJBIN AS b
+           WHERE b.JBCo=p.JCCo AND b.Contract=p.Contract AND b.CustomerReference=p.CustomerPO
+           ORDER BY b.KeyID FOR JSON PATH),N'[]'))) AS ReferenceHashBytes
+FROM dbo.vJCCMPO AS p WHERE p.JCCo=130;
+SELECT TOP (1) 'Native JCCD row fingerprint' AS ResultSet,
+       DATALENGTH(HASHBYTES('SHA2_256',(SELECT c.* FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER))) AS HashBytes
+FROM dbo.bJCCD AS c WHERE c.JCCo=130 AND c.Job='2000000.01';

@@ -1,0 +1,25 @@
+[
+  {
+    "label": "00 No approved inputs supplied",
+    "columns": [
+      "ResultSet",
+      "ApplyMode",
+      "TargetJCCo",
+      "ReadyTickets",
+      "ReadyPOs",
+      "FlaggedDestinationContracts",
+      "ExistingFlaggedDestinationContracts"
+    ],
+    "rows": [
+      {
+        "ResultSet": "00 No approved inputs supplied",
+        "ApplyMode": false,
+        "TargetJCCo": 230,
+        "ReadyTickets": 0,
+        "ReadyPOs": 0,
+        "FlaggedDestinationContracts": 11,
+        "ExistingFlaggedDestinationContracts": 0
+      }
+    ]
+  }
+]

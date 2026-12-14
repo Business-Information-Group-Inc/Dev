@@ -1,0 +1,17 @@
+[
+  {
+    "label": "00 No approved inputs supplied",
+    "columns": [
+      "ResultSet",
+      "ApplyMode",
+      "TargetJCCo"
+    ],
+    "rows": [
+      {
+        "ResultSet": "00 No approved inputs supplied",
+        "ApplyMode": false,
+        "TargetJCCo": 230
+      }
+    ]
+  }
+]

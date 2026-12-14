@@ -1,0 +1,5 @@
+CREATE VIEW JBTM AS 
+SELECT a.* 
+FROM dbo.bJBTM a
+
+

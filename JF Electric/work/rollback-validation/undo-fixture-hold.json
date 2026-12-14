@@ -1,0 +1,103 @@
+[
+  {
+    "label": "01 Rollback preview",
+    "columns": [
+      "ResultSet",
+      "RunID",
+      "JCCo",
+      "CostLinks",
+      "Tickets",
+      "CustomerPOs",
+      "RestoreTicketNumberSetting",
+      "BlockingIssues"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Rollback preview",
+        "RunID": "ed8d3ce3-804f-4a79-8de6-343768292457",
+        "JCCo": 250,
+        "CostLinks": 2,
+        "Tickets": 2,
+        "CustomerPOs": 1,
+        "RestoreTicketNumberSetting": true,
+        "BlockingIssues": 3
+      }
+    ]
+  },
+  {
+    "label": "02 Blocking issues",
+    "columns": [
+      "ResultSet",
+      "Reason",
+      "Entity",
+      "KeyID"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Blocking issues",
+        "Reason": "PO is missing, was edited or its JB references changed",
+        "Entity": "PO",
+        "KeyID": -3001
+      },
+      {
+        "ResultSet": "02 Blocking issues",
+        "Reason": "An additional JCCD cost now uses the ticket",
+        "Entity": "Ticket",
+        "KeyID": -1002
+      },
+      {
+        "ResultSet": "02 Blocking issues",
+        "Reason": "Ticket is missing, edited or has changed status",
+        "Entity": "Ticket",
+        "KeyID": -1001
+      }
+    ]
+  },
+  {
+    "label": "03 Journaled records",
+    "columns": [
+      "ResultSet",
+      "EntryType",
+      "KeyID",
+      "TicketKeyID",
+      "TicketNumber"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "C",
+        "KeyID": -2002,
+        "TicketKeyID": -1002,
+        "TicketNumber": null
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "C",
+        "KeyID": -2001,
+        "TicketKeyID": -1001,
+        "TicketNumber": null
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "P",
+        "KeyID": -3001,
+        "TicketKeyID": null,
+        "TicketNumber": null
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "T",
+        "KeyID": -1002,
+        "TicketKeyID": null,
+        "TicketNumber": 2147000001
+      },
+      {
+        "ResultSet": "03 Journaled records",
+        "EntryType": "T",
+        "KeyID": -1001,
+        "TicketKeyID": null,
+        "TicketNumber": 2147000000
+      }
+    ]
+  }
+]

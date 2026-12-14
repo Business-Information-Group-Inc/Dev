@@ -1,0 +1,54 @@
+[
+  {
+    "label": "01 Contract check by company",
+    "columns": [
+      "ResultSet",
+      "JCCo",
+      "ContractCodesChecked",
+      "ContractsPresent",
+      "Jobs",
+      "CustomerPOs",
+      "Tickets",
+      "JBBills"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Contract check by company",
+        "JCCo": 130,
+        "ContractCodesChecked": 11,
+        "ContractsPresent": 0,
+        "Jobs": 0,
+        "CustomerPOs": 0,
+        "Tickets": 0,
+        "JBBills": 0
+      },
+      {
+        "ResultSet": "01 Contract check by company",
+        "JCCo": 230,
+        "ContractCodesChecked": 11,
+        "ContractsPresent": 0,
+        "Jobs": 0,
+        "CustomerPOs": 0,
+        "Tickets": 0,
+        "JBBills": 0
+      }
+    ]
+  },
+  {
+    "label": "02 Flag destination counts",
+    "columns": [
+      "ResultSet",
+      "NewJCCo",
+      "FlaggedContracts",
+      "DestinationContractCodes"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Flag destination counts",
+        "NewJCCo": 230,
+        "FlaggedContracts": 3220,
+        "DestinationContractCodes": 11
+      }
+    ]
+  }
+]

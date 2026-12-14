@@ -1,0 +1,217 @@
+[
+  {
+    "label": "01 Mobile ticket bridge",
+    "columns": [
+      "ResultSet",
+      "ColumnName",
+      "BaseType"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Mobile ticket bridge",
+        "ColumnName": "Id",
+        "BaseType": "bigint"
+      },
+      {
+        "ResultSet": "01 Mobile ticket bridge",
+        "ColumnName": "MobileDailyLogID",
+        "BaseType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 Mobile ticket bridge",
+        "ColumnName": "MobileTimecardID",
+        "BaseType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 Mobile ticket bridge",
+        "ColumnName": "PMDLKeyID",
+        "BaseType": "int"
+      },
+      {
+        "ResultSet": "01 Mobile ticket bridge",
+        "ColumnName": "CrewTemplateID",
+        "BaseType": "int"
+      },
+      {
+        "ResultSet": "01 Mobile ticket bridge",
+        "ColumnName": "JCFTKeyID",
+        "BaseType": "bigint"
+      }
+    ]
+  },
+  {
+    "label": "02 Numbered ticket columns",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "ColumnName"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bAPLB",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bAPLB",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bAPLB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bAPLB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bEMBF",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bEMBF",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bEMBF",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bEMBF",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bINIB",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bINIB",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bINIB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bINIB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bJCCB",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bJCCB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bJCCB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bJCPP",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bJCPP",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPMMF",
+        "ColumnName": "PMCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPMMF",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPOIB",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPOIB",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPOIB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPOIB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPRTB",
+        "ColumnName": "Co"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPRTB",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPRTB",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bPRTB",
+        "ColumnName": "OldFieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bRQRL",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "bRQRL",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "vPOItemLine",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "vPOItemLine",
+        "ColumnName": "FieldTicket"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "vPOPendingPurchaseOrderItem",
+        "ColumnName": "JCCo"
+      },
+      {
+        "ResultSet": "02 Numbered ticket columns",
+        "ObjectName": "vPOPendingPurchaseOrderItem",
+        "ColumnName": "FieldTicket"
+      }
+    ]
+  }
+]

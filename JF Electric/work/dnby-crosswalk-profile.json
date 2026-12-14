@@ -1,0 +1,99 @@
+[
+  {
+    "label": "01 ConvType Vista metadata",
+    "columns": [
+      "ResultSet",
+      "TableName",
+      "FormName",
+      "ColumnName",
+      "Description",
+      "ControlType",
+      "OptionButtons",
+      "ComboType",
+      "StatusText",
+      "DatabaseValue",
+      "DisplayValue"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 ConvType Vista metadata",
+        "TableName": "udCrossRefContracts",
+        "FormName": "udCrossRefContracts",
+        "ColumnName": "ConvType",
+        "Description": "ConvType",
+        "ControlType": 7,
+        "OptionButtons": null,
+        "ComboType": "JCConvType",
+        "StatusText": null,
+        "DatabaseValue": "1",
+        "DisplayValue": "1 - 1 to 1"
+      },
+      {
+        "ResultSet": "01 ConvType Vista metadata",
+        "TableName": "udCrossRefContracts",
+        "FormName": "udCrossRefContracts",
+        "ColumnName": "ConvType",
+        "Description": "ConvType",
+        "ControlType": 7,
+        "OptionButtons": null,
+        "ComboType": "JCConvType",
+        "StatusText": null,
+        "DatabaseValue": "2",
+        "DisplayValue": "2 - Single Phase"
+      },
+      {
+        "ResultSet": "01 ConvType Vista metadata",
+        "TableName": "udCrossRefContracts",
+        "FormName": "udCrossRefContracts",
+        "ColumnName": "ConvType",
+        "Description": "ConvType",
+        "ControlType": 7,
+        "OptionButtons": null,
+        "ComboType": "JCConvType",
+        "StatusText": null,
+        "DatabaseValue": "3",
+        "DisplayValue": "3 - Mapped"
+      }
+    ]
+  },
+  {
+    "label": "02 Job-phase crosswalk company coverage",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "NewJCCo",
+      "PhaseRows",
+      "SourceJobs",
+      "DestinationJobs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Job-phase crosswalk company coverage",
+        "OldJCCo": "1",
+        "NewJCCo": "230",
+        "PhaseRows": 47652,
+        "SourceJobs": 3476,
+        "DestinationJobs": 3476
+      },
+      {
+        "ResultSet": "02 Job-phase crosswalk company coverage",
+        "OldJCCo": "1",
+        "NewJCCo": "240",
+        "PhaseRows": 11696,
+        "SourceJobs": 529,
+        "DestinationJobs": 529
+      }
+    ]
+  },
+  {
+    "label": "ResultSet",
+    "columns": [
+      "ResultSet",
+      "PriorValue",
+      "ResultingValue",
+      "Changes",
+      "LatestChange"
+    ],
+    "rows": []
+  }
+]

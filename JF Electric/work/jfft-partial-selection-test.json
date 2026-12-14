@@ -1,0 +1,47 @@
+[
+  {
+    "label": "01 Isolated PO selection",
+    "columns": [
+      "ResultSet",
+      "CustomerPO",
+      "Selection"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Isolated PO selection",
+        "CustomerPO": "PO-HELD",
+        "Selection": "HELD"
+      },
+      {
+        "ResultSet": "01 Isolated PO selection",
+        "CustomerPO": "PO-READY",
+        "Selection": "READY"
+      }
+    ]
+  },
+  {
+    "label": "02 Isolated ticket selection",
+    "columns": [
+      "ResultSet",
+      "GroupCode",
+      "Selection"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Isolated ticket selection",
+        "GroupCode": "TICKET-EXISTING",
+        "Selection": "ALREADY PRESENT"
+      },
+      {
+        "ResultSet": "02 Isolated ticket selection",
+        "GroupCode": "TICKET-HELD",
+        "Selection": "HELD"
+      },
+      {
+        "ResultSet": "02 Isolated ticket selection",
+        "GroupCode": "TICKET-READY",
+        "Selection": "READY"
+      }
+    ]
+  }
+]

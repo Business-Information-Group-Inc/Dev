@@ -1,0 +1,394 @@
+/*
+    JF Electric Field Ticket load | DNBY Viewpoint
+
+    Fill the three input tables with approved mappings. Keep GroupCode stable
+    across reruns. One group is one ticket. Groups can share a contract and
+    can share the same verified historical bill. Use the approved grouping,
+    including CustomerPO, rather than assuming a ticket is a bill.
+
+    Use @Apply = 0 to preview. Apply writes one atomic batch. For historical
+    groups, explicitly enable @FinalizeHistorical after approving the
+    migration-only ticket status update. Vista's interactive validation
+    reserves status B for JB. All historical cost rows must already point
+    to an AR-interfaced bill on the converted contract.
+
+    New unbilled tickets start Open. Approve them in Vista before the client
+    initializes its T&M billing. This script leaves JB and JCCD billing
+    fields alone. It uses Vista's allocator and cost assignment procedure.
+*/
+SET NOCOUNT ON;
+SET XACT_ABORT ON;
+
+DECLARE @Apply bit = 0;
+DECLARE @FinalizeHistorical bit = 0;
+DECLARE @TargetJCCo tinyint = 230;
+DECLARE @MarkerPrefix varchar(40) = 'JF Electric Field Ticket load/';
+
+IF DB_NAME() <> N'Viewpoint'
+    THROW 51000, 'Select the intended Viewpoint database.', 1;
+IF @Apply = 1 AND @@TRANCOUNT <> 0
+    THROW 51001, 'Run apply mode in a fresh SSMS connection without an outer transaction.', 1;
+
+DROP TABLE IF EXISTS #JFFTPO, #JFFTTicket, #JFFTCost, #JFFTWork, #JFFTCheck, #JFFTIssue;
+CREATE TABLE #JFFTPO (
+    Contract varchar(10) COLLATE DATABASE_DEFAULT NOT NULL,
+    CustomerPO varchar(30) COLLATE DATABASE_DEFAULT NOT NULL,
+    Description varchar(60) COLLATE DATABASE_DEFAULT NULL,
+    LimitAmt numeric(19,2) NULL,
+    SeparateInvoiceYN char(1) COLLATE DATABASE_DEFAULT NOT NULL CHECK (SeparateInvoiceYN IN ('Y','N')),
+    PRIMARY KEY (Contract, CustomerPO)
+);
+CREATE TABLE #JFFTTicket (
+    GroupCode varchar(80) COLLATE DATABASE_DEFAULT PRIMARY KEY CHECK (LEN(LTRIM(RTRIM(GroupCode))) > 0),
+    Contract varchar(10) COLLATE DATABASE_DEFAULT NOT NULL,
+    TicketJob varchar(10) COLLATE DATABASE_DEFAULT NULL,
+    CustomerPO varchar(30) COLLATE DATABASE_DEFAULT NULL,
+    Bucket char(1) COLLATE DATABASE_DEFAULT NOT NULL CHECK (Bucket IN ('B','U')),
+    BillMonth smalldatetime NULL,
+    BillNumber int NULL,
+    Description varchar(255) COLLATE DATABASE_DEFAULT NOT NULL,
+    AllowPOOverride bit NOT NULL DEFAULT (0),
+    CHECK ((Bucket = 'B' AND BillMonth IS NOT NULL AND BillNumber > 0 AND BillNumber IS NOT NULL)
+        OR (Bucket = 'U' AND BillMonth IS NULL AND BillNumber IS NULL))
+);
+CREATE TABLE #JFFTCost (
+    LegacyCostKeyID bigint PRIMARY KEY,
+    TargetCostKeyID bigint NOT NULL UNIQUE,
+    GroupCode varchar(80) COLLATE DATABASE_DEFAULT NOT NULL
+);
+
+/*
+    Paste approved inputs here. Section 01 reports candidate legacy keys and
+    current prerequisites. The destination cost key is from the data pass.
+    Put a PO in #JFFTPO only if its limit and separate-invoice choice are known.
+    Supply AllowPOOverride = 1 for an explicitly approved blank or changed PO.
+    TicketJob is optional. When set, every cost on the group must use that job.
+
+INSERT #JFFTPO (Contract, CustomerPO, Description, LimitAmt, SeparateInvoiceYN) VALUES (...);
+INSERT #JFFTTicket (GroupCode, Contract, TicketJob, CustomerPO, Bucket, BillMonth, BillNumber,
+                    Description, AllowPOOverride) VALUES (...);
+INSERT #JFFTCost (LegacyCostKeyID, TargetCostKeyID, GroupCode) VALUES (...);
+*/
+
+IF NOT EXISTS (SELECT 1 FROM #JFFTTicket)
+   AND NOT EXISTS (SELECT 1 FROM #JFFTCost)
+   AND NOT EXISTS (SELECT 1 FROM #JFFTPO)
+BEGIN
+    SELECT '00 No approved inputs supplied' AS ResultSet, @Apply AS ApplyMode, @TargetJCCo AS TargetJCCo;
+    IF @Apply = 1 THROW 51002, 'Supply approved inputs before apply.', 1;
+    RETURN;
+END;
+
+CREATE TABLE #JFFTIssue (
+    Issue varchar(100) COLLATE DATABASE_DEFAULT NOT NULL,
+    GroupCode varchar(80) COLLATE DATABASE_DEFAULT NULL,
+    LegacyCostKeyID bigint NULL,
+    TargetCostKeyID bigint NULL,
+    Contract varchar(10) COLLATE DATABASE_DEFAULT NULL
+);
+
+BEGIN TRY
+    IF @Apply = 1
+    BEGIN
+        BEGIN TRANSACTION;
+        DECLARE @LockResult int, @LockRows bigint;
+        EXEC @LockResult = sys.sp_getapplock @Resource = 'JF Electric Field Ticket load',
+             @LockMode = 'Exclusive', @LockOwner = 'Transaction', @LockTimeout = 10000;
+        IF @LockResult < 0 THROW 51003, 'Could not lock the Field Ticket load.', 1;
+
+        SELECT @LockRows = COUNT_BIG(*) FROM dbo.bJCCO WITH (UPDLOCK,HOLDLOCK) WHERE JCCo = @TargetJCCo;
+        SELECT @LockRows = COUNT_BIG(*) FROM dbo.bJCCD AS c WITH (UPDLOCK,HOLDLOCK)
+        JOIN #JFFTCost AS input ON input.TargetCostKeyID = c.KeyID;
+    END;
+
+    SELECT i.*, a.MatchCount, a.KeyID AS TicketKeyID, a.FieldTicket,
+           a.TicketContract, a.TicketPO, a.TicketJob AS ExistingTicketJob, a.Status,
+           a.BillMonth AS ExistingBillMonth, a.BillNumber AS ExistingBillNumber
+    INTO #JFFTWork
+    FROM #JFFTTicket AS i
+    OUTER APPLY (
+        SELECT COUNT_BIG(*) AS MatchCount, MIN(t.KeyID) AS KeyID, MIN(t.FieldTicket) AS FieldTicket,
+               MIN(t.Contract) AS TicketContract, MIN(t.CustomerPO) AS TicketPO, MIN(t.TicketJob) AS TicketJob,
+               MIN(t.Status) AS Status, MIN(t.JBBillMonth) AS BillMonth, MIN(t.JBBillNumber) AS BillNumber
+        FROM dbo.vJCFT AS t
+        WHERE t.JCCo = @TargetJCCo AND t.Notes = @MarkerPrefix + i.GroupCode
+    ) AS a;
+
+    INSERT #JFFTIssue (Issue, GroupCode, Contract)
+    SELECT checks.Issue, t.GroupCode, t.Contract
+    FROM #JFFTWork AS t
+    LEFT JOIN dbo.bJCCM AS cm ON cm.JCCo = @TargetJCCo AND cm.Contract = t.Contract
+    LEFT JOIN dbo.bJBTM AS tm ON tm.JBCo = cm.JCCo AND tm.Template = cm.JBTemplate
+    LEFT JOIN dbo.bJCJM AS j ON j.JCCo = @TargetJCCo AND j.Contract = t.Contract AND j.Job = t.TicketJob
+    LEFT JOIN dbo.vJCCMPO AS p ON p.JCCo = @TargetJCCo AND p.Contract = t.Contract AND p.CustomerPO = t.CustomerPO
+    LEFT JOIN #JFFTPO AS proposedPO ON proposedPO.Contract = t.Contract AND proposedPO.CustomerPO = t.CustomerPO
+    CROSS APPLY (VALUES
+        (CASE WHEN cm.KeyID IS NULL THEN 'Destination contract missing' END),
+        (CASE WHEN t.Bucket = 'U' AND (ISNULL(cm.ContractStatus,'') <> '1' 
+                       OR ISNULL(cm.DefaultBillType,'') NOT IN ('T','B') OR tm.KeyID IS NULL)
+               THEN 'Unbilled ticket needs an open T&M contract and template' END),
+        (CASE WHEN t.TicketJob IS NOT NULL AND j.KeyID IS NULL THEN 'Ticket job does not belong to destination contract' END),
+        (CASE WHEN t.CustomerPO IS NOT NULL AND p.KeyID IS NULL AND proposedPO.CustomerPO IS NULL
+               THEN 'Customer PO missing from contract and approved PO input' END),
+        (CASE WHEN t.Bucket = 'U' AND p.InactiveYN = 'Y' THEN 'Customer PO is inactive' END),
+        (CASE WHEN t.CustomerPO IS NOT NULL AND NULLIF(LTRIM(RTRIM(t.CustomerPO)),'') IS NULL
+               THEN 'Use NULL for an approved ticket with no customer PO' END),
+        (CASE WHEN t.CustomerPO IS NULL AND t.AllowPOOverride = 0 THEN 'Blank customer PO needs an approved decision' END),
+        (CASE WHEN t.MatchCount > 1 THEN 'Migration group matches multiple tickets' END),
+        (CASE WHEN t.MatchCount = 1 AND
+                   (t.TicketContract <> t.Contract OR ISNULL(t.TicketPO,'') <> ISNULL(t.CustomerPO,'')
+                    OR ISNULL(t.ExistingTicketJob,'') <> ISNULL(t.TicketJob,'')
+                    OR (t.Bucket = 'B' AND (ISNULL(t.Status,'') <> 'B'
+                         OR t.ExistingBillMonth IS NULL OR t.ExistingBillMonth <> t.BillMonth
+                         OR t.ExistingBillNumber IS NULL OR t.ExistingBillNumber <> t.BillNumber))
+                    OR (t.Bucket = 'U' AND (ISNULL(t.Status,'') NOT IN ('O','A')
+                         OR t.ExistingBillMonth IS NOT NULL OR t.ExistingBillNumber IS NOT NULL)))
+               THEN 'Existing migration ticket differs from approved input' END),
+        (CASE WHEN NOT EXISTS (SELECT 1 FROM #JFFTCost AS c WHERE c.GroupCode = t.GroupCode)
+               THEN 'Ticket group has no approved costs' END),
+        (CASE WHEN t.MatchCount = 1 AND EXISTS (
+                  SELECT 1 FROM dbo.bJCCD AS c WHERE c.JCFTKeyID = t.TicketKeyID
+                    AND NOT EXISTS (SELECT 1 FROM #JFFTCost AS input
+                                    WHERE input.GroupCode = t.GroupCode AND input.TargetCostKeyID = c.KeyID))
+               THEN 'Existing ticket includes costs outside the supplied group' END)
+    ) AS checks(Issue)
+    WHERE checks.Issue IS NOT NULL;
+
+    INSERT #JFFTIssue (Issue, Contract)
+    SELECT checks.Issue, i.Contract
+    FROM #JFFTPO AS i
+    LEFT JOIN dbo.bJCCM AS cm ON cm.JCCo = @TargetJCCo AND cm.Contract = i.Contract
+    LEFT JOIN dbo.vJCCMPO AS p ON p.JCCo = @TargetJCCo AND p.Contract = i.Contract AND p.CustomerPO = i.CustomerPO
+    CROSS APPLY (VALUES
+        (CASE WHEN cm.KeyID IS NULL THEN 'PO destination contract missing' END),
+        (CASE WHEN NULLIF(LTRIM(RTRIM(i.CustomerPO)),'') IS NULL THEN 'Approved PO input is blank' END),
+        (CASE WHEN p.KeyID IS NOT NULL AND (p.SeparateInvoiceYN <> i.SeparateInvoiceYN
+                   OR p.InactiveYN <> 'N' OR p.LimitAmt <> i.LimitAmt
+                   OR (p.LimitAmt IS NULL AND i.LimitAmt IS NOT NULL)
+                   OR (p.LimitAmt IS NOT NULL AND i.LimitAmt IS NULL))
+               THEN 'Existing PO settings differ from approved PO input' END)
+    ) AS checks(Issue)
+    WHERE checks.Issue IS NOT NULL;
+
+    /* Match both sides by approved cost KeyID and independently verify the billing link. */
+    SELECT input.LegacyCostKeyID, input.TargetCostKeyID, input.GroupCode, t.Contract, t.Bucket,
+           t.TicketKeyID, dst.JCFTKeyID AS PriorTicketKeyID, dst.JBBillStatus AS PriorBillStatus,
+           dst.JBBillMonth AS PriorBillMonth, dst.JBBillNumber AS PriorBillNumber,
+           src.JBBillStatus AS SourceBillStatus, src.JBBillMonth AS SourceBillMonth,
+           src.JBBillNumber AS SourceBillNumber, dst.ActualCost, dst.ActualHours, dst.ActualUnits,
+           CASE WHEN t.GroupCode IS NULL THEN 'Approved ticket group missing'
+                WHEN src.KeyID IS NULL OR sc.KeyID IS NULL THEN 'Legacy cost, job, or contract missing'
+                WHEN dst.KeyID IS NULL OR dj.KeyID IS NULL THEN 'Destination cost or job missing'
+                WHEN dst.JCCo <> @TargetJCCo OR dj.Contract <> t.Contract
+                  OR (t.TicketJob IS NOT NULL AND dst.Job <> t.TicketJob) THEN 'Destination cost is on the wrong company, contract, or job'
+                WHEN NOT EXISTS (
+                    SELECT 1 FROM dbo.budCrossRefJCContract AS x
+                    WHERE x.FT = 'Y' AND x.OldJCCo = src.JCCo AND x.OldContract = sc.Contract COLLATE DATABASE_DEFAULT
+                      AND x.NewJCCo = @TargetJCCo AND x.NewContract = t.Contract
+                ) THEN 'Legacy contract has no matching FT=Y destination'
+                WHEN t.AllowPOOverride = 0
+                  AND ISNULL(NULLIF(LTRIM(RTRIM(sc.udOwnerPO)),''),'') COLLATE DATABASE_DEFAULT <> ISNULL(t.CustomerPO,'')
+                    THEN 'Legacy PO differs from ticket PO'
+                WHEN NOT EXISTS (
+                    SELECT src.ActualCost, src.ActualHours, src.ActualUnits
+                    INTERSECT SELECT dst.ActualCost, dst.ActualHours, dst.ActualUnits
+                )
+                    THEN 'Legacy and destination cost, hours, or units differ'
+                WHEN dst.JCFTKeyID IS NOT NULL AND (t.TicketKeyID IS NULL OR dst.JCFTKeyID <> t.TicketKeyID)
+                    THEN 'Destination cost is already on another ticket'
+                WHEN t.MatchCount = 1 AND dst.JCFTKeyID IS NULL
+                    THEN 'Existing ticket is missing an approved cost link'
+                WHEN t.Bucket = 'B' AND
+                    (ISNULL(src.JBBillStatus,'') <> '1' OR sb.ARTrans IS NULL
+                     OR sourceBridge.BridgeRows <> 1 OR sourceBridge.LineMatches <> 1
+                     OR ISNULL(dst.JBBillStatus,'') <> '1' OR db.ARTrans IS NULL
+                     OR targetBridge.BridgeRows <> 1 OR targetBridge.LineMatches <> 1
+                     OR dst.JBBillMonth <> t.BillMonth OR dst.JBBillNumber <> t.BillNumber)
+                    THEN 'Historical cost lacks a confirmed source or destination AR bill link'
+                WHEN t.Bucket = 'U' AND
+                    (ISNULL(src.JBBillStatus,'0') <> '0' OR src.JBBillMonth IS NOT NULL OR ISNULL(src.JBBillNumber,0) <> 0
+                     OR sourceBridge.BridgeRows <> 0
+                     OR ISNULL(dst.JBBillStatus,'0') <> '0' OR dst.JBBillMonth IS NOT NULL OR ISNULL(dst.JBBillNumber,0) <> 0
+                     OR targetBridge.BridgeRows <> 0)
+                    THEN 'Unbilled cost has billing activity or a conflicting status'
+                WHEN t.Bucket = 'U' AND
+                    (src.Source IS NULL OR dst.Source IS NULL OR stm.KeyID IS NULL OR dtm.KeyID IS NULL
+                     OR src.Source NOT IN ('AP Entry','JC CostAdj','EMRev','PR Entry','JC MatUse','MS Tickets','IN MatlOrd',
+                                         'AR Receipt','SM WorkOrd',CASE stm.IncludePOReceipts WHEN 'Y' THEN 'PO Receipt' ELSE '' END)
+                     OR dst.Source NOT IN ('AP Entry','JC CostAdj','EMRev','PR Entry','JC MatUse','MS Tickets','IN MatlOrd',
+                                         'AR Receipt','SM WorkOrd',CASE dtm.IncludePOReceipts WHEN 'Y' THEN 'PO Receipt' ELSE '' END)
+                     OR NOT EXISTS (
+                         SELECT 1 FROM dbo.bJCJP AS p
+                         JOIN dbo.bJCCI AS i ON i.JCCo = p.JCCo AND i.Contract = p.Contract AND i.Item = p.Item
+                         WHERE p.JCCo = dst.JCCo AND p.Job = dst.Job AND p.PhaseGroup = dst.PhaseGroup
+                           AND p.Phase = dst.Phase AND p.Contract = t.Contract AND i.BillType IN ('T','B')
+                     ))
+                    THEN 'Cost source or destination phase is outside T&M ticket selection'
+           END AS CostIssue
+    INTO #JFFTCheck
+    FROM #JFFTCost AS input
+    LEFT JOIN #JFFTWork AS t ON t.GroupCode = input.GroupCode
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJCCD AS src ON src.KeyID = input.LegacyCostKeyID
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJCJM AS sj ON sj.JCCo = src.JCCo AND sj.Job = src.Job
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJCCM AS sc ON sc.JCCo = sj.JCCo AND sc.Contract = sj.Contract
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJBTM AS stm ON stm.JBCo = sc.JCCo AND stm.Template = sc.JBTemplate
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJBIN AS sb ON sb.JBCo = src.JCCo AND sb.BillMonth = src.JBBillMonth
+        AND sb.BillNumber = src.JBBillNumber AND sb.Contract = sc.Contract AND sb.BillType IN ('T','B')
+    LEFT JOIN dbo.bJCCD AS dst ON dst.KeyID = input.TargetCostKeyID
+    LEFT JOIN dbo.bJCJM AS dj ON dj.JCCo = dst.JCCo AND dj.Job = dst.Job
+    LEFT JOIN dbo.bJCCM AS dc ON dc.JCCo = dj.JCCo AND dc.Contract = dj.Contract
+    LEFT JOIN dbo.bJBTM AS dtm ON dtm.JBCo = dc.JCCo AND dtm.Template = dc.JBTemplate
+    LEFT JOIN dbo.bJBIN AS db ON db.JBCo = dst.JCCo AND db.BillMonth = dst.JBBillMonth
+        AND db.BillNumber = dst.JBBillNumber AND db.Contract = dj.Contract AND db.BillType IN ('T','B')
+    OUTER APPLY (
+        SELECT COUNT_BIG(*) AS BridgeRows, COUNT_BIG(d.KeyID) AS LineMatches
+        FROM CV_Viewpoint_Source.dbo.bJBIJ AS b
+        LEFT JOIN CV_Viewpoint_Source.dbo.bJBID AS d ON d.JBCo = b.JBCo AND d.BillMonth = b.BillMonth
+            AND d.BillNumber = b.BillNumber AND d.Line = b.Line AND d.Seq = b.Seq AND b.BillStatus = 1
+            AND b.BillMonth = sb.BillMonth AND b.BillNumber = sb.BillNumber
+        WHERE b.JBCo = src.JCCo AND b.JCMonth = src.Mth AND b.JCTrans = src.CostTrans
+    ) AS sourceBridge
+    OUTER APPLY (
+        SELECT COUNT_BIG(*) AS BridgeRows, COUNT_BIG(d.KeyID) AS LineMatches
+        FROM dbo.bJBIJ AS b
+        LEFT JOIN dbo.bJBID AS d ON d.JBCo = b.JBCo AND d.BillMonth = b.BillMonth AND d.BillNumber = b.BillNumber
+           AND d.Line = b.Line AND d.Seq = b.Seq AND b.BillStatus = 1
+           AND b.BillMonth = db.BillMonth AND b.BillNumber = db.BillNumber
+        WHERE b.JBCo = dst.JCCo AND b.JCMonth = dst.Mth AND b.JCTrans = dst.CostTrans
+    ) AS targetBridge;
+
+    INSERT #JFFTIssue (Issue, GroupCode, LegacyCostKeyID, TargetCostKeyID, Contract)
+    SELECT CostIssue, GroupCode, LegacyCostKeyID, TargetCostKeyID, Contract
+    FROM #JFFTCheck WHERE CostIssue IS NOT NULL;
+
+    SELECT '01 Load summary' AS ResultSet, @Apply AS ApplyMode, @TargetJCCo AS DestinationCompany,
+           (SELECT COUNT_BIG(*) FROM #JFFTIssue) AS BlockingIssues,
+           (SELECT COUNT_BIG(*) FROM #JFFTPO) AS ProposedPOs,
+           (SELECT COUNT_BIG(*) FROM #JFFTWork WHERE Bucket = 'U' AND TicketKeyID IS NULL) AS NewUnbilledTickets,
+           (SELECT COUNT_BIG(*) FROM #JFFTWork WHERE Bucket = 'B' AND TicketKeyID IS NULL) AS NewHistoricalTickets,
+           @FinalizeHistorical AS HistoricalFinalizationEnabled;
+
+    SELECT '02 Blocking exceptions' AS ResultSet, *
+    FROM #JFFTIssue ORDER BY Issue, GroupCode, LegacyCostKeyID;
+
+    SELECT '03 Ticket groups' AS ResultSet, t.GroupCode, t.Contract, t.TicketJob, t.CustomerPO,
+           t.Bucket, t.BillMonth, t.BillNumber, t.FieldTicket AS ExistingFieldTicket,
+           COALESCE(po.SeparateInvoiceYN, proposedPO.SeparateInvoiceYN) AS SeparateInvoiceYN,
+           COUNT_BIG(c.LegacyCostKeyID) AS Costs, SUM(c.ActualCost) AS ActualCost
+    FROM #JFFTWork AS t
+    LEFT JOIN #JFFTCheck AS c ON c.GroupCode = t.GroupCode
+    LEFT JOIN dbo.vJCCMPO AS po ON po.JCCo = @TargetJCCo AND po.Contract = t.Contract AND po.CustomerPO = t.CustomerPO
+    LEFT JOIN #JFFTPO AS proposedPO ON proposedPO.Contract = t.Contract AND proposedPO.CustomerPO = t.CustomerPO
+    GROUP BY t.GroupCode, t.Contract, t.TicketJob, t.CustomerPO, t.Bucket, t.BillMonth, t.BillNumber,
+             t.FieldTicket, COALESCE(po.SeparateInvoiceYN, proposedPO.SeparateInvoiceYN)
+    ORDER BY t.Contract, t.Bucket, t.GroupCode;
+
+    IF @Apply = 0 RETURN;
+    IF EXISTS (SELECT 1 FROM #JFFTIssue) THROW 51004, 'Resolve the exceptions before applying the batch.', 1;
+    IF @FinalizeHistorical = 0 AND EXISTS (SELECT 1 FROM #JFFTWork WHERE Bucket = 'B' AND TicketKeyID IS NULL)
+        THROW 51005, 'Enable historical finalization only after its migration treatment is approved.', 1;
+
+    INSERT dbo.vJCCMPO (JCCo, Contract, CustomerPO, Description, LimitAmt, SeparateInvoiceYN, InactiveYN)
+    SELECT @TargetJCCo, i.Contract, i.CustomerPO, i.Description, i.LimitAmt, i.SeparateInvoiceYN, 'N'
+    FROM #JFFTPO AS i
+    WHERE NOT EXISTS (SELECT 1 FROM dbo.vJCCMPO AS p WITH (UPDLOCK,HOLDLOCK)
+                      WHERE p.JCCo = @TargetJCCo AND p.Contract = i.Contract AND p.CustomerPO = i.CustomerPO);
+
+    DECLARE @GroupCode varchar(80), @FieldTicket int, @KeyID bigint,
+            @ReturnCode int, @Message varchar(255), @Error nvarchar(400);
+    DECLARE @Keys dbo.tvpBigIntValues;
+    DECLARE @Created TABLE (KeyID bigint NOT NULL);
+
+    DECLARE ticketCursor CURSOR LOCAL FAST_FORWARD FOR
+        SELECT GroupCode FROM #JFFTWork WHERE TicketKeyID IS NULL ORDER BY GroupCode;
+    OPEN ticketCursor;
+    FETCH NEXT FROM ticketCursor INTO @GroupCode;
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        SET @Message = NULL;
+        EXEC @ReturnCode = dbo.vspJCFieldTicketGetNextNumber @JCCo = @TargetJCCo,
+             @NextFieldTicket = @FieldTicket OUTPUT, @msg = @Message OUTPUT;
+        IF @ReturnCode <> 0 OR ISNULL(@FieldTicket,0) < 1
+        BEGIN
+            SET @Error = CONCAT('Vista ticket numbering failed for ', @GroupCode, '. ', @Message);
+            THROW 51006, @Error, 1;
+        END;
+
+        DELETE FROM @Created;
+        INSERT dbo.vJCFT (JCCo, FieldTicket, Contract, DateCreated, CreatedBy, Description,
+                          CustomerPO, Status, Notes, TicketJob)
+        OUTPUT inserted.KeyID INTO @Created
+        SELECT @TargetJCCo, @FieldTicket, Contract, GETDATE(), LEFT(ORIGINAL_LOGIN(),120),
+               Description, CustomerPO, 'O', @MarkerPrefix + GroupCode, TicketJob
+        FROM #JFFTWork WHERE GroupCode = @GroupCode;
+        SELECT @KeyID = KeyID FROM @Created;
+        IF (SELECT COUNT_BIG(*) FROM @Created) <> 1
+            THROW 51011, 'Ticket insert did not return exactly one Vista ticket key.', 1;
+
+        DELETE FROM @Keys;
+        INSERT @Keys (ID) SELECT TargetCostKeyID FROM #JFFTCost WHERE GroupCode = @GroupCode;
+        SET @Message = NULL;
+        EXEC @ReturnCode = dbo.vspJCCDChangeFieldTicket @JCCo = @TargetJCCo, @JCFTKeyID = @KeyID,
+             @KeyIDs = @Keys, @ClearFieldTicket = 'N', @msg = @Message OUTPUT;
+        IF @ReturnCode <> 0 OR EXISTS (
+            SELECT 1 FROM @Keys AS k LEFT JOIN dbo.bJCCD AS c ON c.KeyID = k.ID
+            WHERE c.JCFTKeyID IS NULL OR c.JCFTKeyID <> @KeyID
+        )
+        BEGIN
+            SET @Error = CONCAT('Vista cost assignment failed for ', @GroupCode, '. ', @Message);
+            THROW 51007, @Error, 1;
+        END;
+
+        /* Migration-only status for a ticket whose costs already passed the AR billing checks. */
+        UPDATE f SET Status = 'B', JBBillMonth = t.BillMonth, JBBillNumber = t.BillNumber
+        FROM dbo.vJCFT AS f
+        JOIN #JFFTWork AS t ON t.GroupCode = @GroupCode AND t.Bucket = 'B'
+        WHERE f.KeyID = @KeyID AND f.Status = 'O';
+
+        UPDATE #JFFTWork SET TicketKeyID = @KeyID, FieldTicket = @FieldTicket WHERE GroupCode = @GroupCode;
+        FETCH NEXT FROM ticketCursor INTO @GroupCode;
+    END;
+    CLOSE ticketCursor;
+    DEALLOCATE ticketCursor;
+
+    IF EXISTS (
+        SELECT 1 FROM #JFFTCheck AS original
+        JOIN #JFFTWork AS t ON t.GroupCode = original.GroupCode
+        LEFT JOIN dbo.bJCCD AS c ON c.KeyID = original.TargetCostKeyID
+        WHERE c.KeyID IS NULL OR c.JCFTKeyID IS NULL OR c.JCFTKeyID <> t.TicketKeyID
+           OR NOT EXISTS (
+               SELECT c.JBBillStatus, c.JBBillMonth, c.JBBillNumber, c.ActualCost, c.ActualHours, c.ActualUnits
+               INTERSECT
+               SELECT original.PriorBillStatus, original.PriorBillMonth, original.PriorBillNumber,
+                      original.ActualCost, original.ActualHours, original.ActualUnits
+           )
+    ) THROW 51008, 'Post-load cost assignment or billing reconciliation failed.', 1;
+
+    IF EXISTS (
+        SELECT 1 FROM #JFFTWork AS t LEFT JOIN dbo.vJCFT AS f ON f.KeyID = t.TicketKeyID
+        WHERE f.KeyID IS NULL OR f.JCCo <> @TargetJCCo OR f.Contract <> t.Contract
+           OR ISNULL(f.CustomerPO,'') <> ISNULL(t.CustomerPO,'')
+           OR ISNULL(f.TicketJob,'') <> ISNULL(t.TicketJob,'')
+           OR (t.Bucket = 'B' AND (ISNULL(f.Status,'') <> 'B' OR f.JBBillMonth IS NULL
+                  OR f.JBBillMonth <> t.BillMonth OR f.JBBillNumber IS NULL OR f.JBBillNumber <> t.BillNumber))
+           OR (t.Bucket = 'U' AND (ISNULL(f.Status,'') NOT IN ('O','A')
+                  OR f.JBBillMonth IS NOT NULL OR f.JBBillNumber IS NOT NULL))
+    ) THROW 51009, 'Post-load ticket reconciliation failed.', 1;
+
+    IF EXISTS (
+        SELECT 1 FROM #JFFTPO AS i
+        LEFT JOIN dbo.vJCCMPO AS p ON p.JCCo = @TargetJCCo AND p.Contract = i.Contract AND p.CustomerPO = i.CustomerPO
+        WHERE p.KeyID IS NULL OR p.InactiveYN <> 'N' OR p.SeparateInvoiceYN <> i.SeparateInvoiceYN
+           OR NOT EXISTS (SELECT p.LimitAmt INTERSECT SELECT i.LimitAmt)
+    ) THROW 51010, 'Post-load customer PO reconciliation failed.', 1;
+
+    COMMIT TRANSACTION;
+    SELECT '04 Applied and reconciled groups' AS ResultSet, t.GroupCode, t.TicketKeyID,
+           t.FieldTicket, t.Contract, t.Bucket, f.Status, f.JBBillMonth, f.JBBillNumber
+    FROM #JFFTWork AS t JOIN dbo.vJCFT AS f ON f.KeyID = t.TicketKeyID
+    ORDER BY t.Contract, t.GroupCode;
+END TRY
+BEGIN CATCH
+    IF XACT_STATE() <> 0 ROLLBACK TRANSACTION;
+    THROW;
+END CATCH;

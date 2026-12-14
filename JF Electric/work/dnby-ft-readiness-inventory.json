@@ -1,0 +1,684 @@
+[
+  {
+    "label": "01 Cross-reference objects and fields",
+    "columns": [
+      "ResultSet",
+      "ObjectName",
+      "type_desc",
+      "ColumnName",
+      "DataType"
+    ],
+    "rows": [
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewContract",
+        "DataType": "bContract"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJCCo",
+        "DataType": "bCompany"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldContract",
+        "DataType": "bContract"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJCCo",
+        "DataType": "bCompany"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "CustRef",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "DefaultBillType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "FT",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "JBTemplate",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldCustomer",
+        "DataType": "bCustomer"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCContract",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "PRState",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "OldPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "NewPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "budCrossRefJCJobCP",
+        "type_desc": "USER_TABLE",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "Description",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "NewContract",
+        "DataType": "bContract"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "NewJCCo",
+        "DataType": "bCompany"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "OldContract",
+        "DataType": "bContract"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "OldJCCo",
+        "DataType": "bCompany"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "Notes",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "CustRef",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "DefaultBillType",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "FT",
+        "DataType": "bYN"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "JBTemplate",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "OldCustomer",
+        "DataType": "bCustomer"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCContract",
+        "type_desc": "VIEW",
+        "ColumnName": "PRState",
+        "DataType": "varchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "OldJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "OldJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "OldContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "OldPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "NewJCCo",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "NewJob",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "NewContract",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "NewPhase",
+        "DataType": "nvarchar"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "UniqueAttchID",
+        "DataType": "uniqueidentifier"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "KeyID",
+        "DataType": "bigint"
+      },
+      {
+        "ResultSet": "01 Cross-reference objects and fields",
+        "ObjectName": "udCrossRefJCJobCP",
+        "type_desc": "VIEW",
+        "ColumnName": "Seq",
+        "DataType": "bigint"
+      }
+    ]
+  },
+  {
+    "label": "02 Contract cross-reference values",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "NewJCCo",
+      "FieldTicketFlag",
+      "ContractMappings",
+      "DestinationContracts",
+      "MentionsFieldTicket"
+    ],
+    "rows": [
+      {
+        "ResultSet": "02 Contract cross-reference values",
+        "OldJCCo": 1,
+        "NewJCCo": 130,
+        "FieldTicketFlag": "N",
+        "ContractMappings": 886,
+        "DestinationContracts": 885,
+        "MentionsFieldTicket": 0
+      },
+      {
+        "ResultSet": "02 Contract cross-reference values",
+        "OldJCCo": 1,
+        "NewJCCo": 130,
+        "FieldTicketFlag": "Y",
+        "ContractMappings": 3220,
+        "DestinationContracts": 11,
+        "MentionsFieldTicket": 0
+      },
+      {
+        "ResultSet": "02 Contract cross-reference values",
+        "OldJCCo": 1,
+        "NewJCCo": 140,
+        "FieldTicketFlag": "N",
+        "ContractMappings": 381,
+        "DestinationContracts": 373,
+        "MentionsFieldTicket": 0
+      }
+    ]
+  },
+  {
+    "label": "03 Contract cross-reference field metadata",
+    "columns": [
+      "ResultSet",
+      "TableName",
+      "ColumnName",
+      "Description",
+      "ComboType",
+      "StatusText",
+      "DatabaseValue",
+      "DisplayValue"
+    ],
+    "rows": [
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "CustRef",
+        "Description": "CustRef",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "DefaultBillType",
+        "Description": "DefaultBillType",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "Description",
+        "Description": "Description",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "FT",
+        "Description": "FT",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "JBTemplate",
+        "Description": "JBTemplate",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "NewContract",
+        "Description": "NewContract",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "NewJCCo",
+        "Description": "NewJCCo",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "OldContract",
+        "Description": "OldContract",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "OldCustomer",
+        "Description": "OldCustomer",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "OldJCCo",
+        "Description": "OldJCCo",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      },
+      {
+        "ResultSet": "03 Contract cross-reference field metadata",
+        "TableName": "udCrossRefJCContract",
+        "ColumnName": "PRState",
+        "Description": "PRState",
+        "ComboType": null,
+        "StatusText": null,
+        "DatabaseValue": null,
+        "DisplayValue": null
+      }
+    ]
+  },
+  {
+    "label": "04 Phase map company coverage",
+    "columns": [
+      "ResultSet",
+      "OldJCCo",
+      "NewJCCo",
+      "PhaseRows",
+      "SourceJobs",
+      "DestinationJobs"
+    ],
+    "rows": [
+      {
+        "ResultSet": "04 Phase map company coverage",
+        "OldJCCo": "1",
+        "NewJCCo": "230",
+        "PhaseRows": 47652,
+        "SourceJobs": 3476,
+        "DestinationJobs": 3476
+      },
+      {
+        "ResultSet": "04 Phase map company coverage",
+        "OldJCCo": "1",
+        "NewJCCo": "240",
+        "PhaseRows": 11696,
+        "SourceJobs": 529,
+        "DestinationJobs": 529
+      }
+    ]
+  },
+  {
+    "label": "05 Contract cross-reference audit activity",
+    "columns": [
+      "ResultSet",
+      "FieldName",
+      "LatestAudit",
+      "RecentChanges"
+    ],
+    "rows": [
+      {
+        "ResultSet": "05 Contract cross-reference audit activity",
+        "FieldName": null,
+        "LatestAudit": "2026-12-11T16:11:02.7530000",
+        "RecentChanges": 4487
+      }
+    ]
+  },
+  {
+    "label": "06 Legacy customer scope by contract map",
+    "columns": [
+      "ResultSet",
+      "Customer",
+      "FieldTicketFlag",
+      "NewJCCo",
+      "Mapping",
+      "SourceContracts",
+      "LegacyJobs",
+      "DestinationContracts"
+    ],
+    "rows": [
+      {
+        "ResultSet": "06 Legacy customer scope by contract map",
+        "Customer": 1355,
+        "FieldTicketFlag": "N",
+        "NewJCCo": 130,
+        "Mapping": "CONTRACT MAP",
+        "SourceContracts": 8,
+        "LegacyJobs": 8,
+        "DestinationContracts": 8
+      },
+      {
+        "ResultSet": "06 Legacy customer scope by contract map",
+        "Customer": 1355,
+        "FieldTicketFlag": "Y",
+        "NewJCCo": 130,
+        "Mapping": "CONTRACT MAP",
+        "SourceContracts": 2404,
+        "LegacyJobs": 2405,
+        "DestinationContracts": 5
+      },
+      {
+        "ResultSet": "06 Legacy customer scope by contract map",
+        "Customer": 1355,
+        "FieldTicketFlag": null,
+        "NewJCCo": null,
+        "Mapping": "NO CONTRACT MAP",
+        "SourceContracts": 9,
+        "LegacyJobs": 9,
+        "DestinationContracts": 0
+      },
+      {
+        "ResultSet": "06 Legacy customer scope by contract map",
+        "Customer": 1356,
+        "FieldTicketFlag": "Y",
+        "NewJCCo": 130,
+        "Mapping": "CONTRACT MAP",
+        "SourceContracts": 486,
+        "LegacyJobs": 486,
+        "DestinationContracts": 6
+      }
+    ]
+  },
+  {
+    "label": "07 Company setup",
+    "columns": [
+      "ResultSet",
+      "HQCo",
+      "Name",
+      "JCCo",
+      "NextFieldTicket",
+      "ARCo"
+    ],
+    "rows": [
+      {
+        "ResultSet": "07 Company setup",
+        "HQCo": 1,
+        "Name": "J. F. Electric, Incorporated",
+        "JCCo": null,
+        "NextFieldTicket": null,
+        "ARCo": null
+      },
+      {
+        "ResultSet": "07 Company setup",
+        "HQCo": 130,
+        "Name": "TEST - J. F. Electric - Utility Division",
+        "JCCo": 130,
+        "NextFieldTicket": null,
+        "ARCo": 101
+      },
+      {
+        "ResultSet": "07 Company setup",
+        "HQCo": 140,
+        "Name": "TEST - J. F. Electric - C&I Division",
+        "JCCo": 140,
+        "NextFieldTicket": null,
+        "ARCo": 101
+      },
+      {
+        "ResultSet": "07 Company setup",
+        "HQCo": 230,
+        "Name": "Data - J. F. Electric - Utility Division",
+        "JCCo": 230,
+        "NextFieldTicket": null,
+        "ARCo": 201
+      },
+      {
+        "ResultSet": "07 Company setup",
+        "HQCo": 240,
+        "Name": "Data - J. F. Electric - C&I Division",
+        "JCCo": 240,
+        "NextFieldTicket": null,
+        "ARCo": 201
+      }
+    ]
+  }
+]
