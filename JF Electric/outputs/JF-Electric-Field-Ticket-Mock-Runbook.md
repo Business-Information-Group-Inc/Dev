@@ -14,6 +14,24 @@ Vista assigned Field Ticket numbers 1 through 6,409. The batch used existing Cus
 
 Use RunID `06c9d566-5966-4628-93f4-bbe685f6761b` in the [rollback script](04-Rollback-JF-Field-Tickets.sql). The read-only rollback preview found zero blockers after the load. Rerun the preview with `@Rollback = 0` if an undo is needed because later changes can affect eligibility.
 
+## Owner Job No update results
+
+The Owner Job No update committed on DNBY in company 230 on December 15, 2026. A separate query verified all 6,182 updated values and confirmed that Owner Job No was blank on all 227 held tickets.
+
+| Verified outcome | Tickets |
+| --- | ---: |
+| Populated from legacy Customer Reference | 5,919 |
+| Populated from a work order extracted from the legacy job description | 263 |
+| **Total updated** | **6,182** |
+| Held because the description contained no recognized work order | 222 |
+| Held because the description contained multiple possible work orders | 4 |
+| Held because the description pointed to another legacy job | 1 |
+| **Total held blank** | **227** |
+
+The [held-ticket workbook](JF-Electric-Field-Tickets-Held-Owner-Job-No.xlsx) lists the legacy job description, any work orders found, and the reason each ticket was held. Use its review columns to record the confirmed work order or the decision to leave Owner Job No blank.
+
+The update refreshed the edited tickets in the original rollback journal. The read-only rollback preview reported zero blockers for all 6,409 tickets and 115,037 cost links under the existing RunID.
+
 The steps below document the load procedure. Use `@Apply = 0` when reviewing this completed batch.
 
 ## What the scripts do
@@ -25,6 +43,8 @@ The mock load attaches existing job costs to Field Tickets in company 230 on DNB
 **03 — Preview and load.** Supply one row per approved ticket group, the matched legacy and converted cost IDs for each group, and any approved customer POs to create. With `@Apply = 0`, the script checks the company, contract, job, billing status, and cost count, then reports each group as `READY`, `HELD`, or `ALREADY PRESENT`. A single unresolved cost holds its entire group. With `@Apply = 1`, Vista assigns a ticket number and attaches the approved converted costs to the ticket. Unbilled tickets start **Open** for approval before the next T&M bill. Historical tickets require separate approval, verified legacy billing detail, and a converted JCCD bill reference that matches an existing JB header already interfaced to AR for the destination contract. Save the returned `RunID`, which identifies the journal entries for that load.
 
 **04 — Roll back.** The rollback script uses the `RunID` to find the exact records changed by that load. It first previews the cost links it would clear and the tickets and newly created POs it would remove. Later edits, billing activity, or other use can block the rollback. Review the preview before enabling the undo.
+
+**06 — Fill Owner Job No.** Run the [Owner Job No script](06-Update-JF-Field-Ticket-Owner-Job-No.sql) after the full Field Ticket load. The script uses the legacy Customer Reference when populated. For blank references, it extracts a single recognized work order from the legacy job description and reports tickets that need review. Keep `@Apply = 0` to review the completed batch. On apply, the script verifies the changed ticket values and refreshes the affected rollback journal fingerprints in the same transaction.
 
 ## 1. Prepare company 230
 
