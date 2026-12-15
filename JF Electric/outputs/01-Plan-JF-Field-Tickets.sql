@@ -9,7 +9,8 @@
     values. Set @ExportAllCandidateKeys only when exporting the full manifest.
     Set @ReviewDestinationContract to list actual destination JCCD keys once
     the data pass has loaded the new contract and its jobs. Match the keys
-    using the approved conversion mapping before running script 02.
+    using the approved conversion mapping, then preview the inputs with
+    03-Load-Ready-JF-Field-Tickets-With-Journal.sql (@Apply = 0).
 */
 SET NOCOUNT ON;
 

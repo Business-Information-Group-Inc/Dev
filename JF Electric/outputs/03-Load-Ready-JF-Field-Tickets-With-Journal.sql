@@ -38,7 +38,7 @@ IF @Apply = 1 AND @@TRANCOUNT <> 0
     THROW 51001, 'Run apply mode in a fresh SSMS connection without an outer transaction.', 1;
 
 DROP TABLE IF EXISTS #JFFTPO, #JFFTTicket, #JFFTCostInput, #JFFTCost, #JFFTWork, #JFFTCheck,
-                     #JFFTIssue, #JFFTPOSelection, #JFFTTicketSelection;
+                     #JFFTIssue, #JFFTPOSelection, #JFFTTicketSelection, #JFFTCostTypeMap;
 CREATE TABLE #JFFTPO (
     Contract varchar(10) COLLATE DATABASE_DEFAULT NOT NULL,
     CustomerPO varchar(30) COLLATE DATABASE_DEFAULT NOT NULL,
@@ -67,6 +67,23 @@ CREATE TABLE #JFFTCostInput (
     GroupCode varchar(80) COLLATE DATABASE_DEFAULT NOT NULL
 );
 
+/* The cost type cross-reference stores the new phase group before the conversion offset. */
+;WITH MappedTypes AS (
+    SELECT DISTINCT TRY_CONVERT(int,x.PhaseGroup) AS LegacyPhaseGroup,
+           TRY_CONVERT(int,x.CostType) AS LegacyCostType,
+           TRY_CONVERT(int,x.[New Phase Group ]) + 200 AS ConvertedPhaseGroup,
+           TRY_CONVERT(int,x.[New Cost Type]) AS ConvertedCostType
+    FROM dbo.budCrossRefJCCostTypes AS x
+)
+SELECT LegacyPhaseGroup, LegacyCostType, ConvertedPhaseGroup,
+       MIN(ConvertedCostType) AS ConvertedCostType, COUNT_BIG(*) AS MappingCount
+INTO #JFFTCostTypeMap
+FROM MappedTypes
+WHERE LegacyPhaseGroup IS NOT NULL AND LegacyCostType IS NOT NULL
+  AND ConvertedPhaseGroup IS NOT NULL AND ConvertedCostType IS NOT NULL
+GROUP BY LegacyPhaseGroup, LegacyCostType, ConvertedPhaseGroup;
+
+
 /*
     Paste approved inputs here. Section 01 reports candidate legacy keys and
     current prerequisites. The destination cost key is from the data pass.
@@ -79,6 +96,64 @@ INSERT #JFFTTicket (GroupCode, Contract, TicketJob, CustomerPO, Bucket, BillMont
                     Description, ExpectedCostRows, AllowPOOverride) VALUES (...);
 INSERT #JFFTCostInput (LegacyCostKeyID, TargetCostKeyID, GroupCode) VALUES (...);
 */
+
+/* Use the confirmed company 230 PO number instead of the legacy Owner PO note. */
+IF @TargetJCCo = 230
+BEGIN
+    UPDATE #JFFTTicket
+    SET CustomerPO = 'P3130383', AllowPOOverride = 1
+    WHERE Contract = '2721004.00'
+      AND LTRIM(RTRIM(CustomerPO)) = 'Changed to P3130383';
+
+    DELETE FROM #JFFTPO
+    WHERE Contract = '2721004.00'
+      AND LTRIM(RTRIM(CustomerPO)) = 'Changed to P3130383';
+END;
+
+/* These additional unbilled groups have an approved blank customer PO. */
+IF @TargetJCCo = 230
+BEGIN
+    UPDATE t
+    SET AllowPOOverride = 1
+    FROM #JFFTTicket AS t
+    JOIN (VALUES
+        ('MOCK-U-1-2233035.74-2620001.00'),
+        ('MOCK-U-1-2243876.80-2620002.00'),
+        ('MOCK-U-1-2243877.07-2620002.00'),
+        ('MOCK-U-1-2243890.86-2620002.00'),
+        ('MOCK-U-1-2243893.35-2620002.00'),
+        ('MOCK-U-1-2253889.41-2721004.00'),
+        ('MOCK-U-1-2263050.10-2720001.00'),
+        ('MOCK-U-1-2263085.64-2721002.00'),
+        ('MOCK-U-1-2263085.65-2720002.00'),
+        ('MOCK-U-1-2263085.66-2720002.00'),
+        ('MOCK-U-1-2263085.71-2720002.00'),
+        ('MOCK-U-1-2263825.48-2721004.00'),
+        ('MOCK-U-1-2263825.57-2721004.00'),
+        ('MOCK-U-1-2263825.99-2721004.00'),
+        ('MOCK-U-1-2263826.08-2721004.00'),
+        ('MOCK-U-1-2263826.51-2721004.00'),
+        ('MOCK-U-1-2263830.00-2721004.00'),
+        ('MOCK-U-1-2263850.19-2721004.00'),
+        ('MOCK-U-1-2263850.74-2721004.00'),
+        ('MOCK-U-1-2263857.25-2721004.00'),
+        ('MOCK-U-1-2263857.59-2721004.00'),
+        ('MOCK-U-1-2263858.46-2721004.00'),
+        ('MOCK-U-1-2263858.48-2721004.00'),
+        ('MOCK-U-1-2263858.59-2721004.00'),
+        ('MOCK-U-1-2263858.65-2721004.00'),
+        ('MOCK-U-1-2263858.67-2721004.00'),
+        ('MOCK-U-1-2263858.70-2721004.00'),
+        ('MOCK-U-1-2263858.82-2721004.00'),
+        ('MOCK-U-1-2263858.84-2721004.00'),
+        ('MOCK-U-1-2263884.84-2721002.00'),
+        ('MOCK-U-1-2263885.17-2721002.00'),
+        ('MOCK-U-1-2263885.32-2721002.00'),
+        ('MOCK-U-1-2263885.35-2721002.00'),
+        ('MOCK-U-1-2263885.36-2721002.00')
+    ) AS approved(GroupCode) ON approved.GroupCode = t.GroupCode
+    WHERE t.Bucket = 'U' AND t.CustomerPO IS NULL;
+END;
 
 SELECT DISTINCT LegacyCostKeyID, TargetCostKeyID, GroupCode
 INTO #JFFTCost FROM #JFFTCostInput;
@@ -145,9 +220,15 @@ BEGIN TRY
     LEFT JOIN #JFFTPO AS proposedPO ON proposedPO.Contract = t.Contract AND proposedPO.CustomerPO = t.CustomerPO
     CROSS APPLY (VALUES
         (CASE WHEN cm.KeyID IS NULL THEN 'Destination contract missing' END),
-        (CASE WHEN t.Bucket = 'U' AND (ISNULL(cm.ContractStatus,'') <> '1' 
+        (CASE WHEN t.Bucket = 'U' AND (NOT EXISTS (
+                           SELECT 1 FROM dbo.bJCCO AS flags
+                           WHERE flags.JCCo = @TargetJCCo
+                             AND (cm.ContractStatus = '1'
+                                  OR (cm.ContractStatus = '2' AND flags.PostSoftClosedJobs = 'Y')
+                                  OR (cm.ContractStatus = '3' AND (flags.PostClosedJobs = 'Y' OR @TargetJCCo = 230)))
+                       ) 
                        OR ISNULL(cm.DefaultBillType,'') NOT IN ('T','B') OR tm.KeyID IS NULL)
-               THEN 'Unbilled ticket needs an open T&M contract and template' END),
+               THEN 'Unbilled ticket needs a T&M contract and template eligible for Field Ticket load' END),
         (CASE WHEN t.TicketJob IS NOT NULL AND j.KeyID IS NULL THEN 'Ticket job does not belong to destination contract' END),
         (CASE WHEN t.CustomerPO IS NOT NULL AND p.KeyID IS NULL AND proposedPO.CustomerPO IS NULL
                THEN 'Customer PO missing from contract and approved PO input' END),
@@ -216,7 +297,7 @@ BEGIN TRY
     WHERE EXISTS (SELECT 1 FROM ConflictingSource AS s WHERE s.LegacyCostKeyID = c.LegacyCostKeyID)
        OR EXISTS (SELECT 1 FROM ConflictingTarget AS d WHERE d.TargetCostKeyID = c.TargetCostKeyID);
 
-    /* Match both sides by approved cost KeyID and independently verify the billing link. */
+    /* Verify source billing detail and the converted reference to an AR-interfaced bill header. */
     SELECT input.LegacyCostKeyID, input.TargetCostKeyID, input.GroupCode, t.Contract, t.Bucket,
            t.TicketKeyID, dst.JCFTKeyID AS PriorTicketKeyID, dst.JBBillStatus AS PriorBillStatus,
            dst.JBBillMonth AS PriorBillMonth, dst.JBBillNumber AS PriorBillNumber,
@@ -240,6 +321,10 @@ BEGIN TRY
                     INTERSECT SELECT dst.ActualCost, dst.ActualHours, dst.ActualUnits
                 )
                     THEN 'Legacy and destination cost, hours, or units differ'
+                WHEN ISNULL(mappedCostType.MappingCount,0) > 1
+                    THEN 'Cost type cross-reference has competing destination types'
+                WHEN dst.CostType <> COALESCE(mappedCostType.ConvertedCostType,src.CostType)
+                    THEN 'Destination cost type does not match the cost type cross-reference'
                 WHEN dst.JCFTKeyID IS NOT NULL AND (t.TicketKeyID IS NULL OR dst.JCFTKeyID <> t.TicketKeyID)
                     THEN 'Destination cost is already on another ticket'
                 WHEN t.MatchCount = 1 AND dst.JCFTKeyID IS NULL
@@ -248,14 +333,16 @@ BEGIN TRY
                     (ISNULL(src.JBBillStatus,'') <> '1' OR sb.ARTrans IS NULL
                      OR sourceBridge.BridgeRows <> 1 OR sourceBridge.LineMatches <> 1
                      OR ISNULL(dst.JBBillStatus,'') <> '1' OR db.ARTrans IS NULL
-                     OR targetBridge.BridgeRows <> 1 OR targetBridge.LineMatches <> 1
                      OR dst.JBBillMonth <> t.BillMonth OR dst.JBBillNumber <> t.BillNumber)
                     THEN 'Historical cost lacks a confirmed source or destination AR bill link'
                 WHEN t.Bucket = 'U' AND
                     (ISNULL(src.JBBillStatus,'0') <> '0' OR src.JBBillMonth IS NOT NULL OR ISNULL(src.JBBillNumber,0) <> 0
                      OR sourceBridge.BridgeRows <> 0
                      OR ISNULL(dst.JBBillStatus,'0') <> '0' OR dst.JBBillMonth IS NOT NULL OR ISNULL(dst.JBBillNumber,0) <> 0
-                     OR targetBridge.BridgeRows <> 0)
+                     OR EXISTS (
+                         SELECT 1 FROM dbo.bJBIJ AS b
+                         WHERE b.JBCo = dst.JCCo AND b.JCMonth = dst.Mth AND b.JCTrans = dst.CostTrans
+                     ))
                     THEN 'Unbilled cost has billing activity or a conflicting status'
                 WHEN t.Bucket = 'U' AND
                     (src.Source IS NULL OR dst.Source IS NULL OR stm.KeyID IS NULL OR dtm.KeyID IS NULL
@@ -281,6 +368,8 @@ BEGIN TRY
     LEFT JOIN CV_Viewpoint_Source.dbo.bJBIN AS sb ON sb.JBCo = src.JCCo AND sb.BillMonth = src.JBBillMonth
         AND sb.BillNumber = src.JBBillNumber AND sb.Contract = sc.Contract AND sb.BillType IN ('T','B')
     LEFT JOIN dbo.bJCCD AS dst ON dst.KeyID = input.TargetCostKeyID
+    LEFT JOIN #JFFTCostTypeMap AS mappedCostType ON mappedCostType.LegacyPhaseGroup = src.PhaseGroup
+        AND mappedCostType.LegacyCostType = src.CostType AND mappedCostType.ConvertedPhaseGroup = dst.PhaseGroup
     LEFT JOIN dbo.bJCJM AS dj ON dj.JCCo = dst.JCCo AND dj.Job = dst.Job
     LEFT JOIN dbo.bJCCM AS dc ON dc.JCCo = dj.JCCo AND dc.Contract = dj.Contract
     LEFT JOIN dbo.bJBTM AS dtm ON dtm.JBCo = dc.JCCo AND dtm.Template = dc.JBTemplate
@@ -293,15 +382,7 @@ BEGIN TRY
             AND d.BillNumber = b.BillNumber AND d.Line = b.Line AND d.Seq = b.Seq AND b.BillStatus = 1
             AND b.BillMonth = sb.BillMonth AND b.BillNumber = sb.BillNumber
         WHERE b.JBCo = src.JCCo AND b.JCMonth = src.Mth AND b.JCTrans = src.CostTrans
-    ) AS sourceBridge
-    OUTER APPLY (
-        SELECT COUNT_BIG(*) AS BridgeRows, COUNT_BIG(d.KeyID) AS LineMatches
-        FROM dbo.bJBIJ AS b
-        LEFT JOIN dbo.bJBID AS d ON d.JBCo = b.JBCo AND d.BillMonth = b.BillMonth AND d.BillNumber = b.BillNumber
-           AND d.Line = b.Line AND d.Seq = b.Seq AND b.BillStatus = 1
-           AND b.BillMonth = db.BillMonth AND b.BillNumber = db.BillNumber
-        WHERE b.JBCo = dst.JCCo AND b.JCMonth = dst.Mth AND b.JCTrans = dst.CostTrans
-    ) AS targetBridge;
+    ) AS sourceBridge;
 
     INSERT #JFFTIssue (Issue, GroupCode, LegacyCostKeyID, TargetCostKeyID, Contract, CustomerPO)
     SELECT c.CostIssue, c.GroupCode, c.LegacyCostKeyID, c.TargetCostKeyID, c.Contract, t.CustomerPO
