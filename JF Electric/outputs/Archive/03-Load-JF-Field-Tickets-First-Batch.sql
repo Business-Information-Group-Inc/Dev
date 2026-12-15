@@ -24,6 +24,10 @@
     initializes its T&M billing. This script leaves JB and JCCD billing
     fields alone. It uses Vista's allocator and cost assignment procedure.
 
+    New tickets get Owner Job No from the legacy Customer Reference or a single
+    work order extracted from the legacy job description. Review the Owner Job
+    No preview for any values left blank.
+
     Use this journal-enabled version for all reversible loads. Apply creates
     the custom journal if needed and commits its undo records with the load.
     Save the returned RunID for 04-Rollback-JF-Field-Tickets.sql.
@@ -35,6 +39,7 @@ DECLARE @Apply bit = 0;
 DECLARE @FinalizeHistorical bit = 1;
 DECLARE @TargetJCCo tinyint = 230;
 DECLARE @MarkerPrefix varchar(40) = 'JF Electric Field Ticket load/';
+DECLARE @DescriptionDelimiters varchar(40) = CHAR(9) + CHAR(10) + CHAR(13) + '.,;:()[]{}#&+!?"''-\';
 DECLARE @RunID uniqueidentifier = NEWID();
 DECLARE @NextTicketBefore int;
 
@@ -45,6 +50,7 @@ IF @Apply = 1 AND @@TRANCOUNT <> 0
 
 DROP TABLE IF EXISTS #JFFTPO, #JFFTTicket, #JFFTCostInput, #JFFTCost, #JFFTWork, #JFFTCheck,
                      #JFFTIssue, #JFFTPOSelection, #JFFTTicketSelection, #JFFTCostTypeMap;
+DROP TABLE IF EXISTS #JFFTOwnerJobNo;
 CREATE TABLE #JFFTPO (
     Contract varchar(10) COLLATE DATABASE_DEFAULT NOT NULL,
     CustomerPO varchar(30) COLLATE DATABASE_DEFAULT NOT NULL,
@@ -6320,7 +6326,8 @@ BEGIN TRY
                            AND p.Phase = dst.Phase AND p.Contract = t.Contract AND i.BillType IN ('T','B')
                      ))
                     THEN 'Cost source or destination phase is outside T&M ticket selection'
-           END AS CostIssue
+           END AS CostIssue,
+           sj.JCCo AS LegacyJCCo, sj.Job COLLATE DATABASE_DEFAULT AS LegacyJob
     INTO #JFFTCheck
     FROM #JFFTCost AS input
     LEFT JOIN #JFFTWork AS t ON t.GroupCode = input.GroupCode
@@ -6401,6 +6408,112 @@ BEGIN TRY
     SELECT '04 PO selection' AS ResultSet, Selection, Contract, CustomerPO
     FROM #JFFTPOSelection ORDER BY Selection, Contract, CustomerPO;
 
+
+    /* Resolve Owner Job No from the legacy job represented by the approved cost keys. */
+    ;WITH LegacyTicketJobs AS (
+        SELECT DISTINCT GroupCode, LegacyJCCo, LegacyJob
+        FROM #JFFTCheck
+        WHERE GroupCode IS NOT NULL
+    ), TicketJobSource AS (
+        SELECT GroupCode, COUNT_BIG(LegacyJCCo) AS LegacyJobCount,
+               COUNT_BIG(*) - COUNT_BIG(LegacyJCCo) AS UnresolvedJobs,
+               MIN(LegacyJCCo) AS LegacyJCCo, MIN(LegacyJob) AS LegacyJob
+        FROM LegacyTicketJobs
+        GROUP BY GroupCode
+    )
+    SELECT t.GroupCode, job.JCCo AS LegacyJCCo, RTRIM(job.Job) COLLATE DATABASE_DEFAULT AS LegacyJob,
+           RTRIM(job.Contract) COLLATE DATABASE_DEFAULT AS LegacyContract,
+           source.LegacyCustomerReference, source.LegacyJobDescription,
+           parsed.WorkOrders AS WorkOrdersInDescription,
+           choice.SourceField AS ProposedSource,
+           CONVERT(varchar(30), CASE WHEN assessment.BlankReason IS NULL THEN choice.OwnerJobNo END)
+               AS ProposedOwnerJobNo,
+           COALESCE(assessment.BlankReason, 'Value resolved') AS OwnerJobNoDisposition
+    INTO #JFFTOwnerJobNo
+    FROM #JFFTWork AS t
+    LEFT JOIN TicketJobSource AS mapped ON mapped.GroupCode = t.GroupCode
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJCJM AS job WITH (HOLDLOCK)
+        ON mapped.LegacyJobCount = 1 AND mapped.UnresolvedJobs = 0
+        AND job.JCCo = mapped.LegacyJCCo AND job.Job = mapped.LegacyJob COLLATE DATABASE_DEFAULT
+    LEFT JOIN CV_Viewpoint_Source.dbo.bJCCM AS legacyContract WITH (HOLDLOCK)
+        ON legacyContract.JCCo = job.JCCo AND legacyContract.Contract = job.Contract
+    CROSS APPLY (
+        VALUES (
+            NULLIF(LTRIM(RTRIM(legacyContract.CustomerReference)), '') COLLATE DATABASE_DEFAULT,
+            NULLIF(LTRIM(RTRIM(job.Description)), '') COLLATE DATABASE_DEFAULT
+        )
+    ) AS source (LegacyCustomerReference, LegacyJobDescription)
+    CROSS APPLY (
+        VALUES (CASE WHEN UPPER(source.LegacyJobDescription) COLLATE Latin1_General_100_BIN2
+                     LIKE 'USE [0-9][0-9][0-9][0-9][0-9][0-9][0-9].[0-9][0-9]%'
+                    THEN 1 ELSE 0 END)
+    ) AS routing (PointsToAnotherJob)
+    /* Keep numeric slash suffixes. Split a slash leading into another ID. */
+    OUTER APPLY (
+        SELECT COUNT_BIG(*) AS WorkOrderCount, MIN(candidates.WorkOrder) AS SingleWorkOrder,
+               STRING_AGG(CONVERT(varchar(max), candidates.WorkOrder), ', ')
+                   WITHIN GROUP (ORDER BY candidates.WorkOrder) AS WorkOrders
+        FROM (
+            SELECT DISTINCT term.value AS WorkOrder
+            FROM STRING_SPLIT(
+                TRANSLATE(UPPER(source.LegacyJobDescription) COLLATE Latin1_General_100_BIN2,
+                          @DescriptionDelimiters, REPLICATE(' ', LEN(@DescriptionDelimiters))), ' '
+            ) AS word
+            CROSS APPLY STRING_SPLIT(word.value, CASE WHEN word.value LIKE '%/[A-Z]%' THEN '/' ELSE CHAR(31) END) AS term
+            CROSS APPLY (VALUES (CHARINDEX('/', term.value))) AS slash (Position)
+            CROSS APPLY (
+                VALUES (
+                    LEFT(term.value, CASE WHEN slash.Position > 0 THEN slash.Position - 1 ELSE LEN(term.value) END),
+                    CASE WHEN slash.Position > 0 THEN SUBSTRING(term.value, slash.Position + 1, LEN(term.value)) END
+                )
+            ) AS parts (BaseReference, Suffix)
+            WHERE source.LegacyCustomerReference IS NULL
+              AND (
+                   ((parts.BaseReference LIKE '[ACHIKLS][0-9][0-9][0-9][0-9][0-9][0-9]'
+                     OR parts.BaseReference LIKE '[IK][ABC][0-9][0-9][0-9][0-9][0-9]')
+                    AND (parts.Suffix IS NULL OR parts.Suffix LIKE '[0-9][0-9][0-9]'))
+                   OR (parts.BaseReference LIKE 'J[0-9][A-Z0-9][A-Z0-9][A-Z0-9]' AND parts.Suffix IS NULL)
+              )
+        ) AS candidates
+    ) AS parsed
+    CROSS APPLY (
+        VALUES (
+            CASE WHEN source.LegacyCustomerReference IS NOT NULL THEN 'Legacy Customer Reference'
+                 WHEN parsed.WorkOrderCount = 1 AND routing.PointsToAnotherJob = 0
+                    THEN 'Work order from Legacy Job Description' END,
+            COALESCE(source.LegacyCustomerReference,
+                     CASE WHEN parsed.WorkOrderCount = 1 AND routing.PointsToAnotherJob = 0
+                          THEN parsed.SingleWorkOrder COLLATE DATABASE_DEFAULT END)
+        )
+    ) AS choice (SourceField, OwnerJobNo)
+    CROSS APPLY (
+        VALUES (CASE
+            WHEN mapped.UnresolvedJobs > 0 THEN 'Legacy cost job not resolved'
+            WHEN mapped.LegacyJobCount > 1 THEN 'Multiple legacy jobs in ticket group'
+            WHEN job.KeyID IS NULL THEN 'Legacy job not resolved'
+            WHEN legacyContract.KeyID IS NULL THEN 'Legacy contract not resolved'
+            WHEN source.LegacyCustomerReference IS NULL AND routing.PointsToAnotherJob = 1
+                THEN 'Description points to another legacy job'
+            WHEN source.LegacyCustomerReference IS NULL AND parsed.WorkOrderCount > 1
+                THEN 'Multiple work orders in legacy job description'
+            WHEN choice.OwnerJobNo IS NULL THEN 'No recognized work order in legacy job description'
+            WHEN DATALENGTH(choice.OwnerJobNo) > 30 THEN 'Value exceeds 30 bytes'
+        END)
+    ) AS assessment (BlankReason);
+
+    CREATE UNIQUE CLUSTERED INDEX IX_JFFTOwnerJobNo_GroupCode ON #JFFTOwnerJobNo (GroupCode);
+
+    SELECT 'Owner Job No preview' AS ResultSet, @TargetJCCo AS JCCo, t.GroupCode, t.Contract,
+           t.FieldTicket AS ExistingFieldTicket, t.TicketJob, t.CustomerPO,
+           ownerJob.LegacyJCCo, ownerJob.LegacyJob, ownerJob.LegacyContract,
+           ownerJob.LegacyCustomerReference, ownerJob.LegacyJobDescription, ownerJob.WorkOrdersInDescription,
+           f.OwnerJobNo AS ExistingOwnerJobNo, ownerJob.ProposedOwnerJobNo,
+           ownerJob.ProposedSource, ownerJob.OwnerJobNoDisposition
+    FROM #JFFTWork AS t
+    JOIN #JFFTOwnerJobNo AS ownerJob ON ownerJob.GroupCode = t.GroupCode
+    LEFT JOIN dbo.vJCFT AS f ON f.KeyID = t.TicketKeyID AND f.JCCo = @TargetJCCo
+    ORDER BY t.Contract, t.GroupCode;
+
     IF @Apply = 0 RETURN;
     IF NOT EXISTS (SELECT 1 FROM #JFFTPOSelection WHERE Selection = 'READY')
        AND NOT EXISTS (SELECT 1 FROM #JFFTTicketSelection WHERE Selection = 'READY')
@@ -6468,11 +6581,14 @@ BEGIN TRY
 
         DELETE FROM @Created;
         INSERT dbo.vJCFT (JCCo, FieldTicket, Contract, DateCreated, CreatedBy, Description,
-                          CustomerPO, Status, Notes, TicketJob)
+                          CustomerPO, Status, Notes, TicketJob, OwnerJobNo)
         OUTPUT inserted.KeyID INTO @Created
-        SELECT @TargetJCCo, @FieldTicket, Contract, GETDATE(), LEFT(ORIGINAL_LOGIN(),120),
-               Description, CustomerPO, 'O', @MarkerPrefix + GroupCode, TicketJob
-        FROM #JFFTWork WHERE GroupCode = @GroupCode;
+        SELECT @TargetJCCo, @FieldTicket, t.Contract, GETDATE(), LEFT(ORIGINAL_LOGIN(),120),
+               t.Description, t.CustomerPO, 'O', @MarkerPrefix + t.GroupCode, t.TicketJob,
+               ownerJob.ProposedOwnerJobNo
+        FROM #JFFTWork AS t
+        JOIN #JFFTOwnerJobNo AS ownerJob ON ownerJob.GroupCode = t.GroupCode
+        WHERE t.GroupCode = @GroupCode;
         SELECT @KeyID = KeyID FROM @Created;
         IF (SELECT COUNT_BIG(*) FROM @Created) <> 1
             THROW 51011, 'Ticket insert did not return exactly one Vista ticket key.', 1;
@@ -6521,7 +6637,13 @@ BEGIN TRY
         SELECT 1 FROM #JFFTWork AS t
         JOIN #JFFTTicketSelection AS picked ON picked.GroupCode = t.GroupCode AND picked.Selection = 'READY'
         LEFT JOIN dbo.vJCFT AS f ON f.KeyID = t.TicketKeyID
+        JOIN #JFFTOwnerJobNo AS ownerJob ON ownerJob.GroupCode = t.GroupCode
         WHERE f.KeyID IS NULL OR f.JCCo <> @TargetJCCo OR f.Contract <> t.Contract
+           OR (t.MatchCount = 0 AND NOT EXISTS (
+               SELECT CONVERT(varbinary(30), f.OwnerJobNo)
+               INTERSECT
+               SELECT CONVERT(varbinary(30), ownerJob.ProposedOwnerJobNo)
+           ))
            OR ISNULL(f.CustomerPO,'') <> ISNULL(t.CustomerPO,'')
            OR ISNULL(f.TicketJob,'') <> ISNULL(t.TicketJob,'')
            OR (t.Bucket = 'B' AND (ISNULL(f.Status,'') <> 'B' OR f.JBBillMonth IS NULL

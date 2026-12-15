@@ -30,9 +30,22 @@ The Owner Job No update committed on DNBY in company 230 on December 15, 2026. A
 
 The [held-ticket workbook](JF-Electric-Field-Tickets-Held-Owner-Job-No.xlsx) lists the legacy job description, any work orders found, and the reason each ticket was held. Use its review columns to record the confirmed work order or the decision to leave Owner Job No blank.
 
+The Field Ticket loaders now set Owner Job No on new tickets during the original insert. The results above record the follow-up update already applied to this mock batch.
+
 The update refreshed the edited tickets in the original rollback journal. The read-only rollback preview reported zero blockers for all 6,409 tickets and 115,037 cost links under the existing RunID.
 
 The steps below document the load procedure. Use `@Apply = 0` when reviewing this completed batch.
+
+## December 30 full refresh
+
+Use the [full refresh script](07-Refresh-JF-Field-Tickets.sql) in `Viewpoint` on the approved cutover server after the final conversion for company 230. It rebuilds the eligible billed and unbilled groups from the current conversion data and cross-references. The refresh stages any missing Customer POs from the current legacy Owner PO values with a blank limit and regular invoicing. It leaves blank POs blank and follows the current Owner Job No source rules.
+
+1. Run with `@Apply = 0`. A clean destination uses `@PriorRunID = NULL`. If the destination contains a single active migration, the preview identifies its RunID and shows what a replacement would remove and create.
+2. Review the prior run checks, missing source contracts, new Customer POs, ticket and cost totals, and blanks. The **Cutover refresh plan** must show `CanApply = 1` before applying. Resolve any load or replacement blockers and rerun the preview.
+3. In a fresh SSMS connection, set `@PriorRunID` to the exact run being replaced, or leave it `NULL` for a clean destination. Set `@ApprovedPlanHash` to the hex PlanHash from the approved preview, then set `@Apply = 1`. The script recalculates the plan before it removes or inserts records.
+4. Verify the **Refresh committed** result against the approved totals. Save the new RunID for [script 04](04-Rollback-JF-Field-Tickets.sql). A replacement records the previous run as rolled back and journals the new tickets, POs, and cost links in the same transaction.
+
+The read-only Mock 4 test projected 6,409 replacement tickets and 115,037 cost links, with 227 Owner Job Nos blank. Use the final preview to establish the December 30 totals.
 
 ## What the scripts do
 
@@ -40,11 +53,11 @@ The mock load attaches existing job costs to Field Tickets in company 230 on DNB
 
 **01 — Plan.** The planning script reads the contracts flagged `FT = Y`, compares the legacy data and cross-references with the Vista setup in company 230, and reports gaps in contracts, jobs, templates, and customer POs. It checks the JB bill and cost detail to distinguish previously billed costs, costs pending transfer to Accounts Receivable (AR), and unbilled candidates. It can list the record IDs on each side so we can confirm the matches. This step is read-only.
 
-**03 — Preview and load.** Supply one row per approved ticket group, the matched legacy and converted cost IDs for each group, and any approved customer POs to create. With `@Apply = 0`, the script checks the company, contract, job, billing status, and cost count, then reports each group as `READY`, `HELD`, or `ALREADY PRESENT`. A single unresolved cost holds its entire group. With `@Apply = 1`, Vista assigns a ticket number and attaches the approved converted costs to the ticket. Unbilled tickets start **Open** for approval before the next T&M bill. Historical tickets require separate approval, verified legacy billing detail, and a converted JCCD bill reference that matches an existing JB header already interfaced to AR for the destination contract. Save the returned `RunID`, which identifies the journal entries for that load.
+**03 — Preview and load.** Supply one row per approved ticket group, the matched legacy and converted cost IDs for each group, and any approved customer POs to create. With `@Apply = 0`, the script checks the company, contract, job, billing status, and cost count, then reports each group as `READY`, `HELD`, or `ALREADY PRESENT`. A single unresolved cost holds its entire group. With `@Apply = 1`, Vista assigns a ticket number and attaches the approved converted costs to the ticket. Unbilled tickets start **Open** for approval before the next T&M bill. Historical tickets require separate approval, verified legacy billing detail, and a converted JCCD bill reference that matches an existing JB header already interfaced to AR for the destination contract. The insert fills Owner Job No from the legacy Customer Reference when populated. Otherwise, it uses a single recognized work order from the description of the legacy job identified by the mapped costs. Unresolved work orders are shown in the `Owner Job No preview` result set, and the ticket can load with Owner Job No blank. Save the returned `RunID`, which identifies the journal entries for that load.
 
 **04 — Roll back.** The rollback script uses the `RunID` to find the exact records changed by that load. It first previews the cost links it would clear and the tickets and newly created POs it would remove. Later edits, billing activity, or other use can block the rollback. Review the preview before enabling the undo.
 
-**06 — Fill Owner Job No.** Run the [Owner Job No script](06-Update-JF-Field-Ticket-Owner-Job-No.sql) after the full Field Ticket load. The script uses the legacy Customer Reference when populated. For blank references, it extracts a single recognized work order from the legacy job description and reports tickets that need review. Keep `@Apply = 0` to review the completed batch. On apply, the script verifies the changed ticket values and refreshes the affected rollback journal fingerprints in the same transaction.
+**06 — Backfill Owner Job No on existing tickets.** The [Owner Job No script](06-Update-JF-Field-Ticket-Owner-Job-No.sql) records the standalone update used for tickets already loaded in this mock. Run it with `@Apply = 0` to review that batch. On apply, it verifies the changed values and refreshes the affected rollback journal fingerprints in the same transaction.
 
 ## 1. Prepare company 230
 
@@ -71,7 +84,7 @@ For the prepared company 230 batch, run the [first-batch script](03-Load-JF-Fiel
    - `#JFFTTicket` — One row per approved ticket group. Keep each `GroupCode` stable across reruns and supply `ExpectedCostRows`. Use `U` for eligible unbilled costs and `B` for historical costs with a verified destination bill. Use `AllowPOOverride = 1` only for a confirmed blank or changed PO.
    - `#JFFTCostInput` — One approved legacy JCCD key and destination JCCD key per cost row, assigned to its ticket group. The loader verifies converted cost types against budCrossRefJCCostTypes using New Phase Group plus 200.
 
-2. Run the entire batch. Review the `READY`, `HELD`, and `ALREADY PRESENT` rows. A held cost holds the whole ticket group. When `@FinalizeHistorical = 0`, new historical groups remain held while eligible unbilled groups can proceed.
+2. Run the entire batch. Review the `READY`, `HELD`, and `ALREADY PRESENT` rows. Check the `Owner Job No preview` for the proposed work order and the reason for each unresolved value. A held cost holds the whole ticket group. When `@FinalizeHistorical = 0`, new historical groups remain held while eligible unbilled groups can proceed.
 
 ## 4. Apply and reconcile
 
